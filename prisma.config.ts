@@ -1,5 +1,7 @@
 import { defineConfig } from 'prisma/config';
 
 export default defineConfig({
-  datasourceUrl: process.env.DATABASE_URL ?? 'postgresql://fake:fake@localhost:5432/fake',
+  datasource: {
+    url: process.env.DATABASE_URL,
+  },
 });
