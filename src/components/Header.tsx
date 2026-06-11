@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
+import { useSession } from 'next-auth/react';
 
 const NAV = [
   { label: 'INICIO', href: '/' },
@@ -18,6 +19,8 @@ export default function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const { data: session } = useSession();
+  const portalHref = session ? '/portal' : '/login';
 
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
@@ -75,6 +78,23 @@ export default function Header() {
                   </Link>
                 );
               })}
+              <Link
+                href={portalHref}
+                style={{
+                  background: 'none',
+                  border: '1.5px solid #C9922A',
+                  color: '#C9922A',
+                  fontSize: 11,
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                  letterSpacing: '0.07em',
+                  padding: '6px 16px',
+                  borderRadius: 4,
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {session ? 'MI PORTAL' : 'INGRESAR'}
+              </Link>
             </nav>
           )}
 
@@ -163,6 +183,26 @@ export default function Header() {
               </Link>
             );
           })}
+          <Link
+            href={portalHref}
+            onClick={() => setMenuOpen(false)}
+            style={{
+              display: 'block',
+              background: 'none',
+              border: '1.5px solid #C9922A',
+              color: '#C9922A',
+              fontSize: 14,
+              fontWeight: 700,
+              textDecoration: 'none',
+              letterSpacing: '0.08em',
+              padding: '13px 16px',
+              borderRadius: 6,
+              marginTop: 8,
+              textAlign: 'center',
+            }}
+          >
+            {session ? 'MI PORTAL' : 'INGRESAR'}
+          </Link>
         </div>
       )}
     </>
