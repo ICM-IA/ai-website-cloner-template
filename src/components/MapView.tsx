@@ -25,7 +25,6 @@ interface MapViewProps {
 }
 
 export default function MapView({ projects, selectedProject, onSelect, mapCenter }: MapViewProps) {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const mapRef = useRef<HTMLDivElement>(null);
   const mapInstanceRef = useRef<unknown>(null);
   const markersRef = useRef<{ marker: unknown; id: number }[]>([]);
@@ -34,6 +33,7 @@ export default function MapView({ projects, selectedProject, onSelect, mapCenter
   const onSelectRef = useRef(onSelect);
   useEffect(() => { onSelectRef.current = onSelect; });
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const createIcon = (L: any, isSelected: boolean) =>
     L.divIcon({
       className: '',
@@ -173,7 +173,6 @@ export default function MapView({ projects, selectedProject, onSelect, mapCenter
       const m = marker as { setIcon: (icon: unknown) => void };
       m.setIcon(createIcon(L, selectedProject !== null && id === selectedProject.id));
     });
-  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedProject]);
 
   // ── Fly to mapCenter when market changes ───────────────────────────────────

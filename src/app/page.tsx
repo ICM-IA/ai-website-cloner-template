@@ -39,6 +39,63 @@ const countries = [
   { name: 'Emiratos Árabes', flag: 'https://flagcdn.com/w80/ae.png' },
 ];
 
+const projects = [
+  {
+    flag: 'br', country: 'BRASIL', city: 'MARAGOGI · ALAGOAS',
+    name: 'Orama', badge: null,
+    subtitle: 'Primera línea de mar · Frente al Camino de Moisés',
+    price: 'USD 90.000',
+    mainImage: '/images/orama-fachada-mar.png',
+    thumbs: ['/images/orama-insercion.png', '/images/orama-piscar-01.png', '/images/orama-rooftop.png'],
+    payments: [['15%', 'contrato'], ['25%', '42 cuotas'], ['15%', '7 semestrales'], ['45%', 'llaves']],
+  },
+  {
+    flag: 'us', country: 'EE.UU.', city: 'ORLANDO',
+    name: 'GZ Tower', badge: '✓ Airbnb',
+    subtitle: '5 min de Universal Studios · Entrega 3Q 2028 · Amueblado y equipado',
+    price: 'USD 220.000',
+    mainImage: '/images/gz-page-2.jpg',
+    thumbs: ['/images/gz-page-3.jpg', '/images/gz-page-4.jpg', '/images/gz-page-1.jpg'],
+    payments: [['20%', 'contrato'], ['10%', '90 días de la firma'], ['10%', '9 meses de la firma'], ['10%', 'top off'], ['50%', 'al cierre — 3Q 2028']],
+  },
+  {
+    flag: 'br', country: 'BRASIL', city: 'MARAGOGI · ALAGOAS',
+    name: 'Quinta da Mangueiras', badge: null,
+    subtitle: 'Primera línea de mar · Amueblado y equipado · 48 cuotas',
+    price: 'USD 75.000',
+    mainImage: '/images/quinta-fachada-ocean.jpg',
+    thumbs: ['/images/quinta-vista-lateral.jpg', '/images/quinta-hall.jpg', '/images/quinta-beachclub.jpg'],
+    payments: [['10%', 'contrato'], ['90%', '48 cuotas']],
+  },
+  {
+    flag: 'us', country: 'EE.UU.', city: 'BRICKELL · MIAMI',
+    name: 'Parkside Residence', badge: '✓ Airbnb',
+    subtitle: 'Brickell Key · Entrega 2Q 2028 · Amueblado y equipado',
+    price: 'USD 435.000',
+    mainImage: '/images/parkside-exterior-1.jpg',
+    thumbs: ['/images/parkside-exterior-2.jpg', '/images/parkside-interior.jpg', '/images/parkside-rooftop.jpg'],
+    payments: [['20%', 'contrato'], ['10%', '90 días de la firma'], ['10%', 'top off'], ['40%', 'al cierre — 2Q 2028']],
+  },
+  {
+    flag: 'br', country: 'BRASIL', city: 'CANASVIEIRAS · FLORIANÓPOLIS',
+    name: 'Essenzia', badge: null,
+    subtitle: '200 mts del mar · Solo cuotas · Sin banco ni historial',
+    price: 'USD 67.000',
+    mainImage: '/images/essenzia-fachada-dia.png',
+    thumbs: ['/images/essenzia-fachada-noite.png', '/images/essenzia-fachada-mar.png', '/images/essenzia-cobertura-mar.png'],
+    payments: [['100%', '40 cuotas de USD 1.675']],
+  },
+  {
+    flag: 'us', country: 'EE.UU.', city: 'MIAMI',
+    name: 'Nobe Parc Residence', badge: '✓ Airbnb',
+    subtitle: '200 mts del mar · Entrega Q2 2029 · Amueblado y equipado',
+    price: 'USD 550.000',
+    mainImage: '/images/nobe-tower.jpg',
+    thumbs: ['/images/nobe-location.jpg', '/images/nobe-residences.jpg', '/images/nobe-amenities.jpg'],
+    payments: [['20%', 'contrato'], ['10%', 'inicio de obra — Q1 2027'], ['10%', 'top off — Q3 2028'], ['60%', 'al cierre — Q2 2029']],
+  },
+];
+
 const easeOut = [0.22, 1, 0.36, 1] as const;
 
 function CountUpStat({ value, suffix, label }: { value: number; suffix: string; label: string }) {
@@ -209,11 +266,31 @@ const faqs = [
 const BOOKING_SRC = 'https://api.icm-ia.com/widget/booking/eUHMDjB5oFxtYa1y7Bbd';
 
 export default function Page() {
+  const [activeImgs, setActiveImgs] = useState<number[]>(projects.map(() => 0));
   const [showReviewModal, setShowReviewModal] = useState(false);
   const [showCalendar, setShowCalendar] = useState(false);
   const [faqOpen, setFaqOpen] = useState<number | null>(null);
   const [testimonialsPage, setTestimonialsPage] = useState(0);
   const videoRef = useRef<HTMLVideoElement>(null);
+  const oportCarouselRef = useRef<HTMLDivElement>(null);
+  const slideOport = (dir: 1 | -1) => {
+    const el = oportCarouselRef.current;
+    if (!el) return;
+    const amount = (el.offsetWidth + 20) / 3;
+    const maxScroll = el.scrollWidth - el.offsetWidth;
+    const next = el.scrollLeft + dir * amount;
+    el.scrollTo({ left: Math.max(0, Math.min(next, maxScroll)), behavior: 'smooth' });
+  };
+
+  useEffect(() => {
+    const t = setInterval(() => {
+      setActiveImgs(prev => prev.map((active, i) => {
+        const total = projects[i].thumbs.length + 1;
+        return (active + 1) % total;
+      }));
+    }, 3000);
+    return () => clearInterval(t);
+  }, []);
 
   useEffect(() => {
     const vid = videoRef.current;
@@ -335,113 +412,70 @@ export default function Page() {
             <p style={{ fontSize: 14, color: 'rgba(239,239,239,0.45)', maxWidth: 520, margin: '0 auto' }}>Proyectos seleccionados por nuestro equipo según retorno, etapa y mercado. Actualizamos cada mes.</p>
           </div>
 
-          {/* USA */}
-          <p style={{ fontSize: 11, fontWeight: 700, color: 'rgba(239,239,239,0.3)', letterSpacing: '0.12em', marginBottom: 16 }}>🇺🇸 ESTADOS UNIDOS — FLORIDA</p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 24, marginBottom: 48 }}>
-
-            {/* GZ Tower */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0d1a2e,#131326)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🏙️</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 4 }}>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em' }}>ORLANDO</span>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#22c55e', background: 'rgba(34,197,94,0.1)', border: '1px solid rgba(34,197,94,0.25)', borderRadius: 20, padding: '2px 8px' }}>✓ Airbnb</span>
+          {/* Carousel */}
+          <div style={{ position: 'relative' }}>
+            <button onClick={() => slideOport(-1)} style={{ position: 'absolute', left: -20, top: '40%', transform: 'translateY(-50%)', width: 44, height: 44, borderRadius: '50%', background: 'rgba(0,0,0,0.7)', border: '1px solid rgba(201,146,42,0.4)', color: '#C9922A', fontSize: 22, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2 }}>‹</button>
+            <button onClick={() => slideOport(1)}  style={{ position: 'absolute', right: -20, top: '40%', transform: 'translateY(-50%)', width: 44, height: 44, borderRadius: '50%', background: 'rgba(0,0,0,0.7)', border: '1px solid rgba(201,146,42,0.4)', color: '#C9922A', fontSize: 22, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2 }}>›</button>
+          <div ref={oportCarouselRef} className="oport-carousel" style={{ display: 'flex', gap: 20, overflowX: 'auto', scrollSnapType: 'x mandatory', WebkitOverflowScrolling: 'touch', paddingBottom: 4 }}>
+            {projects.map((p, i) => (
+              <div key={i} className="lion-hover-card" style={{ flex: '0 0 calc(33.333% - 14px)', minWidth: 300, scrollSnapAlign: 'start', background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+                {/* Image + flag badge + thumbnails */}
+                {(() => {
+                  const allImgs = [p.mainImage, ...p.thumbs];
+                  const active = activeImgs[i] ?? 0;
+                  return (
+                    <div style={{ position: 'relative', height: 200, overflow: 'hidden', flexShrink: 0 }}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={allImgs[active]} alt={p.name} style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'opacity 0.3s ease' }} />
+                      {/* Flag badge top-left */}
+                      <div style={{ position: 'absolute', top: 10, left: 10, display: 'flex', alignItems: 'center', gap: 6, background: 'rgba(0,0,0,0.55)', backdropFilter: 'blur(6px)', borderRadius: 20, padding: '4px 10px' }}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={`https://flagcdn.com/w40/${p.flag}.png`} alt={p.country} style={{ width: 20, height: 14, objectFit: 'cover', borderRadius: 2, display: 'block' }} />
+                        <span style={{ fontSize: 10, fontWeight: 700, color: '#efefef', letterSpacing: '0.06em' }}>{p.country}</span>
+                      </div>
+                      {/* Thumbnails bottom-right — clickeables */}
+                      <div style={{ position: 'absolute', bottom: 8, right: 8, display: 'flex', gap: 4 }}>
+                        {allImgs.map((src, ti) => (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            key={ti} src={src} alt=""
+                            onClick={() => setActiveImgs(prev => prev.map((v, pi) => pi === i ? ti : v))}
+                            style={{ width: 44, height: 36, objectFit: 'cover', borderRadius: 4, cursor: 'pointer',
+                              border: ti === active ? '2px solid #C9922A' : '1.5px solid rgba(255,255,255,0.3)',
+                              opacity: ti === active ? 1 : 0.7,
+                              transition: 'border 0.2s, opacity 0.2s' }}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })()}
+                {/* Body */}
+                <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 4 }}>
+                    <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em' }}>{p.city}</span>
+                    {p.badge && <span style={{ fontSize: 10, fontWeight: 700, color: '#22c55e', background: 'rgba(34,197,94,0.1)', border: '1px solid rgba(34,197,94,0.25)', borderRadius: 20, padding: '2px 8px' }}>{p.badge}</span>}
+                  </div>
+                  <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>{p.name}</p>
+                  <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>{p.subtitle}</p>
+                  <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 6, flexGrow: 1 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}>
+                      <span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Valor desde:</span>
+                      <span style={{ fontSize: 13, fontWeight: 800, color: '#C9922A' }}>{p.price}</span>
+                    </div>
+                    <p style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.3)', letterSpacing: '0.08em', margin: '2px 0 4px' }}>FORMA DE PAGO</p>
+                    {p.payments.map(([pct, label]) => (
+                      <div key={label} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <span style={{ fontSize: 11, color: 'rgba(239,239,239,0.35)' }}>{label}</span>
+                        <span style={{ fontSize: 11, fontWeight: 700, color: 'rgba(239,239,239,0.7)' }}>{pct}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <a href="/contacto" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: '#C9922A', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#101010', textDecoration: 'none' }}>Consultar sobre este proyecto →</a>
                 </div>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>GZ Tower</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>5 min de Universal Studios · Entrega 3Q 2028 · Amueblado y equipado</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 220.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 44.000 (20%)</span></div>
-                </div>
-                <a href="https://drive.google.com/file/d/1v6cjbpkW0uyrAziYL4zRTyVK0TZ1nD8m/view" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
               </div>
-            </div>
-
-            {/* Parkside Residence */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0d1a2e,#131326)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🌆</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 4 }}>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em' }}>BRICKELL · MIAMI</span>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#22c55e', background: 'rgba(34,197,94,0.1)', border: '1px solid rgba(34,197,94,0.25)', borderRadius: 20, padding: '2px 8px' }}>✓ Airbnb</span>
-                </div>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>Parkside Residence</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>Brickell Key · Entrega 2Q 2028 · Amueblado y equipado</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 435.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 87.000 (20%)</span></div>
-                </div>
-                <a href="https://drive.google.com/file/d/1hiPBC8dxD0nXGH6cMFS9EUH7NY1Bygxk/view" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
-              </div>
-            </div>
-
-            {/* Nobe Parc */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0d1a2e,#131326)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🌊</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 4 }}>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em' }}>MIAMI</span>
-                  <span style={{ fontSize: 10, fontWeight: 700, color: '#22c55e', background: 'rgba(34,197,94,0.1)', border: '1px solid rgba(34,197,94,0.25)', borderRadius: 20, padding: '2px 8px' }}>✓ Airbnb</span>
-                </div>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>Nobe Parc Residence</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>200 mts del mar · Entrega Q2 2029 · Amueblado y equipado</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 550.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 110.000 (20%)</span></div>
-                </div>
-                <a href="https://nobe-parc.com/#gallary" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
-              </div>
-            </div>
+            ))}
           </div>
-
-          {/* Brasil */}
-          <p style={{ fontSize: 11, fontWeight: 700, color: 'rgba(239,239,239,0.3)', letterSpacing: '0.12em', marginBottom: 16 }}>🇧🇷 BRASIL</p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 24 }}>
-
-            {/* Orama */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0a1a10,#0d1a0d)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🏖️</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em', marginBottom: 4, display: 'block' }}>MARAGOGI · ALAGOAS</span>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>Orama</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>Primera línea de mar · Frente al Camino de Moisés</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 90.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 13.500 (15%)</span></div>
-                </div>
-                <a href="https://drive.google.com/drive/folders/1_iIlbH327wY4iwEcgtrbEk2q6D315X9C" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
-              </div>
-            </div>
-
-            {/* Quinta da Mangueiras */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0a1a10,#0d1a0d)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🌴</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em', marginBottom: 4, display: 'block' }}>MARAGOGI · ALAGOAS</span>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>Quinta da Mangueiras</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>Primera línea de mar · Amueblado y equipado · 48 cuotas</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 75.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 7.500 (10%)</span></div>
-                </div>
-                <a href="https://drive.google.com/drive/folders/1Ud5jzY06dCeXgs8wY_8BC8ZVrseLknR1" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
-              </div>
-            </div>
-
-            {/* Essenzia */}
-            <div style={{ background: '#0d0d0d', border: '1px solid rgba(201,146,42,0.2)', borderRadius: 16, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: 160, background: 'linear-gradient(135deg,#0a1a10,#0d1a0d)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 48 }}>🌊</div>
-              <div style={{ padding: '20px 22px', flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <span style={{ fontSize: 10, fontWeight: 700, color: '#C9922A', letterSpacing: '0.1em', marginBottom: 4, display: 'block' }}>CANASVIEIRAS · FLORIANÓPOLIS</span>
-                <p style={{ fontSize: 18, fontWeight: 800, color: '#efefef', margin: '4px 0 4px' }}>Essenzia</p>
-                <p style={{ fontSize: 12, color: 'rgba(239,239,239,0.4)', margin: '0 0 16px', lineHeight: 1.6 }}>200 mts del mar · Solo cuotas · Sin banco ni historial</p>
-                <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 14, display: 'flex', flexDirection: 'column', gap: 7, flexGrow: 1 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Precio desde:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#C9922A' }}>USD 67.000</span></div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ fontSize: 11, color: 'rgba(239,239,239,0.4)' }}>Ingresás con:</span><span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e' }}>USD 1.675/mes (40 cuotas)</span></div>
-                </div>
-                <a href="https://drive.google.com/drive/u/1/folders/1ThySG_Zbk6ZfnJKQpC894dZN_cOkKIzL" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textAlign: 'center', marginTop: 16, padding: '10px', background: 'rgba(201,146,42,0.1)', border: '1px solid rgba(201,146,42,0.3)', borderRadius: 8, fontSize: 12, fontWeight: 700, color: '#C9922A', textDecoration: 'none' }}>Ver brochure →</a>
-              </div>
-            </div>
           </div>
 
           <div style={{ textAlign: 'center', marginTop: 40 }}>
@@ -582,7 +616,7 @@ export default function Page() {
                           <span style={{ color: '#C9922A', fontSize: 12 }}>★★★★★</span>
                         </div>
                       </div>
-                      <p style={{ fontSize: 13, color: 'rgba(239,239,239,0.72)', lineHeight: 1.8, margin: 0, fontStyle: 'italic', flexGrow: 1 }}>"{t.text}"</p>
+                      <p style={{ fontSize: 13, color: 'rgba(239,239,239,0.72)', lineHeight: 1.8, margin: 0, fontStyle: 'italic', flexGrow: 1 }}>&ldquo;{t.text}&rdquo;</p>
                     </div>
                   ))}
                 </div>

@@ -14,7 +14,9 @@ export default function AsesorReferidosPage() {
     setLoading(false);
   }
 
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => { load(); }, []);
+  /* eslint-enable react-hooks/set-state-in-effect */
 
   async function close(referralId: string) {
     await fetch('/api/advisor/referrals', {

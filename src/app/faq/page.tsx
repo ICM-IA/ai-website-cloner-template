@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useRef, useCallback, useMemo } from 'react';
-import Link from 'next/link';
 import React from 'react';
 import dynamic from 'next/dynamic';
 const FinancialBg = dynamic(() => import('@/components/FinancialBg'), { ssr: false });
@@ -212,7 +211,7 @@ export default function FaqPage() {
   const toggleItem = useCallback((id: string) => {
     setOpenItems(prev => {
       const next = new Set(prev);
-      next.has(id) ? next.delete(id) : next.add(id);
+      if (next.has(id)) { next.delete(id); } else { next.add(id); }
       return next;
     });
   }, []);

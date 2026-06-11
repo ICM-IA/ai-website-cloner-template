@@ -23,11 +23,13 @@ export default function SubirPage() {
     fetch('/api/advisor/clients?status=ACTIVE').then(r => r.json()).then(setClients);
   }, []);
 
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
     if (!clientId) { setProjects([]); setProjectId(''); return; }
     fetch(`/api/advisor/projects?userId=${clientId}`).then(r => r.json()).then(setProjects);
     setProjectId('');
   }, [clientId]);
+  /* eslint-enable react-hooks/set-state-in-effect */
 
   const inputStyle: React.CSSProperties = {
     width: '100%', background: '#0d0d0d', border: '1px solid #2a2a2a', borderRadius: 4,

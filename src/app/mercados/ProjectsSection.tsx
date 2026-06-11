@@ -682,29 +682,10 @@ const now = new Date();
 const monthNames = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 const currentMonth = `${monthNames[now.getMonth()]} ${now.getFullYear()}`;
 
-// ── Filter config ────────────────────────────────────────────────────────────
-const ZONA_OPTIONS = [
-  { value: 'all',          label: 'Todos los mercados' },
-  { value: 'usa',          label: 'EEUU — Florida' },
-  { value: 'brasil-nord',  label: 'Brasil — Nordeste' },
-  { value: 'brasil-sur',   label: 'Brasil — Sur SC' },
-  { value: 'argentina',    label: 'Argentina' },
-  { value: 'dubai',        label: 'Emiratos Árabes' },
-  { value: 'espana',       label: 'España' },
-  { value: 'uruguay',      label: 'Uruguay' },
-  { value: 'paraguay',     label: 'Paraguay' },
-];
 
-const TIPO_OPTIONS = [
-  { value: 'all',           label: 'Todos' },
-  { value: 'en-obra',       label: 'En obra / Pozo' },
-  { value: 'pre-const',     label: 'Pre-construcción' },
-  { value: 'terminado',     label: 'Terminado' },
-];
-
-const MARKET_TO_ZONA: Record<string, string> = {
+const MARKET_TO_PAIS: Record<string, string> = {
   'Estados Unidos': 'usa',
-  'Brasil':         'all',   // Brasil tiene dos zonas → mostrar todas
+  'Brasil':         'brasil',
   'Argentina':      'argentina',
   'Emiratos Árabes':'dubai',
   'España':         'espana',
@@ -715,68 +696,135 @@ const MARKET_TO_ZONA: Record<string, string> = {
   'Italia':         'all',
 };
 
-const ZONA_MAP_CENTER: Record<string, { lat: number; lng: number; zoom: number }> = {
-  usa:         { lat: 25.9, lng: -80.2, zoom: 9  },
-  'brasil-nord':{ lat: -9,  lng: -35.5, zoom: 7  },
-  'brasil-sur': { lat: -27.3,lng:-48.5, zoom: 9  },
-  argentina:   { lat: -34.6,lng: -58.5, zoom: 9  },
-  dubai:       { lat: 25.2, lng:  55.3, zoom: 10 },
-  espana:      { lat: 41.4, lng:   2.2, zoom: 11 },
-  uruguay:     { lat: -34.9,lng: -54.9, zoom: 11 },
-  paraguay:    { lat: -25.3,lng: -57.5, zoom: 11 },
+const MAP_CENTER_BY_PAIS: Record<string, { lat: number; lng: number; zoom: number }> = {
+  usa:       { lat: 25.9,  lng: -80.2, zoom: 9  },
+  brasil:    { lat: -15,   lng: -47,   zoom: 4  },
+  argentina: { lat: -34.6, lng: -58.5, zoom: 9  },
+  dubai:     { lat: 25.2,  lng:  55.3, zoom: 10 },
+  espana:    { lat: 41.4,  lng:   2.2, zoom: 11 },
+  uruguay:   { lat: -34.9, lng: -54.9, zoom: 11 },
+  paraguay:  { lat: -25.3, lng: -57.5, zoom: 11 },
 };
 
-function applyZona(p: Project, zona: string): boolean {
-  switch (zona) {
-    case 'usa':          return p.country === 'USA';
-    case 'brasil-nord':  return p.country === 'Brasil' && p.zone === 'Nordeste';
-    case 'brasil-sur':   return p.country === 'Brasil' && p.zone === 'Sur SC';
-    case 'argentina':    return p.country === 'Argentina';
-    case 'dubai':        return p.country === 'Dubái';
-    case 'espana':       return p.country === 'España';
-    case 'uruguay':      return p.country === 'Uruguay';
-    case 'paraguay':     return p.country === 'Paraguay';
-    default:             return true; // 'all'
-  }
-}
-
-function applyTipo(p: Project, tipo: string): boolean {
-  switch (tipo) {
-    case 'en-obra':   return p.estado === 'En obra';
-    case 'pre-const': return p.estado === 'Pre-construcción';
-    case 'terminado': return p.estado === 'Terminado' || p.estado === 'Completado';
-    default:          return true;
-  }
-}
+const MAP_CENTER_BY_MERCADO: Record<string, { lat: number; lng: number; zoom: number }> = {
+  nordeste:    { lat: -9,    lng: -35.5, zoom: 7  },
+  'sur-sc':    { lat: -27.3, lng: -48.5, zoom: 9  },
+  brickell:    { lat: 25.765,lng: -80.2, zoom: 13 },
+  hallandale:  { lat: 25.98, lng: -80.15,zoom: 12 },
+  hollywood:   { lat: 26.01, lng: -80.14,zoom: 12 },
+  'miami-beach':{ lat: 25.79,lng: -80.13,zoom: 13 },
+  wynwood:     { lat: 25.80, lng: -80.20,zoom: 13 },
+  midtown:     { lat: 25.81, lng: -80.19,zoom: 14 },
+  orlando:     { lat: 28.54, lng: -81.38,zoom: 12 },
+};
 
 export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSectionProps) {
-  const [zona,   setZona]   = useState('all');
-  const [tipo,   setTipo]   = useState('all');
-  const [selected, setSelected]     = useState<Project | null>(null);
-  const [modalProject, setModalProject] = useState<Project | null>(null);
+  const [pais,       setPais]       = useState('all');
+  const [mercado,    setMercado]    = useState('all');
+  const [estadoObra, setEstadoObra] = useState('all');
+  const [presupuesto,setPresupuesto]= useState('all');
+  const [cuotasF,    setCuotasF]    = useState('all');
+  const [entregaF,   setEntregaF]   = useState('all');
+  const [selected,   setSelected]   = useState<Project | null>(null);
+  const [modalProject,setModalProject] = useState<Project | null>(null);
   const isFirstRender = useRef(true);
 
-  // When user clicks a market in the two-panel, sync zona (skip first mount so default = all)
+  // Sync with market selector from /mercados page
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
     if (isFirstRender.current) { isFirstRender.current = false; return; }
-    setZona(MARKET_TO_ZONA[selectedMarket] ?? 'all');
-    setTipo('all');
-    setSelected(null); // clear map card when filter changes
+    setPais(MARKET_TO_PAIS[selectedMarket] ?? 'all');
+    setMercado('all'); setEstadoObra('all'); setPresupuesto('all');
+    setCuotasF('all'); setEntregaF('all'); setSelected(null);
   }, [selectedMarket]);
+  /* eslint-enable react-hooks/set-state-in-effect */
+
+  // Mercado options — contextual per país
+  const mercadoOptions: { value: string; label: string }[] | null =
+    pais === 'usa' ? [
+      { value: 'all',          label: 'Toda Florida'    },
+      { value: 'brickell',     label: 'Brickell, Miami' },
+      { value: 'hallandale',   label: 'Hallandale'      },
+      { value: 'hollywood',    label: 'Hollywood'       },
+      { value: 'miami-beach',  label: 'Miami Beach'     },
+      { value: 'wynwood',      label: 'Wynwood'         },
+      { value: 'midtown',      label: 'Midtown Miami'   },
+      { value: 'orlando',      label: 'Orlando'         },
+    ]
+    : pais === 'brasil' ? [
+      { value: 'all',      label: 'Todo Brasil'       },
+      { value: 'nordeste', label: 'Nordeste (PE/AL)'  },
+      { value: 'sur-sc',   label: 'Sur — SC'          },
+    ]
+    : null;
 
   // Build filtered list
-  const filtered = projects.filter(p => applyZona(p, zona) && applyTipo(p, tipo));
+  const countryByPais: Record<string, string> = {
+    usa: 'USA', brasil: 'Brasil', argentina: 'Argentina',
+    dubai: 'Dubái', espana: 'España', uruguay: 'Uruguay', paraguay: 'Paraguay',
+  };
+  const filtered = projects.filter(p => {
+    if (pais !== 'all' && p.country !== countryByPais[pais]) return false;
+    if (mercado !== 'all') {
+      if (mercado === 'nordeste'    && !(p.country === 'Brasil' && p.zone === 'Nordeste')) return false;
+      if (mercado === 'sur-sc'      && !(p.country === 'Brasil' && p.zone === 'Sur SC'))   return false;
+      if (mercado === 'brickell'    && !p.city.toLowerCase().includes('brickell'))          return false;
+      if (mercado === 'hallandale'  && !p.city.toLowerCase().includes('hallandale'))        return false;
+      if (mercado === 'hollywood'   && !p.city.toLowerCase().includes('hollywood'))         return false;
+      if (mercado === 'miami-beach' && !p.city.toLowerCase().includes('miami beach'))       return false;
+      if (mercado === 'wynwood'     && !p.city.toLowerCase().includes('wynwood'))           return false;
+      if (mercado === 'midtown'     && !p.city.toLowerCase().includes('midtown'))           return false;
+      if (mercado === 'orlando'     && !p.city.toLowerCase().includes('orlando'))           return false;
+    }
+    if (estadoObra !== 'all') {
+      if (estadoObra === 'pre-const' && p.estado !== 'Pre-construcción') return false;
+      if (estadoObra === 'en-obra'   && p.estado !== 'En obra')           return false;
+      if (estadoObra === 'terminado' && !['Terminado','Completado'].includes(p.estado)) return false;
+    }
+    if (presupuesto !== 'all') {
+      if (presupuesto === 'under100k'  && p.priceNum >= 100000)                           return false;
+      if (presupuesto === '100-300k'   && (p.priceNum < 100000  || p.priceNum >= 300000)) return false;
+      if (presupuesto === '300-600k'   && (p.priceNum < 300000  || p.priceNum >= 600000)) return false;
+      if (presupuesto === 'over600k'   && p.priceNum < 600000)                            return false;
+    }
+    if (cuotasF !== 'all') {
+      const hasCuotas = p.financiacion.includes('cuota') || p.financiacion.includes('+') ||
+                        p.financiacion === '50/50' || p.financiacion === 'Directa' || p.financiacion === 'En pesos';
+      if (cuotasF === 'si' && !hasCuotas) return false;
+      if (cuotasF === 'no' && hasCuotas)  return false;
+    }
+    if (entregaF !== 'all') {
+      if (entregaF === '2030+') { if (parseInt(p.entrega) < 2030) return false; }
+      else if (p.entrega !== entregaF) return false;
+    }
+    return true;
+  });
 
-  // Derive map center from zona
-  const mapCenter = zona !== 'all' ? (ZONA_MAP_CENTER[zona] ?? undefined) : undefined;
+  // Map center
+  const mapCenter = mercado !== 'all' ? MAP_CENTER_BY_MERCADO[mercado]
+    : pais !== 'all' ? MAP_CENTER_BY_PAIS[pais] : undefined;
 
-  // Zona label for title
-  const zonaLabel = ZONA_OPTIONS.find(o => o.value === zona)?.label ?? 'Todos los mercados';
+  const clearAll = () => {
+    setPais('all'); setMercado('all'); setEstadoObra('all');
+    setPresupuesto('all'); setCuotasF('all'); setEntregaF('all'); setSelected(null);
+  };
 
   const selectStyle: React.CSSProperties = {
-    background: '#1a1a2e', border: '1px solid rgba(255,255,255,0.12)',
-    borderRadius: 6, padding: '7px 12px', color: '#efefef', fontSize: 12,
-    cursor: 'pointer', outline: 'none', minWidth: 160,
+    background: '#0d0d0d', border: '1px solid rgba(255,255,255,0.12)',
+    borderRadius: 6, padding: '6px 10px', color: '#efefef', fontSize: 11,
+    cursor: 'pointer', outline: 'none',
+  };
+  const chipActive: React.CSSProperties = {
+    background: 'rgba(201,146,42,0.18)', border: '1.5px solid #C9922A',
+    borderRadius: 20, padding: '5px 12px', color: '#C9922A',
+    fontSize: 11, fontWeight: 700, cursor: 'pointer', transition: 'all 0.15s',
+    WebkitTapHighlightColor: 'transparent',
+  };
+  const chipInactive: React.CSSProperties = {
+    background: 'rgba(255,255,255,0.04)', border: '1.5px solid rgba(255,255,255,0.1)',
+    borderRadius: 20, padding: '5px 12px', color: 'rgba(239,239,239,0.6)',
+    fontSize: 11, fontWeight: 700, cursor: 'pointer', transition: 'all 0.15s',
+    WebkitTapHighlightColor: 'transparent',
   };
 
   return (
@@ -786,52 +834,124 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
         {/* Title */}
         <div style={{ paddingTop: 52, marginBottom: 28 }}>
           <h2 style={{ fontSize: 34, fontWeight: 800, color: '#efefef', marginBottom: 6, lineHeight: 1.1 }}>
-            Proyectos activos —{' '}
-            <span style={{ color: '#C9922A' }}>{zonaLabel}</span>
+            Proyectos activos
+            {pais !== 'all' && <> — <span style={{ color: '#C9922A' }}>{countryByPais[pais]}</span></>}
           </h2>
           <p style={{ fontSize: 13, color: 'rgba(239,239,239,0.35)', margin: 0 }}>
             {currentMonth} · {filtered.length} {filtered.length === 1 ? 'proyecto' : 'proyectos'} disponibles
           </p>
         </div>
 
-        {/* Filter bar */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28, flexWrap: 'wrap' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12, color: 'rgba(239,239,239,0.5)' }}>
-            <span style={{ fontWeight: 600 }}>Zona:</span>
-            <select value={zona} onChange={e => setZona(e.target.value)} style={selectStyle}>
-              {ZONA_OPTIONS.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
-            </select>
-          </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12, color: 'rgba(239,239,239,0.5)' }}>
-            <span style={{ fontWeight: 600 }}>Tipo:</span>
-            <select value={tipo} onChange={e => setTipo(e.target.value)} style={selectStyle}>
-              {TIPO_OPTIONS.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
-            </select>
-          </div>
-          {/* Quick country buttons */}
-          <div style={{ display: 'flex', gap: 8 }}>
+        {/* ── Filter panel ── */}
+        <div style={{ background: '#131326', border: '1px solid rgba(201,146,42,0.15)', borderRadius: 14, padding: '18px 22px', marginBottom: 28 }}>
+
+          {/* Row 1: País + Mercado */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap', marginBottom: 14 }}>
+            <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em', minWidth: 44 }}>PAÍS</span>
             {[
-              { label: 'USA',    value: 'usa',  flag: 'us' },
-              { label: 'Brasil', value: 'brasil-nord', flag: 'br' },
+              { value: 'all',       label: 'Todos',     flag: null },
+              { value: 'usa',       label: 'EE.UU.',    flag: 'us' },
+              { value: 'brasil',    label: 'Brasil',    flag: 'br' },
+              { value: 'argentina', label: 'Argentina', flag: 'ar' },
+              { value: 'dubai',     label: 'Dubái',     flag: 'ae' },
+              { value: 'espana',    label: 'España',    flag: 'es' },
+              { value: 'uruguay',   label: 'Uruguay',   flag: 'uy' },
+              { value: 'paraguay',  label: 'Paraguay',  flag: 'py' },
             ].map(c => (
               <button key={c.value}
-                onClick={() => setZona(zona === c.value ? 'all' : c.value)}
-                style={{ display: 'flex', alignItems: 'center', gap: 6, background: zona === c.value ? 'rgba(201,146,42,0.15)' : '#1a1a2e', border: `1.5px solid ${zona === c.value ? '#C9922A' : 'rgba(255,255,255,0.1)'}`, borderRadius: 20, padding: '6px 14px', color: '#efefef', fontSize: 12, fontWeight: 700, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`https://flagcdn.com/w40/${c.flag}.png`} alt={c.label} style={{ width: 20, height: 14, objectFit: 'cover', borderRadius: 2 }} />
+                onClick={() => { setPais(c.value); setMercado('all'); setSelected(null); }}
+                style={pais === c.value ? { ...chipActive, display: 'flex', alignItems: 'center', gap: 5 } : { ...chipInactive, display: 'flex', alignItems: 'center', gap: 5 }}>
+                {c.flag && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={`https://flagcdn.com/w40/${c.flag}.png`} alt="" style={{ width: 18, height: 12, objectFit: 'cover', borderRadius: 2 }} />
+                )}
                 {c.label}
               </button>
             ))}
-            <button
-              onClick={() => setZona('all')}
-              style={{ background: zona === 'all' ? 'rgba(201,146,42,0.15)' : '#1a1a2e', border: `1.5px solid ${zona === 'all' ? '#C9922A' : 'rgba(255,255,255,0.1)'}`, borderRadius: 20, padding: '6px 14px', color: '#efefef', fontSize: 12, fontWeight: 700, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
-              Todos los mercados
-            </button>
+
+            {/* Mercado dropdown — contextual */}
+            {mercadoOptions && (
+              <>
+                <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em', marginLeft: 6 }}>MERCADO</span>
+                <select value={mercado} onChange={e => { setMercado(e.target.value); setSelected(null); }} style={selectStyle}>
+                  {mercadoOptions.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
+                </select>
+              </>
+            )}
           </div>
 
-          <span style={{ marginLeft: 'auto', fontSize: 12, color: 'rgba(239,239,239,0.35)', fontWeight: 600 }}>
-            {filtered.length} proyectos encontrados
-          </span>
+          {/* Divider */}
+          <div style={{ height: 1, background: 'rgba(255,255,255,0.06)', marginBottom: 14 }} />
+
+          {/* Row 2: Estado + Presupuesto + Cuotas + Entrega + Clear */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+
+            {/* Estado de obra */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em' }}>ESTADO</span>
+              {[
+                { value: 'all',       label: 'Todos'   },
+                { value: 'pre-const', label: 'Pozo'    },
+                { value: 'en-obra',   label: 'En obra' },
+              ].map(o => (
+                <button key={o.value} onClick={() => setEstadoObra(o.value)}
+                  style={estadoObra === o.value ? chipActive : chipInactive}>{o.label}</button>
+              ))}
+            </div>
+
+            <div style={{ width: 1, height: 22, background: 'rgba(255,255,255,0.08)' }} />
+
+            {/* Presupuesto */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em' }}>PRESUPUESTO</span>
+              <select value={presupuesto} onChange={e => setPresupuesto(e.target.value)} style={selectStyle}>
+                <option value="all">Cualquier precio</option>
+                <option value="under100k">Hasta USD 100K</option>
+                <option value="100-300k">USD 100K – 300K</option>
+                <option value="300-600k">USD 300K – 600K</option>
+                <option value="over600k">Más de USD 600K</option>
+              </select>
+            </div>
+
+            <div style={{ width: 1, height: 22, background: 'rgba(255,255,255,0.08)' }} />
+
+            {/* Cuotas */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em' }}>CUOTAS</span>
+              {[
+                { value: 'all', label: 'Todos'       },
+                { value: 'si',  label: 'Con cuotas'  },
+                { value: 'no',  label: 'Sin cuotas'  },
+              ].map(o => (
+                <button key={o.value} onClick={() => setCuotasF(o.value)}
+                  style={cuotasF === o.value ? chipActive : chipInactive}>{o.label}</button>
+              ))}
+            </div>
+
+            <div style={{ width: 1, height: 22, background: 'rgba(255,255,255,0.08)' }} />
+
+            {/* Fecha de entrega */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ fontSize: 10, fontWeight: 700, color: 'rgba(239,239,239,0.35)', letterSpacing: '0.1em' }}>ENTREGA</span>
+              <select value={entregaF} onChange={e => setEntregaF(e.target.value)} style={selectStyle}>
+                <option value="all">Cualquier año</option>
+                <option value="2026">2026</option>
+                <option value="2027">2027</option>
+                <option value="2028">2028</option>
+                <option value="2029">2029</option>
+                <option value="2030+">2030+</option>
+              </select>
+            </div>
+
+            {/* Clear + count */}
+            <button onClick={clearAll}
+              style={{ marginLeft: 'auto', fontSize: 11, color: 'rgba(239,239,239,0.35)', background: 'none', border: 'none', cursor: 'pointer', textDecoration: 'underline', fontWeight: 600, padding: '4px 0' }}>
+              Limpiar filtros
+            </button>
+            <span style={{ fontSize: 12, fontWeight: 700, color: 'rgba(239,239,239,0.5)', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: 20, padding: '4px 12px' }}>
+              {filtered.length} {filtered.length === 1 ? 'resultado' : 'resultados'}
+            </span>
+          </div>
         </div>
 
         {/* Content: cards left + map right */}

@@ -14,7 +14,9 @@ export default function PendientesPage() {
     setLoading(false);
   }
 
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => { load(); }, []);
+  /* eslint-enable react-hooks/set-state-in-effect */
 
   async function act(userId: string, action: 'approve' | 'reject') {
     await fetch('/api/advisor/approve', {
