@@ -1,0 +1,100 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id               String     @id @default(cuid())
+  name             String
+  email            String     @unique
+  password         String
+  phone            String?
+  role             Role       @default(CLIENT)
+  status           Status     @default(PENDING)
+  advisorId        String?
+  advisor          Advisor?   @relation(fields: [advisorId], references: [id])
+  referralCode     String     @unique
+  referredBy       String?
+  hobbies          String[]
+  projects         Project[]
+  referralsSent    Referral[] @relation("ReferralReferrer")
+  referralsReceived Referral[] @relation("ReferralReferred")
+  createdAt        DateTime   @default(now())
+}
+
+model Advisor {
+  id       String @id @default(cuid())
+  name     String
+  email    String @unique
+  phone    String
+  whatsapp String
+  clients  User[]
+}
+
+model Project {
+  id          String     @id @default(cuid())
+  name        String
+  country     String
+  city        String
+  status      String
+  totalAmount Float
+  userId      String
+  user        User       @relation(fields: [userId], references: [id])
+  updates     Update[]
+  documents   Document[]
+  createdAt   DateTime   @default(now())
+}
+
+model Update {
+  id        String   @id @default(cuid())
+  title     String
+  body      String?
+  imageUrl  String?
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id])
+  advisorId String
+  createdAt DateTime @default(now())
+}
+
+model Document {
+  id        String   @id @default(cuid())
+  name      String
+  fileUrl   String
+  type      String
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+model Referral {
+  id         String         @id @default(cuid())
+  referrerId String
+  referredId String
+  referrer   User           @relation("ReferralReferrer", fields: [referrerId], references: [id])
+  referred   User           @relation("ReferralReferred", fields: [referredId], references: [id])
+  status     ReferralStatus @default(PENDING)
+  reward     Float?
+  closedAt   DateTime?
+  createdAt  DateTime       @default(now())
+}
+
+enum Role {
+  CLIENT
+  ADVISOR
+  ADMIN
+}
+
+enum Status {
+  PENDING
+  ACTIVE
+  REJECTED
+}
+
+enum ReferralStatus {
+  PENDING
+  CLOSED
+  REWARDED
+}
