@@ -4,7 +4,7 @@ import { useEffect, useState, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useSession } from 'next-auth/react';
 
-interface Client { id: string; name: string; email: string; }
+interface Client { id: string; name: string; email: string; status: string; }
 
 function ClientSelectorInner() {
   const { data: session } = useSession();
@@ -15,7 +15,7 @@ function ClientSelectorInner() {
 
   useEffect(() => {
     if (session?.user.role !== 'ADVISOR') return;
-    fetch('/api/advisor/clients?status=ACTIVE')
+    fetch('/api/advisor/clients')
       .then(r => r.json())
       .then(setClients);
   }, [session]);
@@ -61,7 +61,9 @@ function ClientSelectorInner() {
       >
         <option value="">— Seleccioná un cliente —</option>
         {clients.map(c => (
-          <option key={c.id} value={c.id}>{c.name} ({c.email})</option>
+          <option key={c.id} value={c.id}>
+            {c.name} ({c.email}){c.status === 'PENDING' ? ' — pendiente' : ''}
+          </option>
         ))}
       </select>
     </div>
