@@ -44,12 +44,12 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col" style={{ background: '#101010' }}>
         <CursorGlow />
-        <Header />
         <SessionProvider>
+          <Header />
           {children}
+          <InvestmentQuiz />
+          <WhatsAppButton />
         </SessionProvider>
-        <InvestmentQuiz />
-        <WhatsAppButton />
         <Script src="https://api.icm-ia.com/js/form_embed.js" strategy="lazyOnload" />
       </body>
     </html>
