@@ -29,6 +29,8 @@ export default function Header() {
     return () => window.removeEventListener('resize', check);
   }, []);
 
+  if (pathname.startsWith('/portal')) return null;
+
   return (
     <>
       <header style={{
