@@ -1,41 +1,36 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
+import ClientSelector from '@/components/portal/ClientSelector';
 import type { ProjectUpdate } from '@/types/portal';
 
-export default function AvancesPage() {
+function AvancesContent() {
+  const searchParams = useSearchParams();
+  const clientId = searchParams.get('clientId') ?? '';
   const [updates, setUpdates] = useState<ProjectUpdate[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('/api/portal/updates')
+    setLoading(true);
+    const url = clientId ? `/api/portal/updates?clientId=${clientId}` : '/api/portal/updates';
+    fetch(url)
       .then(r => r.json())
       .then(data => { setUpdates(data); setLoading(false); });
-  }, []);
+  }, [clientId]);
 
   if (loading) return <p style={{ color: '#888' }}>Cargando avances...</p>;
 
   return (
-    <div>
-      <h1 style={{ fontSize: 24, fontWeight: 700, margin: '0 0 8px' }}>Avances de Obra</h1>
-      <p style={{ color: '#888', fontSize: 14, margin: '0 0 32px' }}>
-        Actualizaciones de tus proyectos
-      </p>
-
+    <>
       {updates.length === 0 && (
         <div style={{ color: '#555', fontSize: 14, textAlign: 'center', padding: '48px 0' }}>
           Aún no hay avances publicados.
         </div>
       )}
-
       <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
         {updates.map(u => (
-          <div key={u.id} style={{
-            background: '#161616',
-            border: '1px solid #1e1e1e',
-            borderRadius: 8,
-            overflow: 'hidden',
-          }}>
+          <div key={u.id} style={{ background: '#161616', border: '1px solid #1e1e1e', borderRadius: 8, overflow: 'hidden' }}>
             {u.imageUrl && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={u.imageUrl} alt={u.title} style={{ width: '100%', maxHeight: 320, objectFit: 'cover' }} />
@@ -53,6 +48,19 @@ export default function AvancesPage() {
           </div>
         ))}
       </div>
+    </>
+  );
+}
+
+export default function AvancesPage() {
+  return (
+    <div>
+      <h1 style={{ fontSize: 24, fontWeight: 700, margin: '0 0 8px' }}>Avances de Obra</h1>
+      <p style={{ color: '#888', fontSize: 14, margin: '0 0 24px' }}>Actualizaciones de tus proyectos</p>
+      <ClientSelector />
+      <Suspense fallback={<p style={{ color: '#888' }}>Cargando...</p>}>
+        <AvancesContent />
+      </Suspense>
     </div>
   );
 }
