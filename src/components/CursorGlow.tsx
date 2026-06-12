@@ -1,9 +1,12 @@
 'use client';
 
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 
 export default function CursorGlow() {
+  const pathname = usePathname();
+  if (pathname.startsWith('/portal')) return null;
   const mouseX = useMotionValue(-1000);
   const mouseY = useMotionValue(-1000);
 

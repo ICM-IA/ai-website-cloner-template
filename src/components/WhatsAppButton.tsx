@@ -12,7 +12,7 @@ export default function WhatsAppButton() {
   const [hovered, setHovered] = useState(false);
   const pathname = usePathname();
 
-  if (pathname === '/faq') return null;
+  if (pathname === '/faq' || pathname.startsWith('/portal')) return null;
 
   return (
     <div style={{ position: 'fixed', bottom: 28, left: 28, zIndex: 999 }}>

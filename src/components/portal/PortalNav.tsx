@@ -24,25 +24,77 @@ export default function PortalNav() {
 
   return (
     <aside style={{
-      width: 220,
-      minWidth: 220,
-      background: '#111',
+      width: 260,
+      minWidth: 260,
+      background: '#0d0d0d',
       borderRight: '1px solid #1e1e1e',
       display: 'flex',
       flexDirection: 'column',
-      padding: '24px 0',
       minHeight: '100vh',
     }}>
-      <div style={{ padding: '0 20px 24px', borderBottom: '1px solid #1e1e1e' }}>
-        <p style={{ color: '#888', fontSize: 11, fontWeight: 600, letterSpacing: '0.06em', margin: '0 0 4px' }}>
-          BIENVENIDO
-        </p>
-        <p style={{ color: '#efefef', fontSize: 14, fontWeight: 600, margin: 0 }}>
-          {session?.user.name ?? ''}
-        </p>
+
+      {/* Logo */}
+      <div style={{
+        padding: '24px 24px 20px',
+        borderBottom: '1px solid #1e1e1e',
+        display: 'flex',
+        alignItems: 'center',
+        gap: 12,
+      }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/lion-icon-transparent.png"
+          alt="Lion GSC"
+          style={{ height: 36, width: 36, objectFit: 'contain' }}
+        />
+        <span style={{ color: '#C9922A', fontSize: 13, fontWeight: 700, letterSpacing: '0.08em' }}>
+          LION GSC
+        </span>
       </div>
 
-      <nav style={{ flex: 1, padding: '16px 12px' }}>
+      {/* Bienvenido */}
+      <div style={{
+        padding: '24px 24px 20px',
+        borderBottom: '1px solid #1e1e1e',
+      }}>
+        <p style={{
+          color: '#666',
+          fontSize: 10,
+          fontWeight: 700,
+          letterSpacing: '0.12em',
+          margin: '0 0 6px',
+          textTransform: 'uppercase',
+        }}>
+          Bienvenido
+        </p>
+        <p style={{
+          color: '#ffffff',
+          fontSize: 20,
+          fontWeight: 700,
+          margin: 0,
+          letterSpacing: '-0.01em',
+        }}>
+          {session?.user.name ?? ''}
+        </p>
+        {isAdvisor && (
+          <span style={{
+            display: 'inline-block',
+            marginTop: 6,
+            background: 'rgba(201,146,42,0.15)',
+            color: '#C9922A',
+            fontSize: 10,
+            fontWeight: 700,
+            letterSpacing: '0.1em',
+            padding: '3px 8px',
+            borderRadius: 4,
+          }}>
+            ASESOR
+          </span>
+        )}
+      </div>
+
+      {/* Nav */}
+      <nav style={{ flex: 1, padding: '16px 16px' }}>
         {nav.map(({ label, href, icon }) => {
           const active = pathname.startsWith(href);
           return (
@@ -52,39 +104,41 @@ export default function PortalNav() {
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: 10,
-                padding: '10px 12px',
-                borderRadius: 6,
-                background: active ? 'rgba(201,146,42,0.12)' : 'transparent',
+                gap: 12,
+                padding: '12px 16px',
+                borderRadius: 8,
+                background: active ? 'rgba(201,146,42,0.1)' : 'transparent',
                 borderLeft: active ? '3px solid #C9922A' : '3px solid transparent',
-                color: active ? '#C9922A' : '#aaa',
+                color: active ? '#C9922A' : '#888',
                 textDecoration: 'none',
-                fontSize: 13,
+                fontSize: 14,
                 fontWeight: active ? 600 : 400,
-                marginBottom: 2,
+                marginBottom: 4,
                 transition: 'all 0.15s',
               }}
             >
-              <span style={{ fontSize: 16 }}>{icon}</span>
+              <span style={{ fontSize: 18 }}>{icon}</span>
               {label}
             </Link>
           );
         })}
       </nav>
 
-      <div style={{ padding: '0 12px' }}>
+      {/* Sign out */}
+      <div style={{ padding: '16px' }}>
         <button
           onClick={() => signOut({ callbackUrl: '/' })}
           style={{
             width: '100%',
             background: 'none',
             border: '1px solid #2a2a2a',
-            color: '#666',
+            color: '#555',
             fontSize: 12,
-            padding: '10px',
+            padding: '11px',
             borderRadius: 6,
             cursor: 'pointer',
-            letterSpacing: '0.05em',
+            letterSpacing: '0.06em',
+            fontWeight: 500,
           }}
         >
           Cerrar sesión

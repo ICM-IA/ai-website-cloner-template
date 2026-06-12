@@ -137,7 +137,7 @@ export default function InvestmentQuiz() {
   const [submitting, setSubmitting] = useState(false);
 
   // All hooks must be called before any conditional return
-  if (pathname === '/faq') return null;
+  if (pathname === '/faq' || pathname.startsWith('/portal')) return null;
 
   const handleOption = (value: string) => {
     const stepId = steps[step].id;
