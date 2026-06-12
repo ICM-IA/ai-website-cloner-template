@@ -19,7 +19,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
       }}>
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/lion-icon-transparent.png" alt="Lion GSC" style={{ height: 52, width: 52, objectFit: 'contain' }} />
+          <img src="/images/lion-icon-transparent.png" alt="Lion GSC" style={{ height: 52, width: 52, objectFit: 'contain', display: 'block', margin: '0 auto' }} />
         </div>
         {children}
       </div>
