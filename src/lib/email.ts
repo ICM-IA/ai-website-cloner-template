@@ -1,7 +1,10 @@
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
 const FROM = 'Lion GSC <noreply@liongsc.com>';
+
+function getResend() {
+  return new Resend(process.env.RESEND_API_KEY);
+}
 
 export async function sendApprovalRequestEmail(params: {
   advisorEmail: string;
@@ -12,7 +15,7 @@ export async function sendApprovalRequestEmail(params: {
   approveUrl: string;
   rejectUrl: string;
 }) {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: params.advisorEmail,
     subject: `Nuevo cliente solicita acceso — ${params.clientName}`,
@@ -33,7 +36,7 @@ export async function sendApprovalRequestEmail(params: {
 }
 
 export async function sendWelcomeEmail(params: { clientEmail: string; clientName: string }) {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: params.clientEmail,
     subject: '¡Bienvenido al Portal Lion GSC!',
@@ -48,7 +51,7 @@ export async function sendWelcomeEmail(params: { clientEmail: string; clientName
 }
 
 export async function sendRejectionEmail(params: { clientEmail: string; clientName: string; advisorName: string; advisorPhone: string }) {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: params.clientEmail,
     subject: 'Solicitud de acceso — Lion GSC',
@@ -61,7 +64,7 @@ export async function sendRejectionEmail(params: { clientEmail: string; clientNa
 }
 
 export async function sendReferralRewardEmail(params: { clientEmail: string; clientName: string; referredName: string; reward: number }) {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: params.clientEmail,
     subject: '¡Ganaste una recompensa por referido!',
