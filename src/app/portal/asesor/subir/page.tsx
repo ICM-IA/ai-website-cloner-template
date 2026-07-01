@@ -20,7 +20,7 @@ export default function SubirPage() {
   const [success, setSuccess] = useState(false);
 
   useEffect(() => {
-    fetch('/api/advisor/clients?status=ACTIVE').then(r => r.json()).then(setClients);
+    fetch('/api/advisor/clients').then(r => r.json()).then(setClients);
   }, []);
 
   /* eslint-disable react-hooks/set-state-in-effect */

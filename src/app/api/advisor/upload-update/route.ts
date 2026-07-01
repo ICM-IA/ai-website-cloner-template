@@ -10,7 +10,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'No autorizado' }, { status: 401 });
   }
 
-  const advisor = await prisma.advisor.findUnique({ where: { email: session.user.email! } });
+  const advisor = await prisma.advisor.findUnique({ where: { email: session.user.email!.toLowerCase() } });
   if (!advisor) return NextResponse.json({ error: 'Asesor no encontrado' }, { status: 404 });
 
   const formData = await req.formData();
