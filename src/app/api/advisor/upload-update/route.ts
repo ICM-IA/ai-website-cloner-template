@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
-import { writeFile, mkdir } from 'fs/promises';
-import { join } from 'path';
+import { put } from '@vercel/blob';
 
 export async function POST(req: NextRequest) {
   const session = await auth();
@@ -26,12 +25,9 @@ export async function POST(req: NextRequest) {
   let imageUrl: string | null = null;
 
   if (file && file.size > 0) {
-    const buffer = Buffer.from(await file.arrayBuffer());
-    const uploadDir = join(process.cwd(), 'public', 'uploads', 'updates');
-    await mkdir(uploadDir, { recursive: true });
-    const filename = `${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, '_')}`;
-    await writeFile(join(uploadDir, filename), buffer);
-    imageUrl = `/uploads/updates/${filename}`;
+    const filename = `updates/${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, '_')}`;
+    const blob = await put(filename, file, { access: 'public' });
+    imageUrl = blob.url;
   }
 
   const update = await prisma.update.create({
