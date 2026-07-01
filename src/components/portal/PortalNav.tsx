@@ -13,6 +13,7 @@ const CLIENT_NAV: NavItem[] = [
   { label: 'Documentos', href: '/portal/documentos', icon: '📄' },
   { label: 'Mi Regalo', href: '/portal/regalo', icon: '🎁' },
   { label: 'Referidos', href: '/portal/referidos', icon: '🤝' },
+  { label: 'Mi Perfil', href: '/portal/perfil', icon: '👤' },
 ];
 
 const ADVISOR_EXTRA: NavItem[] = [
