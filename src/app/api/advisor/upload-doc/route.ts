@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
-import { writeFile, mkdir } from 'fs/promises';
-import { join } from 'path';
+import { put } from '@vercel/blob';
 
 export async function POST(req: NextRequest) {
   const session = await auth();
@@ -20,14 +19,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Faltan campos' }, { status: 400 });
   }
 
-  const buffer = Buffer.from(await file.arrayBuffer());
-  const uploadDir = join(process.cwd(), 'public', 'uploads', 'docs');
-  await mkdir(uploadDir, { recursive: true });
-  const filename = `${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, '_')}`;
-  await writeFile(join(uploadDir, filename), buffer);
+  const filename = `docs/${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, '_')}`;
+  const blob = await put(filename, file, { access: 'public' });
 
   const doc = await prisma.document.create({
-    data: { name, type, fileUrl: `/uploads/docs/${filename}`, projectId },
+    data: { name, type, fileUrl: blob.url, projectId },
   });
 
   return NextResponse.json(doc);
