@@ -9,7 +9,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: 'No autorizado' }, { status: 401 });
   }
 
-  const advisor = await prisma.advisor.findUnique({ where: { email: session.user.email! } });
+  const advisor = await prisma.advisor.findUnique({ where: { email: session.user.email!.toLowerCase() } });
   if (!advisor) return NextResponse.json([], { status: 200 });
 
   const statusParam = req.nextUrl.searchParams.get('status');
