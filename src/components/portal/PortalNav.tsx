@@ -19,6 +19,7 @@ const ADVISOR_EXTRA: NavItem[] = [
   { label: 'Panel Asesor', href: '/portal/asesor', icon: '⚙️', exact: true },
   { label: 'Clientes', href: '/portal/asesor/clientes', icon: '👥' },
   { label: 'Agregar Cliente', href: '/portal/asesor/agregar', icon: '➕' },
+  { label: 'Agregar Proyecto', href: '/portal/asesor/proyecto', icon: '🏗️' },
   { label: 'Subir Avance', href: '/portal/asesor/subir', icon: '📤' },
   { label: 'Pendientes', href: '/portal/asesor/pendientes', icon: '🕐' },
 ];
