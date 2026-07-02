@@ -52,7 +52,8 @@ function RegistroForm() {
       return;
     }
 
-    router.push('/registro/pendiente');
+    const advisorName = advisors.find(a => a.id === form.advisorId)?.name ?? '';
+    router.push(`/registro/pendiente?asesor=${encodeURIComponent(advisorName)}`);
   }
 
   const field = (key: keyof typeof form, label: string, type = 'text', placeholder = '') => (
