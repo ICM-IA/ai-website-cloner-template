@@ -6,37 +6,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const MapView = dynamic(() => import('@/components/MapView'), { ssr: false });
 
-type PaymentStep = { label: string; amount: string; detail?: string };
-
-type Project = {
-  id: number;
-  name: string;
-  city: string;
-  zone: string;
-  country: string;
-  countryCode: string;
-  type: string;
-  unitType: string;
-  price: string;
-  priceNum: number;
-  entry?: string;
-  status: string;
-  statusColor: string;
-  entrega: string;
-  estado: string;
-  financiacion: string;
-  airbnb: boolean;
-  lat: number;
-  lng: number;
-  photos: string[];
-  desc: string;
-  // rich detail fields
-  whyInvest?: string;
-  features?: string[];
-  videoUrl?: string;
-  paymentPlan?: PaymentStep[];
-  rentabilidad?: string;
-};
+import type { Project } from '@/types/projects';
+import { brasilNordesteProjects } from '@/data/brasilNordeste';
 
 const projects: Project[] = [
   // ── USA ──
@@ -221,95 +192,8 @@ const projects: Project[] = [
     ],
     rentabilidad:'+9% anual',
   },
-  // ── Brasil ──
-  {
-    id:47, name:'Carneiros Park Flats', city:'Praia dos Carneiros, PE', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'Studio 25m²', type:'Flat Studio',
-    price:'USD 65.191', priceNum:65191, entry:'U$ 2.795',
-    status:'Entrega Dic 2026', statusColor:'#22c55e',
-    entrega:'2026', estado:'En obra', financiacion:'Directa', airbnb:true,
-    lat:-8.7175038, lng:-35.0870852,
-    photos:['/images/projects/carneiros_park/photo1.png'],
-    desc:'Carneiros Park Flats en Praia dos Carneiros. Flat Studio 25m². Fox Construtora.',
-    whyInvest:'Praia dos Carneiros es una de las playas más hermosas del Nordeste brasileño, con alta demanda turística todo el año. El proyecto de Fox Construtora ofrece ingresar con solo USD 2.795, con retornos comprobados por gestión Airbnb.',
-    features:[
-      'A 200m del mar','Gestión hotelera incluida',
-      'Studio totalmente amoblado','Piscina y área de lazer',
-      'Airbnb permitido','Rendimiento operativo garantizado',
-    ],
-    rentabilidad:'+12% anual',
-  },
-  {
-    id:48, name:'Max Carneiros Exclusive', city:'Praia dos Carneiros, PE', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'1 dorm. 50m²', type:'Residencial',
-    price:'USD 78.185', priceNum:78185, entry:'U$ 3.893',
-    status:'Entrega 2029', statusColor:'#22c55e',
-    entrega:'2029', estado:'Pre-construcción', financiacion:'Directa', airbnb:true,
-    lat:-8.7155543, lng:-35.0878564,
-    photos:['/images/projects/max_carneiros_exclusive/photo1.png'],
-    desc:'Max Carneiros Exclusive. 1 dormitorio con piscina privada 50m². Fox Construtora.',
-    features:[
-      'Piscina privada por unidad','1 dormitorio 50m²',
-      'Frente al mar','Gestión hotelera disponible',
-      'Amueblado completo','Airbnb permitido',
-    ],
-    rentabilidad:'+13% anual',
-  },
-  {
-    id:49, name:'Tamana Beach Studios', city:'Tamandaré, Pernambuco', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'Studio 29m²', type:'Flat Studio',
-    price:'USD 43.236', priceNum:43236, entry:'U$ 2.163',
-    status:'Entrega Sep 2028', statusColor:'#22c55e',
-    entrega:'2028', estado:'En obra', financiacion:'Directa', airbnb:true,
-    lat:-8.7323333, lng:-35.0910556,
-    photos:['/images/projects/tamana_beach/photo1.png'],
-    desc:'Studio 29m² a 170m del mar. Fox Construtora.',
-    rentabilidad:'+12% anual',
-  },
-  {
-    id:53, name:'PRIVILEGE Maragogi', city:'Maragogi, Alagoas', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'Studio 32m²', type:'Apart-Hotel',
-    price:'USD 64.103', priceNum:64103,
-    status:'Entrega Jul 2027', statusColor:'#C9922A',
-    entrega:'2027', estado:'En obra', financiacion:'Directa', airbnb:true,
-    lat:-8.9313023, lng:-35.1650000,
-    photos:['/images/projects/privilege_maragogi/photo1.png'],
-    desc:'Studio 32m² frente al mar. Fox Construtora.',
-    rentabilidad:'+14% anual',
-  },
-  {
-    id:54, name:'Brisas de Maragogi', city:'Maragogi, Alagoas', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'1 dorm. 35m²', type:'Residencial',
-    price:'USD 63.869', priceNum:63869, entry:'U$ 6.387',
-    status:'En Construcción 2029', statusColor:'#C9922A',
-    entrega:'2029', estado:'En obra', financiacion:'Directa', airbnb:true,
-    lat:-8.9239573, lng:-35.1585801,
-    photos:['/images/projects/brisas_de_maragogi/photo1.png'],
-    desc:'1 dormitorio 35m² frente al mar. Fox Construtora.',
-    rentabilidad:'+13% anual',
-  },
-  {
-    id:112, name:'Beach Square', city:'Porto de Galinhas, PE', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'Studio 22m²', type:'Flat Studio',
-    price:'USD 59.104', priceNum:59104, entry:'U$ 8.862',
-    status:'Entrega Ene 2028', statusColor:'#22c55e',
-    entrega:'2028', estado:'Pre-construcción', financiacion:'Directa', airbnb:true,
-    lat:-8.5026, lng:-35.0026,
-    photos:['/images/projects/beach_square/photo1.png'],
-    desc:'Beach Square en Porto de Galinhas. Studio 22m². Fox Construtora.',
-    rentabilidad:'+12% anual',
-  },
-  {
-    id:97, name:'Caminho do mar', city:'Maragogi, Alagoas', zone:'Nordeste',
-    country:'Brasil', countryCode:'br', unitType:'1 dorm. 34m²', type:'Residencial',
-    price:'USD 95.522', priceNum:95522, entry:'U$ 23.910',
-    status:'Entrega Ago 2027', statusColor:'#22c55e',
-    entrega:'2027', estado:'En obra', financiacion:'Directa', airbnb:true,
-    lat:-8.9847236, lng:-35.1908857,
-    photos:['/images/projects/caminho_do_mar/photo1.png'],
-    desc:'1 dorm. 34m² · ¡Última unidad disponible!',
-    rentabilidad:'+13% anual',
-  },
+  // ── Brasil — Nordeste (datos desde Google Sheets) ──
+  ...brasilNordesteProjects,
   {
     id:115, name:'14 BIS Home Club', city:'Porto Belo, SC', zone:'Sur SC',
     country:'Brasil', countryCode:'br', unitType:'Apart-hotel', type:'Apart-hotel Club',
@@ -489,7 +373,10 @@ function ProjectDetailModal({ project, onClose }: { project: Project; onClose: (
 
             {/* Bottom badges */}
             <div style={{ position: 'absolute', bottom: 24, left: 32, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-              {project.airbnb && (
+              {project.vendida && (
+                <span style={{ fontSize: 12, fontWeight: 800, color: '#fff', background: '#dc2626', borderRadius: 20, padding: '5px 14px', letterSpacing: '0.08em' }}>VENDIDA</span>
+              )}
+              {!project.vendida && project.airbnb && (
                 <span style={{ fontSize: 12, fontWeight: 700, color: '#22c55e', background: 'rgba(34,197,94,0.18)', border: '1px solid rgba(34,197,94,0.4)', borderRadius: 20, padding: '5px 14px' }}>✓ Airbnb permitido</span>
               )}
               <span style={{ fontSize: 12, fontWeight: 700, color: project.statusColor, background: `${project.statusColor}22`, border: `1px solid ${project.statusColor}55`, borderRadius: 20, padding: '5px 14px' }}>{project.estado}</span>
@@ -707,7 +594,13 @@ const MAP_CENTER_BY_PAIS: Record<string, { lat: number; lng: number; zoom: numbe
 };
 
 const MAP_CENTER_BY_MERCADO: Record<string, { lat: number; lng: number; zoom: number }> = {
-  nordeste:    { lat: -9,    lng: -35.5, zoom: 7  },
+  porto:       { lat: -8.50,  lng: -35.00, zoom: 12 },
+  maragogi:    { lat: -9.01,  lng: -35.22, zoom: 12 },
+  carneiros:   { lat: -8.72,  lng: -35.08, zoom: 12 },
+  japaratinga: { lat: -9.09,  lng: -35.26, zoom: 13 },
+  milagres:    { lat: -9.26,  lng: -35.37, zoom: 12 },
+  recife:      { lat: -8.05,  lng: -34.90, zoom: 12 },
+  'otros-ne':  { lat: -6.5,   lng: -36.5,  zoom: 6  },
   'sur-sc':    { lat: -27.3, lng: -48.5, zoom: 9  },
   brickell:    { lat: 25.765,lng: -80.2, zoom: 13 },
   hallandale:  { lat: 25.98, lng: -80.15,zoom: 12 },
@@ -752,9 +645,15 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
       { value: 'orlando',      label: 'Orlando'         },
     ]
     : pais === 'brasil' ? [
-      { value: 'all',      label: 'Todo Brasil'       },
-      { value: 'nordeste', label: 'Nordeste (PE/AL)'  },
-      { value: 'sur-sc',   label: 'Sur — SC'          },
+      { value: 'all',          label: 'Todo Brasil' },
+      { value: 'porto',        label: 'Porto de Galinhas' },
+      { value: 'maragogi',     label: 'Maragogi' },
+      { value: 'carneiros',    label: 'Carneiros / Tamandaré' },
+      { value: 'japaratinga',  label: 'Japaratinga' },
+      { value: 'milagres',     label: 'São Miguel dos Milagres' },
+      { value: 'recife',       label: 'Recife' },
+      { value: 'otros-ne',     label: 'Otros Nordeste' },
+      { value: 'sur-sc',       label: 'Sur — SC' },
     ]
     : null;
 
@@ -766,7 +665,13 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
   const filtered = projects.filter(p => {
     if (pais !== 'all' && p.country !== countryByPais[pais]) return false;
     if (mercado !== 'all') {
-      if (mercado === 'nordeste'    && !(p.country === 'Brasil' && p.zone === 'Nordeste')) return false;
+      if (mercado === 'porto'       && !p.city.toLowerCase().includes('porto de galinhas')) return false;
+      if (mercado === 'maragogi'    && !p.city.toLowerCase().includes('maragogi'))          return false;
+      if (mercado === 'carneiros'   && !(p.city.toLowerCase().includes('carneiros') || p.city.toLowerCase().includes('tamandaré'))) return false;
+      if (mercado === 'japaratinga' && !p.city.toLowerCase().includes('japaratinga'))       return false;
+      if (mercado === 'milagres'    && !(p.city.toLowerCase().includes('milagres') || p.city.toLowerCase().includes('tatuamunha') || p.city.toLowerCase().includes('patacho'))) return false;
+      if (mercado === 'recife'      && !p.city.toLowerCase().includes('recife'))            return false;
+      if (mercado === 'otros-ne'    && !(p.country === 'Brasil' && p.zone === 'Nordeste' && ['fortaleza','maceió','coroa grande','cumbuco'].some(k => p.city.toLowerCase().includes(k)))) return false;
       if (mercado === 'sur-sc'      && !(p.country === 'Brasil' && p.zone === 'Sur SC'))   return false;
       if (mercado === 'brickell'    && !p.city.toLowerCase().includes('brickell'))          return false;
       if (mercado === 'hallandale'  && !p.city.toLowerCase().includes('hallandale'))        return false;
@@ -799,6 +704,9 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
     }
     return true;
   });
+
+  // Sort: vendidas al final
+  const sorted = [...filtered].sort((a, b) => Number(a.vendida ?? false) - Number(b.vendida ?? false));
 
   // Map center
   const mapCenter = mercado !== 'all' ? MAP_CENTER_BY_MERCADO[mercado]
@@ -838,7 +746,7 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
             {pais !== 'all' && <> — <span style={{ color: '#C9922A' }}>{countryByPais[pais]}</span></>}
           </h2>
           <p style={{ fontSize: 13, color: 'rgba(239,239,239,0.35)', margin: 0 }}>
-            {currentMonth} · {filtered.length} {filtered.length === 1 ? 'proyecto' : 'proyectos'} disponibles
+            {currentMonth} · {sorted.length} {sorted.length === 1 ? 'proyecto' : 'proyectos'} disponibles
           </p>
         </div>
 
@@ -949,7 +857,7 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
               Limpiar filtros
             </button>
             <span style={{ fontSize: 12, fontWeight: 700, color: 'rgba(239,239,239,0.5)', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: 20, padding: '4px 12px' }}>
-              {filtered.length} {filtered.length === 1 ? 'resultado' : 'resultados'}
+              {sorted.length} {sorted.length === 1 ? 'resultado' : 'resultados'}
             </span>
           </div>
         </div>
@@ -959,13 +867,13 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
 
           {/* ── Cards (scrollable 2-col grid) ── */}
           <div className="cards-scroll" style={{ height: 660, overflowY: 'auto', paddingRight: 4 }}>
-            {filtered.length === 0 && (
+            {sorted.length === 0 && (
               <div style={{ padding: '60px 24px', textAlign: 'center', background: '#131326', border: '1px solid rgba(255,255,255,0.06)', borderRadius: 14 }}>
                 <p style={{ fontSize: 14, color: 'rgba(239,239,239,0.35)', margin: 0 }}>No se encontraron proyectos con esos filtros</p>
               </div>
             )}
             <div className="cards-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
-              {filtered.map((p) => (
+              {sorted.map((p) => (
                 <div key={p.id}
                   onClick={() => setSelected(p)}
                   style={{
@@ -987,8 +895,13 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
                     <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(150deg, rgba(8,8,22,0.7) 0%, rgba(8,8,22,0.1) 40%, rgba(8,8,22,0) 55%, rgba(8,8,22,0.55) 100%)' }} />
                     <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: 56, background: 'linear-gradient(to top, rgba(19,19,38,1), transparent)' }} />
 
+                    {/* VENDIDA badge — top left */}
+                    {p.vendida && (
+                      <span style={{ position: 'absolute', top: 10, left: 10, fontSize: 11, fontWeight: 800, color: '#fff', background: '#dc2626', borderRadius: 4, padding: '4px 12px', letterSpacing: '0.08em', boxShadow: '0 2px 8px rgba(0,0,0,0.5)', zIndex: 2 }}>VENDIDA</span>
+                    )}
+
                     {/* Airbnb badge — top right */}
-                    {p.airbnb && (
+                    {!p.vendida && p.airbnb && (
                       <span style={{ position: 'absolute', top: 10, right: 10, fontSize: 10, fontWeight: 700, color: '#22c55e', background: 'rgba(0,0,0,0.6)', backdropFilter: 'blur(6px)', border: '1px solid rgba(34,197,94,0.45)', borderRadius: 20, padding: '3px 9px' }}>✓ Airbnb</span>
                     )}
 
