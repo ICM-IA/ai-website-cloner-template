@@ -7,7 +7,8 @@ const args = process.argv.slice(2);
 const folderId = args[0];
 const curateIdx = args.indexOf('--curate');
 const curateN = curateIdx >= 0 ? Number(args[curateIdx + 1] || 4) : 0;
-const maxDepth = Number((curateIdx < 0 && args[1]) || 2);
+const depthIdx = args.indexOf('--depth');
+const maxDepth = depthIdx >= 0 ? Number(args[depthIdx + 1] || 2) : Number((curateIdx < 0 && args[1]) || 2);
 const IMG_RE = /\.(jpe?g|png|webp)$/i;
 
 async function listFolder(id) {
