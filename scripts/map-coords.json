@@ -1,0 +1,2027 @@
+[
+  {
+    "name": "MARENA DUO - ene 2028",
+    "lat": -27.4291679,
+    "lng": -48.4730642
+  },
+  {
+    "name": "DALIA DUO - abr 2028",
+    "lat": -27.4276991,
+    "lng": -48.4708741
+  },
+  {
+    "name": "ACARY",
+    "lat": -27.4298469,
+    "lng": -48.4680476
+  },
+  {
+    "name": "VERBENA ATLANTIC",
+    "lat": -27.1605858,
+    "lng": -48.5631374
+  },
+  {
+    "name": "LA PROA",
+    "lat": -8.5070068,
+    "lng": -35.0008454
+  },
+  {
+    "name": "PACHAMAMA",
+    "lat": -9.1112605,
+    "lng": -35.2731509
+  },
+  {
+    "name": "OCEAN BLUE RESIDENCE",
+    "lat": -8.4847724,
+    "lng": -35.0006693
+  },
+  {
+    "name": "Nixxus I Residence",
+    "lat": -8.5017081,
+    "lng": -35.0040783
+  },
+  {
+    "name": "Nixxus Beach Prime I",
+    "lat": -8.502652,
+    "lng": -35.0026144
+  },
+  {
+    "name": "Jumeirah Village Triangle",
+    "lat": 25.0472882,
+    "lng": 55.1900227
+  },
+  {
+    "name": "Jumeirah Village Circle",
+    "lat": 25.0608609,
+    "lng": 55.2088007
+  },
+  {
+    "name": "Dubailand",
+    "lat": 25.090954,
+    "lng": 55.3784977
+  },
+  {
+    "name": "Jumeirah Beach",
+    "lat": 25.1939565,
+    "lng": 55.2316175
+  },
+  {
+    "name": "Palma Jumeirah",
+    "lat": 25.1124317,
+    "lng": 55.138978
+  },
+  {
+    "name": "Centro Dubái",
+    "lat": 25.1949849,
+    "lng": 55.2784141
+  },
+  {
+    "name": "MILLENIA PARK ORLANDO",
+    "lat": 28.4745557,
+    "lng": -81.4224853
+  },
+  {
+    "name": "1177 M3",
+    "lat": 25.8051309,
+    "lng": -80.2149203
+  },
+  {
+    "name": "The Tides on Miami Hollywood",
+    "lat": 25.9881134,
+    "lng": -80.1182998
+  },
+  {
+    "name": "Hyde Beach House Hollywood",
+    "lat": 25.9870383,
+    "lng": -80.1206413
+  },
+  {
+    "name": "HYDE BEACH",
+    "lat": 25.9868892,
+    "lng": -80.1187361
+  },
+  {
+    "name": "Beachwalk",
+    "lat": 25.9859425,
+    "lng": -80.1228015
+  },
+  {
+    "name": "ONE WEST 12",
+    "lat": 25.7854312,
+    "lng": -80.1968803
+  },
+  {
+    "name": "Flow Miami",
+    "lat": 25.7807378,
+    "lng": -80.1923093
+  },
+  {
+    "name": "VICEROY",
+    "lat": 25.7685407,
+    "lng": -80.1911381
+  },
+  {
+    "name": "One Twenty Brickell Residences",
+    "lat": 25.7661878,
+    "lng": -80.1962185
+  },
+  {
+    "name": "M. BENZ",
+    "lat": 25.762987,
+    "lng": -80.1962926
+  },
+  {
+    "name": "Domus Brickell Park FLATS",
+    "lat": 25.7597726,
+    "lng": -80.1976947
+  },
+  {
+    "name": "HUB",
+    "lat": 25.7791537,
+    "lng": -80.196986
+  },
+  {
+    "name": "DOMUS BRICKELL CENTER",
+    "lat": 25.7636117,
+    "lng": -80.1974938
+  },
+  {
+    "name": "Miami World Tower",
+    "lat": 25.7814988,
+    "lng": -80.192602
+  },
+  {
+    "name": "Paramount Miami Worldcenter",
+    "lat": 25.7824272,
+    "lng": -80.1918372
+  },
+  {
+    "name": "965 M3 RIVIERA BEACH",
+    "lat": 26.7910086,
+    "lng": -80.0687115
+  },
+  {
+    "name": "OCALA",
+    "lat": 29.1776786,
+    "lng": -82.1410612
+  },
+  {
+    "name": "SEBRING",
+    "lat": 27.5295631,
+    "lng": -81.4540888
+  },
+  {
+    "name": "LUMINA - DUO",
+    "lat": -27.4445534,
+    "lng": -48.487171
+  },
+  {
+    "name": "DU CENTRE",
+    "lat": -27.4377696,
+    "lng": -48.394088
+  },
+  {
+    "name": "viel spaß - Praia dos Ingleses",
+    "lat": -27.4341256,
+    "lng": -48.4040974
+  },
+  {
+    "name": "OCEANIC - DOMUM",
+    "lat": -27.4246592,
+    "lng": -48.4075183
+  },
+  {
+    "name": "ATRIUM - DUO",
+    "lat": -27.4417588,
+    "lng": -48.4905078
+  },
+  {
+    "name": "Beach Club Hallandale | Sales and Rentals",
+    "lat": 25.9850686,
+    "lng": -80.1187002
+  },
+  {
+    "name": "SUMMER BEACH - Bombas",
+    "lat": -27.1351807,
+    "lng": -48.5170019
+  },
+  {
+    "name": "BELLA VIE RESIDENCE",
+    "lat": -27.1424588,
+    "lng": -48.5105303
+  },
+  {
+    "name": "DUE MARI - CANTO GRANDE",
+    "lat": -27.1880731,
+    "lng": -48.5034758
+  },
+  {
+    "name": "Allure - Bombinhas",
+    "lat": -27.151722,
+    "lng": -48.4914928
+  },
+  {
+    "name": "Ed.Marlin Branco",
+    "lat": -27.1739493,
+    "lng": -48.5015118
+  },
+  {
+    "name": "CAMBLLIS RESIDENCE",
+    "lat": -27.1740602,
+    "lng": -48.5018457
+  },
+  {
+    "name": "BEWIKI - DUO - abr 2027",
+    "lat": -27.4459568,
+    "lng": -48.4318634
+  },
+  {
+    "name": "Wanderlux Family",
+    "lat": -8.4995177,
+    "lng": -35.0036053
+  },
+  {
+    "name": "Nixxus Beach Prime II",
+    "lat": -8.5022023,
+    "lng": -35.002889
+  },
+  {
+    "name": "Condomínio Edifício Londrina Blocos B e C",
+    "lat": -26.9830423,
+    "lng": -48.6345659
+  },
+  {
+    "name": "Alessio Residencial",
+    "lat": -27.162033,
+    "lng": -48.5816202
+  },
+  {
+    "name": "Altos de Perequé",
+    "lat": -27.1756211,
+    "lng": -48.5967923
+  },
+  {
+    "name": "Austin 179 Residence",
+    "lat": -27.1163416,
+    "lng": -48.612286
+  },
+  {
+    "name": "Oceanic Tower - PASQUALOTTO 2028",
+    "lat": -27.062947,
+    "lng": -48.5944862
+  },
+  {
+    "name": "Belize",
+    "lat": -23.4621306,
+    "lng": -45.0643185
+  },
+  {
+    "name": "Aruba Residence",
+    "lat": -23.4664066,
+    "lng": -45.0681185
+  },
+  {
+    "name": "Marbello",
+    "lat": -23.4647802,
+    "lng": -45.0616527
+  },
+  {
+    "name": "Siena Residencial",
+    "lat": -23.4525015,
+    "lng": -45.0682426
+  },
+  {
+    "name": "Celebration Clube",
+    "lat": -23.669446,
+    "lng": -45.4318657
+  },
+  {
+    "name": "Campeche Living",
+    "lat": -27.672517,
+    "lng": -48.4838021
+  },
+  {
+    "name": "SPOT Morro das Pedras",
+    "lat": -27.7131776,
+    "lng": -48.5034287
+  },
+  {
+    "name": "Ilha Graciosa",
+    "lat": -27.651577,
+    "lng": -48.476969
+  },
+  {
+    "name": "Azure ao Mar",
+    "lat": -27.7046498,
+    "lng": -48.4974571
+  },
+  {
+    "name": "Elias Lopes 611",
+    "lat": -27.7008571,
+    "lng": -48.5013956
+  },
+  {
+    "name": "Ipê DUO -",
+    "lat": -27.5895697,
+    "lng": -48.5132182
+  },
+  {
+    "name": "Firenze Tower - 2030",
+    "lat": -27.1531938,
+    "lng": -48.5858309
+  },
+  {
+    "name": "Gran Park - oct 28",
+    "lat": -27.1494077,
+    "lng": -48.5931448
+  },
+  {
+    "name": "Union Tower - oct 2028",
+    "lat": -27.1550031,
+    "lng": -48.5896655
+  },
+  {
+    "name": "Evidence Tower - dic 2029",
+    "lat": -27.1520824,
+    "lng": -48.59018
+  },
+  {
+    "name": "Grand Ventura - oct 2029",
+    "lat": -27.1505754,
+    "lng": -48.5892405
+  },
+  {
+    "name": "Fontainebleau - jul 2025",
+    "lat": -27.0898372,
+    "lng": -48.6122151
+  },
+  {
+    "name": "Loyal Tower - jul 2030",
+    "lat": -27.1334857,
+    "lng": -48.6078864
+  },
+  {
+    "name": "Vision Tower - dic 2027",
+    "lat": -27.1255113,
+    "lng": -48.6091301
+  },
+  {
+    "name": "Summer Beach - Tereza Lopes 35",
+    "lat": -27.7060296,
+    "lng": -48.5016105
+  },
+  {
+    "name": "HUB240 - 2026",
+    "lat": -27.1500422,
+    "lng": -48.5912514
+  },
+  {
+    "name": "Tarumá - 2026",
+    "lat": -27.153012,
+    "lng": -48.5902394
+  },
+  {
+    "name": "Ilha do Galapagos - oct 2026",
+    "lat": -27.1565476,
+    "lng": -48.5767432
+  },
+  {
+    "name": "Torre de Mare - 2031",
+    "lat": -27.1604751,
+    "lng": -48.5707187
+  },
+  {
+    "name": "Venetia Gardens I y II",
+    "lat": 25.4440306,
+    "lng": -80.4590698
+  },
+  {
+    "name": "Forest Barrio Privado",
+    "lat": -34.9112894,
+    "lng": -58.438008
+  },
+  {
+    "name": "AQUA DEVELOPER",
+    "lat": -37.9431822,
+    "lng": -57.6365389
+  },
+  {
+    "name": "DEVELOPER SUNSET",
+    "lat": -37.968875,
+    "lng": -57.542679
+  },
+  {
+    "name": "Lamadrid Connecter",
+    "lat": -38.0089284,
+    "lng": -57.543161
+  },
+  {
+    "name": "Altos de Libertad",
+    "lat": -37.9897745,
+    "lng": -57.5504171
+  },
+  {
+    "name": "Ripalda XXIV",
+    "lat": -38.0211411,
+    "lng": -57.5290655
+  },
+  {
+    "name": "Maral 59 Explanada",
+    "lat": -38.0206361,
+    "lng": -57.5284352
+  },
+  {
+    "name": "Torre Unkanny",
+    "lat": -38.0174612,
+    "lng": -57.5280396
+  },
+  {
+    "name": "Varese Único",
+    "lat": -38.0098048,
+    "lng": -57.5335406
+  },
+  {
+    "name": "Dimora Torreón",
+    "lat": -38.0087397,
+    "lng": -57.5337284
+  },
+  {
+    "name": "<![CDATA[Feel Belgrano - LMC 1363 G&D]]>",
+    "lat": -34.5638827,
+    "lng": -58.4419408
+  },
+  {
+    "name": "OM PALERMO Newbery 3445 North Baires",
+    "lat": -34.5820981,
+    "lng": -58.4488594
+  },
+  {
+    "name": "<![CDATA[Distrito Colegiales Moldes 820 G&D]]>",
+    "lat": -34.5720303,
+    "lng": -58.4490074
+  },
+  {
+    "name": "<![CDATA[Meet Palermo - Paraguay 3100 (esq. Gallo) G&D]]>",
+    "lat": -34.5951983,
+    "lng": -58.410939
+  },
+  {
+    "name": "<![CDATA[Estudios 3 - B. Irigoyen 1122 G&D]]>",
+    "lat": -34.6212367,
+    "lng": -58.3799044
+  },
+  {
+    "name": "<![CDATA[Alma Palermo - Medrano G&D]]>",
+    "lat": -34.5947493,
+    "lng": -58.4199237
+  },
+  {
+    "name": "<![CDATA[Moca 2 - dr. Enrique Finochietto 990 G&D]]>",
+    "lat": -34.6306049,
+    "lng": -58.3781299
+  },
+  {
+    "name": "Maré Alta",
+    "lat": -8.4864621,
+    "lng": -35.0017747
+  },
+  {
+    "name": "SPOT Ilha do Campeche II",
+    "lat": -27.6840438,
+    "lng": -48.4823618
+  },
+  {
+    "name": "Ilha da Madeira",
+    "lat": -27.7040853,
+    "lng": -48.5053724
+  },
+  {
+    "name": "Seven - 2028 y 2029",
+    "lat": -27.1543527,
+    "lng": -48.5773082
+  },
+  {
+    "name": "dto en Sunny Isles Beach",
+    "lat": 25.9544754,
+    "lng": -80.1193839
+  },
+  {
+    "name": "WAVE BRAVA",
+    "lat": -34.9482902,
+    "lng": -54.9289248
+  },
+  {
+    "name": "PETRA - Asunción",
+    "lat": -25.2363143,
+    "lng": -57.5793542
+  },
+  {
+    "name": "Bella Piazza Condo Association",
+    "lat": 28.3125024,
+    "lng": -81.6727925
+  },
+  {
+    "name": "Skylux by Tegra",
+    "lat": -22.8996058,
+    "lng": -43.1790576
+  },
+  {
+    "name": "7200 Collins",
+    "lat": 25.8568793,
+    "lng": -80.121153
+  },
+  {
+    "name": "Shoma Bay",
+    "lat": 25.8477602,
+    "lng": -80.1473369
+  },
+  {
+    "name": "<![CDATA[Queen - Defensa 1657 G&D]]>",
+    "lat": -34.6275056,
+    "lng": -58.3709687
+  },
+  {
+    "name": "<![CDATA[Estudios 2 - San Telmo G&D]]>",
+    "lat": -34.6252491,
+    "lng": -58.3790572
+  },
+  {
+    "name": "Costa Hollywood - 777 N Ocean Drive",
+    "lat": 26.0165531,
+    "lng": -80.1171208
+  },
+  {
+    "name": "One Hollywood Residences",
+    "lat": 26.014568,
+    "lng": -80.143673
+  },
+  {
+    "name": "OASIS Hallandale",
+    "lat": 25.9844114,
+    "lng": -80.1369915
+  },
+  {
+    "name": "ICON Beach Hollywood",
+    "lat": 25.990464,
+    "lng": -80.1193464
+  },
+  {
+    "name": "6080 Design Hotel by Eskape Collection",
+    "lat": 25.84401,
+    "lng": -80.1208403
+  },
+  {
+    "name": "Mondrian South Beach Miami",
+    "lat": 25.7817857,
+    "lng": -80.1428147
+  },
+  {
+    "name": "Palma Miami Beach",
+    "lat": 25.8557998,
+    "lng": -80.1243421
+  },
+  {
+    "name": "Ella Miami Beach",
+    "lat": 25.8550489,
+    "lng": -80.1224742
+  },
+  {
+    "name": "72 Park",
+    "lat": 25.8567819,
+    "lng": -80.1236444
+  },
+  {
+    "name": "OM Recoleta - Callao 1033 North Baires",
+    "lat": -34.5968409,
+    "lng": -58.3930278
+  },
+  {
+    "name": "OM Recoleta MT de Alvear 1753 North Baires",
+    "lat": -34.5971047,
+    "lng": -58.3924854
+  },
+  {
+    "name": "OM Botánico Sta Fe y Araoz North Baires",
+    "lat": -34.5855304,
+    "lng": -58.414718
+  },
+  {
+    "name": "OM Barrio Parque - SM de Tours 2869 North Baires",
+    "lat": -34.5791831,
+    "lng": -58.4049385
+  },
+  {
+    "name": "OM Baez - Baez 364 North Baires",
+    "lat": -34.5716803,
+    "lng": -58.431953
+  },
+  {
+    "name": "Viceroy Aventura",
+    "lat": 25.9528309,
+    "lng": -80.1401366
+  },
+  {
+    "name": "SMART Jureré - Fellipe - SPE",
+    "lat": -27.4471044,
+    "lng": -48.487228
+  },
+  {
+    "name": "<![CDATA[26 & 2nd - Wynwood Project - PMG]]>",
+    "lat": 25.8018484,
+    "lng": -80.1994662
+  },
+  {
+    "name": "The Circ Hollywood",
+    "lat": 26.0129993,
+    "lng": -80.142677
+  },
+  {
+    "name": "Gale Miami",
+    "lat": 25.7802556,
+    "lng": -80.1913352
+  },
+  {
+    "name": "Atlantica at Dania Beach Condos",
+    "lat": 26.0555641,
+    "lng": -80.1330012
+  },
+  {
+    "name": "Midtown Park by Proper",
+    "lat": 25.805344,
+    "lng": -80.1947314
+  },
+  {
+    "name": "Jem Miami Worldcenter",
+    "lat": 25.784577,
+    "lng": -80.190996
+  },
+  {
+    "name": "Faena Residences Miami",
+    "lat": 25.7697437,
+    "lng": -80.1940942
+  },
+  {
+    "name": "The Rider",
+    "lat": 25.8037882,
+    "lng": -80.1930503
+  },
+  {
+    "name": "ORA by Casa Tua",
+    "lat": 25.7622499,
+    "lng": -80.1927906
+  },
+  {
+    "name": "Edgehouse",
+    "lat": 25.7941733,
+    "lng": -80.1877121
+  },
+  {
+    "name": "ELLE Residences Miami",
+    "lat": 25.8108755,
+    "lng": -80.1875891
+  },
+  {
+    "name": "Aileron Residences Dania Beach",
+    "lat": 26.0515648,
+    "lng": -80.1553113
+  },
+  {
+    "name": "St. Regis",
+    "lat": 25.9499424,
+    "lng": -80.1197905
+  },
+  {
+    "name": "Jade Signature",
+    "lat": 25.9330892,
+    "lng": -80.1210552
+  },
+  {
+    "name": "Nexo Residences",
+    "lat": 25.9038415,
+    "lng": -80.1583068
+  },
+  {
+    "name": "Cipriani Residences",
+    "lat": 25.7613542,
+    "lng": -80.1930908
+  },
+  {
+    "name": "Baccarat",
+    "lat": 25.7693003,
+    "lng": -80.1904892
+  },
+  {
+    "name": "ONE Park Tower",
+    "lat": 25.9087002,
+    "lng": -80.150373
+  },
+  {
+    "name": "Casa Bella Residences",
+    "lat": 25.7889759,
+    "lng": -80.1895385
+  },
+  {
+    "name": "Mandarin Oriental",
+    "lat": 25.7649313,
+    "lng": -80.1849456
+  },
+  {
+    "name": "Bay Harbor Towers",
+    "lat": 25.892269,
+    "lng": -80.1307405
+  },
+  {
+    "name": "OKAN Tower",
+    "lat": 25.7797625,
+    "lng": -80.1934021
+  },
+  {
+    "name": "Pagani Residences",
+    "lat": 25.8532817,
+    "lng": -80.1603679
+  },
+  {
+    "name": "Alana Bay Harbor",
+    "lat": 25.8898065,
+    "lng": -80.1331539
+  },
+  {
+    "name": "2000 Ocean",
+    "lat": 25.9788622,
+    "lng": -80.1186208
+  },
+  {
+    "name": "UNA Residences",
+    "lat": 25.7492884,
+    "lng": -80.2011384
+  },
+  {
+    "name": "ONDA",
+    "lat": 25.894193,
+    "lng": -80.1322781
+  },
+  {
+    "name": "Missoni Baia",
+    "lat": 25.8022122,
+    "lng": -80.1856292
+  },
+  {
+    "name": "<![CDATA[Monaco Yacht Club & Residences]]>",
+    "lat": 25.8524524,
+    "lng": -80.1232398
+  },
+  {
+    "name": "NoMad",
+    "lat": 25.8019364,
+    "lng": -80.2007783
+  },
+  {
+    "name": "ONE Metropica Sawgrass",
+    "lat": 26.1493785,
+    "lng": -80.3282904
+  },
+  {
+    "name": "Reach Brickell City Centre",
+    "lat": 25.7681651,
+    "lng": -80.192921
+  },
+  {
+    "name": "Rise Brickell City Centre",
+    "lat": 25.7673173,
+    "lng": -80.1947116
+  },
+  {
+    "name": "The Ritz Carlton Beach Pompano",
+    "lat": 26.2180744,
+    "lng": -80.0913576
+  },
+  {
+    "name": "The Ritz Carlton Marina Pompano",
+    "lat": 26.2181081,
+    "lng": -80.0924519
+  },
+  {
+    "name": "Mandarin Oriental Barcelona",
+    "lat": 41.3912859,
+    "lng": 2.1666701
+  },
+  {
+    "name": "Antares Barcelona",
+    "lat": 41.4120629,
+    "lng": 2.219215
+  },
+  {
+    "name": "Ragusa, Sicilia - IT.",
+    "lat": 36.9214511,
+    "lng": 14.719215
+  },
+  {
+    "name": "<![CDATA[Feel Palermo Sta Fe 5022 G&D]]>",
+    "lat": -34.5769698,
+    "lng": -58.4307095
+  },
+  {
+    "name": "Sea Breeze Flats - jun 2029",
+    "lat": -27.1605661,
+    "lng": -48.5621619
+  },
+  {
+    "name": "Parkway Palms Resort Maingate Condominium Association, Inc.",
+    "lat": 28.3410515,
+    "lng": -81.5360876
+  },
+  {
+    "name": "<![CDATA[Lake Buena Vista Resort Village & Spa]]>",
+    "lat": 28.3519651,
+    "lng": -81.4874246
+  },
+  {
+    "name": "B7 Sunset Home - Floripa Beach",
+    "lat": -27.50377,
+    "lng": -48.5160461
+  },
+  {
+    "name": "Koya Bay",
+    "lat": 25.9335927,
+    "lng": -80.1315908
+  },
+  {
+    "name": "TAL Aventura",
+    "lat": 25.9457813,
+    "lng": -80.1448042
+  },
+  {
+    "name": "Bentley Residences Miami",
+    "lat": 25.9470124,
+    "lng": -80.1197179
+  },
+  {
+    "name": "DIESEL Residences",
+    "lat": 25.8030675,
+    "lng": -80.1981074
+  },
+  {
+    "name": "Continuum Residences",
+    "lat": 25.8493019,
+    "lng": -80.1492243
+  },
+  {
+    "name": "Shell Bay Auberge RC",
+    "lat": 25.9906891,
+    "lng": -80.1301404
+  },
+  {
+    "name": "Classic Home Club - Pasqualotto 2028",
+    "lat": -26.9974991,
+    "lng": -48.6548158
+  },
+  {
+    "name": "Sao Paulo - TEGRA",
+    "lat": -23.570288,
+    "lng": -46.640856
+  },
+  {
+    "name": "Nixxus II",
+    "lat": -8.5020981,
+    "lng": -35.0038262
+  },
+  {
+    "name": "Lotes en Praia do Rosa",
+    "lat": -28.1153221,
+    "lng": -48.6420258
+  },
+  {
+    "name": "Zenith Jureré - Floripa Beach - ene 2029 entrega - SPE",
+    "lat": -27.4417674,
+    "lng": -48.4884785
+  },
+  {
+    "name": "Miami Tropic Residences",
+    "lat": 25.8101209,
+    "lng": -80.1916733
+  },
+  {
+    "name": "<![CDATA[ONE Aventura - G&D Developers Arg]]>",
+    "lat": 25.9695576,
+    "lng": -80.1422184
+  },
+  {
+    "name": "<![CDATA[Bay View Lofts - G&D Developers Arg]]>",
+    "lat": 25.8499715,
+    "lng": -80.1421817
+  },
+  {
+    "name": "<![CDATA[Regatta at Indian Creek - G&D Developers Arg]]>",
+    "lat": 25.8495176,
+    "lng": -80.1218983
+  },
+  {
+    "name": "NATIIVO - Fort Lauderdale - 2028",
+    "lat": 26.1217742,
+    "lng": -80.1460804
+  },
+  {
+    "name": "Lennar - Dania Preserve",
+    "lat": 26.059596,
+    "lng": -80.1836213
+  },
+  {
+    "name": "Lennar Sienna Reserve",
+    "lat": 25.5548614,
+    "lng": -80.3998718
+  },
+  {
+    "name": "ALAI Campeche - Placon - may 2028",
+    "lat": -27.6824593,
+    "lng": -48.4911772
+  },
+  {
+    "name": "Lennar - TERRASOL",
+    "lat": 25.4565952,
+    "lng": -80.4672775
+  },
+  {
+    "name": "Lennar at Altamira - golf",
+    "lat": 25.4498061,
+    "lng": -80.4401974
+  },
+  {
+    "name": "Viceroy Fort Lauderdale",
+    "lat": 26.1244793,
+    "lng": -80.1382944
+  },
+  {
+    "name": "TRIO ISLE",
+    "lat": 25.6785338,
+    "lng": 55.7387655
+  },
+  {
+    "name": "Jureré II SPOT - jul 2029",
+    "lat": -27.437753,
+    "lng": -48.4818721
+  },
+  {
+    "name": "Horani - Fellipe",
+    "lat": -27.4295551,
+    "lng": -48.4734044
+  },
+  {
+    "name": "ADORÉ SMART - Canasvieiras",
+    "lat": -27.4326336,
+    "lng": -48.4667745
+  },
+  {
+    "name": "Serene Beach",
+    "lat": -27.4293173,
+    "lng": -48.4737077
+  },
+  {
+    "name": "Gran Mirat Japaratinga - jul 2028",
+    "lat": -9.1450266,
+    "lng": -35.2877116
+  },
+  {
+    "name": "Connect View Jureré - MSM - feb 2029",
+    "lat": -27.4441158,
+    "lng": -48.4908103
+  },
+  {
+    "name": "ALMARE SPE - feb 2030",
+    "lat": -27.4415328,
+    "lng": -48.4921169
+  },
+  {
+    "name": "LYON - PASQUALOTTO 2030/31",
+    "lat": -27.1513364,
+    "lng": -48.5894287
+  },
+  {
+    "name": "Seven Park - Hallandale",
+    "lat": 25.9778688,
+    "lng": -80.1454094
+  },
+  {
+    "name": "PA 14 - Patagones 1296",
+    "lat": -37.9672871,
+    "lng": -57.5433995
+  },
+  {
+    "name": "PA 16 - Gascon 1874",
+    "lat": -38.0097499,
+    "lng": -57.5449558
+  },
+  {
+    "name": "PA 10 - Guemes 2224",
+    "lat": -38.0102937,
+    "lng": -57.5370844
+  },
+  {
+    "name": "Blue View - Pasqualotto 2026/27",
+    "lat": -27.1149012,
+    "lng": -48.6110525
+  },
+  {
+    "name": "Amalfi Coast - Pasqualotto",
+    "lat": -27.090289,
+    "lng": -48.6163822
+  },
+  {
+    "name": "Green Ville HC - Pasqualotto 2028/29/30",
+    "lat": -27.1361075,
+    "lng": -48.60486
+  },
+  {
+    "name": "Meridian - Pasqualotto 2027",
+    "lat": -27.1011701,
+    "lng": -48.616176
+  },
+  {
+    "name": "Adoré AMC - Cachoeira de Bom Jesus",
+    "lat": -27.4241152,
+    "lng": -48.427581
+  },
+  {
+    "name": "Riviera Residence - Karen",
+    "lat": -27.1912882,
+    "lng": -48.5029425
+  },
+  {
+    "name": "Porto Gaia - Karen",
+    "lat": -27.1437708,
+    "lng": -48.5060987
+  },
+  {
+    "name": "Mykonos",
+    "lat": -27.1942488,
+    "lng": -48.4990706
+  },
+  {
+    "name": "La Brise - Karen - dic 2029",
+    "lat": -27.1452626,
+    "lng": -48.5133973
+  },
+  {
+    "name": "Continente Europeo - Karen",
+    "lat": -27.143714,
+    "lng": -48.5072328
+  },
+  {
+    "name": "W-ONE Tchesco",
+    "lat": -8.5020471,
+    "lng": -35.0069125
+  },
+  {
+    "name": "Artis Residence - Pasqualotto 2029",
+    "lat": -27.1503472,
+    "lng": -48.5846376
+  },
+  {
+    "name": "L´Essence - Pasqualotto",
+    "lat": -27.1105614,
+    "lng": -48.6109809
+  },
+  {
+    "name": "AZZURE - PASQUALOTTO",
+    "lat": -27.1410584,
+    "lng": -48.5934799
+  },
+  {
+    "name": "PRISMA - Pasqualotto 2025",
+    "lat": -27.1275624,
+    "lng": -48.6062458
+  },
+  {
+    "name": "GRAN DUCADO - Pasqualotto 2025",
+    "lat": -27.1406711,
+    "lng": -48.5968035
+  },
+  {
+    "name": "LUMEN - Pasqualotto 2028",
+    "lat": -27.1053077,
+    "lng": -48.6143112
+  },
+  {
+    "name": "Nautilus - Pasqualotto 2027",
+    "lat": -27.0649201,
+    "lng": -48.5952248
+  },
+  {
+    "name": "Monte Carlo - Pasqualotto 2026",
+    "lat": -27.131732,
+    "lng": -48.5991038
+  },
+  {
+    "name": "Grand Provence - Pasqualotto 2025",
+    "lat": -27.1317236,
+    "lng": -48.5986961
+  },
+  {
+    "name": "ALGARVE - Pasqualotto 2028",
+    "lat": -27.1414836,
+    "lng": -48.5980183
+  },
+  {
+    "name": "AL MARE - Pasqualotto 2027",
+    "lat": -27.1007294,
+    "lng": -48.6150746
+  },
+  {
+    "name": "TORINO - Pasqualotto 2030",
+    "lat": -27.0925311,
+    "lng": -48.6138918
+  },
+  {
+    "name": "NEW VILLAGE - Pasqualotto 2028",
+    "lat": -27.092195,
+    "lng": -48.6149786
+  },
+  {
+    "name": "LIBERTY - Pasqualotto 2028",
+    "lat": -27.1385316,
+    "lng": -48.598426
+  },
+  {
+    "name": "BELMARE - Pasqualotto 2026",
+    "lat": -27.0906694,
+    "lng": -48.6121658
+  },
+  {
+    "name": "LUMIERE - Pasqualotto 2025",
+    "lat": -27.1156241,
+    "lng": -48.6092013
+  },
+  {
+    "name": "CARPE DIEM - Pasqualotto",
+    "lat": -27.1398063,
+    "lng": -48.6001722
+  },
+  {
+    "name": "GRAND SOLEIL - Pasqualotto",
+    "lat": -27.1273912,
+    "lng": -48.6063291
+  },
+  {
+    "name": "QUATRO ILHAS - Pasqualotto",
+    "lat": -27.1001103,
+    "lng": -48.6151916
+  },
+  {
+    "name": "FERRUGEM - Pasqualotto",
+    "lat": -27.1001092,
+    "lng": -48.6149703
+  },
+  {
+    "name": "EVIDENCE - Pasqualotto",
+    "lat": -27.1260786,
+    "lng": -48.6034432
+  },
+  {
+    "name": "ARCOS DE LAPA",
+    "lat": -27.1340369,
+    "lng": -48.6033418
+  },
+  {
+    "name": "LE GRAND PARC",
+    "lat": -27.0971985,
+    "lng": -48.6160091
+  },
+  {
+    "name": "BRISA DO MAR",
+    "lat": -27.0974634,
+    "lng": -48.61495
+  },
+  {
+    "name": "KAIRóS - KAREN 2030",
+    "lat": -27.1449285,
+    "lng": -48.5121768
+  },
+  {
+    "name": "AP TOWERS PORTO BELO 2031/32",
+    "lat": -27.1508656,
+    "lng": -48.5838414
+  },
+  {
+    "name": "Allurre Antunes HSM sep 2028",
+    "lat": -8.9798797,
+    "lng": -35.1851582
+  },
+  {
+    "name": "Quinta das Mangueiras - HSM dic 2029",
+    "lat": -8.9398659,
+    "lng": -35.1694124
+  },
+  {
+    "name": "ORY - Studios Milagres - HSM",
+    "lat": -9.2422157,
+    "lng": -35.3471487
+  },
+  {
+    "name": "Villa Amizade - 80 mts playa",
+    "lat": -27.422937,
+    "lng": -48.4378239
+  },
+  {
+    "name": "Gran Thai y Singular - Península - TEGRA",
+    "lat": -22.9882959,
+    "lng": -43.3536954
+  },
+  {
+    "name": "Essenzia Nowa ene 2029 fellipe",
+    "lat": -27.4292216,
+    "lng": -48.4713605
+  },
+  {
+    "name": "Villa Basalto - 3Q 2027 - JE Vargas",
+    "lat": -27.1722407,
+    "lng": -48.5023757
+  },
+  {
+    "name": "Porto Carolina - HSM",
+    "lat": -8.4911018,
+    "lng": -35.0023767
+  },
+  {
+    "name": "Green Park - Pasqualotto",
+    "lat": -27.1340484,
+    "lng": -48.6105454
+  },
+  {
+    "name": "Blue Bulding - MC 2030",
+    "lat": -27.1571117,
+    "lng": -48.5658369
+  },
+  {
+    "name": "La Vie - MC - dic 2029",
+    "lat": -27.1516332,
+    "lng": -48.589492
+  },
+  {
+    "name": "Residencial Vivaz - MC - oct 2027",
+    "lat": -27.1372614,
+    "lng": -48.60263
+  },
+  {
+    "name": "Rising Sun Tower - MC - 2031",
+    "lat": -27.1551433,
+    "lng": -48.5784538
+  },
+  {
+    "name": "Skyline Tower - MC - dic 2029",
+    "lat": -27.1518482,
+    "lng": -48.5772583
+  },
+  {
+    "name": "Turin Residenziale - MC - jun 2028",
+    "lat": -27.1483289,
+    "lng": -48.5869865
+  },
+  {
+    "name": "Villa Amoeira - JE Vargas - 4Q 2029",
+    "lat": -27.181883,
+    "lng": -48.5017061
+  },
+  {
+    "name": "Carneiros Park Flats - HSM - dic 2026",
+    "lat": -8.7175038,
+    "lng": -35.0870852
+  },
+  {
+    "name": "Peroba Azzurre - HSM - marzo 2027",
+    "lat": -8.9284703,
+    "lng": -35.1631896
+  },
+  {
+    "name": "Villa Bellagio - J.E Vargas",
+    "lat": -27.1407687,
+    "lng": -48.5114198
+  },
+  {
+    "name": "Paseo Chacabuco - EK - jul 2026",
+    "lat": -34.6098931,
+    "lng": -58.3762509
+  },
+  {
+    "name": "Paseo Bolivar - EK - nov 2025",
+    "lat": -34.6108184,
+    "lng": -58.37336
+  },
+  {
+    "name": "Casa Correa - EK - dic 2025",
+    "lat": -34.5433849,
+    "lng": -58.471084
+  },
+  {
+    "name": "Casa Moldes - EK - jun 2028",
+    "lat": -34.5502777,
+    "lng": -58.4710081
+  },
+  {
+    "name": "Altos de Nuñez - EK - terminado",
+    "lat": -34.5416661,
+    "lng": -58.4733457
+  },
+  {
+    "name": "Paseo de la Cisterna - EK - terminado",
+    "lat": -34.6115274,
+    "lng": -58.3740986
+  },
+  {
+    "name": "Rio 4 - EK - sep 2025",
+    "lat": -34.6092388,
+    "lng": -58.4302867
+  },
+  {
+    "name": "Rio de janeiro 760 - EK - sin disponibilidad",
+    "lat": -34.6065689,
+    "lng": -58.4307762
+  },
+  {
+    "name": "Rio de Janeiro 850 - EK - sin disponibilidad",
+    "lat": -34.6053907,
+    "lng": -58.431281
+  },
+  {
+    "name": "Ruiz Huidobro 3075 - EK - mar 2028",
+    "lat": -34.5469425,
+    "lng": -58.4790542
+  },
+  {
+    "name": "Casa Besares 2334 - EK - nov 2028",
+    "lat": -34.5449355,
+    "lng": -58.4701019
+  },
+  {
+    "name": "Rivera Mystic - EK - mar 2026",
+    "lat": -34.5708692,
+    "lng": -58.4864567
+  },
+  {
+    "name": "Petit Conesa - EK - terminado - no hay disponibles",
+    "lat": -34.544794,
+    "lng": -58.4777572
+  },
+  {
+    "name": "Congreso 2714 - EK - oct 2027",
+    "lat": -34.5570623,
+    "lng": -58.4654222
+  },
+  {
+    "name": "Godoy. 2633 - EK - dic 2027",
+    "lat": -34.5794627,
+    "lng": -58.4258441
+  },
+  {
+    "name": "Terrazas de Núñez - EK - nov 2025",
+    "lat": -34.5412629,
+    "lng": -58.4730701
+  },
+  {
+    "name": "SPOT - PONTA DAS CANAS 2 - KAREN",
+    "lat": -27.400565,
+    "lng": -48.4280211
+  },
+  {
+    "name": "Tamana Beach Studios - HSM - SET 2028",
+    "lat": -8.7323333,
+    "lng": -35.0910556
+  },
+  {
+    "name": "Porto Street - Diego",
+    "lat": -8.5093443,
+    "lng": -35.0049102
+  },
+  {
+    "name": "Edf. Caminho do mar - Diego 2027",
+    "lat": -8.9847236,
+    "lng": -35.1908857
+  },
+  {
+    "name": "The WILLIAM Residences - 2029",
+    "lat": 25.9257169,
+    "lng": -80.1590896
+  },
+  {
+    "name": "Tamana Breeze -",
+    "lat": -8.7227297,
+    "lng": -35.0947108
+  },
+  {
+    "name": "Lotes y construcción - FSR",
+    "lat": 26.7788956,
+    "lng": -82.0520678
+  },
+  {
+    "name": "Trump Royale",
+    "lat": 25.9449669,
+    "lng": -80.1197693
+  },
+  {
+    "name": "14 BIS - Perequé - mar 2030",
+    "lat": -27.147678,
+    "lng": -48.5925807
+  },
+  {
+    "name": "RARO - karen",
+    "lat": -26.9412567,
+    "lng": -48.6406522
+  },
+  {
+    "name": "VIBE - Fellipe - 2026",
+    "lat": -27.4414425,
+    "lng": -48.4848928
+  },
+  {
+    "name": "Porto Kai - Diego",
+    "lat": -8.5023263,
+    "lng": -35.002786
+  },
+  {
+    "name": "Praca Cinco - Diego",
+    "lat": -8.5095074,
+    "lng": -35.0020574
+  },
+  {
+    "name": "Porto Beijupirá - Diego",
+    "lat": -8.5095153,
+    "lng": -35.0041683
+  },
+  {
+    "name": "Reserva de porto - Diego",
+    "lat": -8.5068248,
+    "lng": -35.0070219
+  },
+  {
+    "name": "ORA - Diego",
+    "lat": -8.4925367,
+    "lng": -35.0033666
+  },
+  {
+    "name": "Vitta Towers - dic 2027/dic 28",
+    "lat": -27.0999037,
+    "lng": -48.6198304
+  },
+  {
+    "name": "Porto Lagoa - Q. Almeida - feb 2026",
+    "lat": -8.5039469,
+    "lng": -35.0114245
+  },
+  {
+    "name": "MAU LOA - Q. ALMEIDA abr 2027",
+    "lat": -8.4994477,
+    "lng": -35.0070381
+  },
+  {
+    "name": "FSR Sergio Chanteiro Office",
+    "lat": 25.9517554,
+    "lng": -80.1442847
+  },
+  {
+    "name": "The Shoppes at Lake Buena Vista",
+    "lat": 28.3809203,
+    "lng": -81.5001264
+  },
+  {
+    "name": "Fern Village - 9400 US Highway 17/92",
+    "lat": 28.6431899,
+    "lng": -81.3549384
+  },
+  {
+    "name": "Condomínio Praia Residence",
+    "lat": -8.5021152,
+    "lng": -35.0043373
+  },
+  {
+    "name": "Porto Residence",
+    "lat": -8.5019978,
+    "lng": -35.0042211
+  },
+  {
+    "name": "Caminho das Ondas - nov 2028",
+    "lat": -8.9814227,
+    "lng": -35.1888254
+  },
+  {
+    "name": "Praia Residence Maragogi - marzo 2027",
+    "lat": -8.9823427,
+    "lng": -35.188753
+  },
+  {
+    "name": "WTA MARAGOGI - W Enghenaria",
+    "lat": -8.9360033,
+    "lng": -35.1697556
+  },
+  {
+    "name": "Capri - Maca 2027",
+    "lat": -27.704025,
+    "lng": -48.507027
+  },
+  {
+    "name": "Brisas de Maragogi 2029",
+    "lat": -8.9239573,
+    "lng": -35.1585801
+  },
+  {
+    "name": "The FLATS Orlando - may 2026",
+    "lat": 28.3334065,
+    "lng": -81.4765137
+  },
+  {
+    "name": "EXELERO IMOVEIS - FELLIPE",
+    "lat": -27.4393038,
+    "lng": -48.4927125
+  },
+  {
+    "name": "FLORIPA BEACH - CYNTHIA",
+    "lat": -27.7063769,
+    "lng": -48.5023446
+  },
+  {
+    "name": "Tours du Tamandaré - SNB",
+    "lat": -8.755936,
+    "lng": -35.0943601
+  },
+  {
+    "name": "Porto ALGARVE - SNB",
+    "lat": -8.4981264,
+    "lng": -35.0034758
+  },
+  {
+    "name": "Porto RIVIERA - SNB",
+    "lat": -8.4814381,
+    "lng": -35.0009967
+  },
+  {
+    "name": "Tours du Carneiros - SNB",
+    "lat": -8.71452,
+    "lng": -35.0904389
+  },
+  {
+    "name": "Max Tulum - 2027",
+    "lat": -9.0384043,
+    "lng": -35.2331683
+  },
+  {
+    "name": "PRIVILEGE Maragogi - 2029",
+    "lat": -8.9313023,
+    "lng": -35.165685
+  },
+  {
+    "name": "Caminho dos Corais - SCP",
+    "lat": -8.9892598,
+    "lng": -35.1975479
+  },
+  {
+    "name": "Max Carneiros Exclusive -",
+    "lat": -8.7155543,
+    "lng": -35.0878564
+  },
+  {
+    "name": "Max carneiros Suites -",
+    "lat": -8.7149605,
+    "lng": -35.0885672
+  },
+  {
+    "name": "Dolphin - HASA",
+    "lat": -8.487527,
+    "lng": -35.0016922
+  },
+  {
+    "name": "Horizon Smart Flats - Hasa sep 27",
+    "lat": -8.9094985,
+    "lng": -35.1524922
+  },
+  {
+    "name": "BS12 - BEACH SQUARE - ene 28",
+    "lat": -8.5056449,
+    "lng": -35.0045605
+  },
+  {
+    "name": "Season Smart Flats - Terminado",
+    "lat": -8.5039967,
+    "lng": -35.0034727
+  },
+  {
+    "name": "The Standard Residences Brickell",
+    "lat": 25.7668381,
+    "lng": -80.1959609
+  },
+  {
+    "name": "Cologny Residences - 2029",
+    "lat": -27.1062369,
+    "lng": -48.6162162
+  },
+  {
+    "name": "Costa dos Coqueiros - DUE",
+    "lat": -8.7115952,
+    "lng": -35.0889542
+  },
+  {
+    "name": "Maikai Beach centro - Tchesco",
+    "lat": -8.5024887,
+    "lng": -35.00766
+  },
+  {
+    "name": "Wiki Beach Residence - JRocha - oct 2027",
+    "lat": -8.5023433,
+    "lng": -35.0076745
+  },
+  {
+    "name": "Wave Serrambi - JRocha",
+    "lat": -8.5627484,
+    "lng": -35.0268745
+  },
+  {
+    "name": "Wave Beach Serrambi - JRocha - ene 2029",
+    "lat": -8.5621675,
+    "lng": -35.0249599
+  },
+  {
+    "name": "Manati - JRocha dic 2026",
+    "lat": -8.5085679,
+    "lng": -35.0019789
+  },
+  {
+    "name": "Wave Maragogi - JRocha - dic 2026",
+    "lat": -8.9885284,
+    "lng": -35.1952367
+  },
+  {
+    "name": "AURA Milagres - JRocha - jun 2029",
+    "lat": -9.2672802,
+    "lng": -35.3667879
+  },
+  {
+    "name": "Terra Jurere - Fellipe",
+    "lat": -27.4446707,
+    "lng": -48.4843294
+  },
+  {
+    "name": "Brezza Jureré -",
+    "lat": -27.4415164,
+    "lng": -48.4923742
+  },
+  {
+    "name": "Absoluto Jureré - Fellipe",
+    "lat": -27.4402902,
+    "lng": -48.4843359
+  },
+  {
+    "name": "OndA2 - Fellipe",
+    "lat": -27.4438211,
+    "lng": -48.4895684
+  },
+  {
+    "name": "OCEANA - Fellipe",
+    "lat": -27.4386423,
+    "lng": -48.493054
+  },
+  {
+    "name": "Coti Residencial",
+    "lat": -27.4340501,
+    "lng": -48.4713392
+  },
+  {
+    "name": "Adoré Smart Nova Cachoeira",
+    "lat": -27.4208335,
+    "lng": -48.4264424
+  },
+  {
+    "name": "Adoré Level UP - dic 27",
+    "lat": -27.4247766,
+    "lng": -48.4264695
+  },
+  {
+    "name": "Adoré Cacupé - 7/28",
+    "lat": -27.5365053,
+    "lng": -48.5116555
+  },
+  {
+    "name": "Visions Resort - Orlando",
+    "lat": 28.2626487,
+    "lng": -81.5674602
+  },
+  {
+    "name": "Visions Meliá Brickell",
+    "lat": 25.7628845,
+    "lng": -80.1991388
+  },
+  {
+    "name": "Beach Campas - Diego",
+    "lat": -8.7330065,
+    "lng": -35.0905631
+  },
+  {
+    "name": "Orla - DUE Neymar",
+    "lat": -8.7136967,
+    "lng": -35.084217
+  },
+  {
+    "name": "The Elser",
+    "lat": 25.7788074,
+    "lng": -80.1891081
+  },
+  {
+    "name": "Waldorf Astoria",
+    "lat": 25.7774694,
+    "lng": -80.1886575
+  },
+  {
+    "name": "Delano Miami",
+    "lat": 25.7783679,
+    "lng": -80.1889392
+  },
+  {
+    "name": "House of Wellness",
+    "lat": 25.7653051,
+    "lng": -80.1967394
+  },
+  {
+    "name": "<![CDATA[Beriyth Residence - Ceni & Southier]]>",
+    "lat": -27.4172599,
+    "lng": -48.429775
+  },
+  {
+    "name": "Le Martine - karen",
+    "lat": -26.9968288,
+    "lng": -48.6426785
+  },
+  {
+    "name": "Edif. Albany - depto 1 dorm/1baño",
+    "lat": -26.9763375,
+    "lng": -48.6355775
+  },
+  {
+    "name": "Ilha dos Acores - karen",
+    "lat": -27.0030369,
+    "lng": -48.6232031
+  },
+  {
+    "name": "Exuberance - karen",
+    "lat": -26.993881,
+    "lng": -48.6334147
+  },
+  {
+    "name": "Portal da Brava - Karen",
+    "lat": -26.9573655,
+    "lng": -48.6390254
+  },
+  {
+    "name": "Napoli Residence - karen",
+    "lat": -26.9922611,
+    "lng": -48.6346609
+  },
+  {
+    "name": "Costa dos Corais - karen",
+    "lat": -27.0001949,
+    "lng": -48.626711
+  },
+  {
+    "name": "apartamento centro - karen",
+    "lat": -27.0025978,
+    "lng": -48.6300076
+  },
+  {
+    "name": "Brickell Busines - Mattos - dic 2027",
+    "lat": -27.1591898,
+    "lng": -48.5805315
+  },
+  {
+    "name": "Concept - Francez - sep 2028",
+    "lat": -27.145179,
+    "lng": -48.5085387
+  },
+  {
+    "name": "Summer Dreams - Frances - abr 2030",
+    "lat": -27.1847579,
+    "lng": -48.5008935
+  },
+  {
+    "name": "Zion - Francez - marzo 2027",
+    "lat": -27.1473293,
+    "lng": -48.5008398
+  },
+  {
+    "name": "Enseada Residence - Santana - 6/2030",
+    "lat": -27.1226595,
+    "lng": -48.6053314
+  },
+  {
+    "name": "Ilha de Sardenha - Santana - 06/2030",
+    "lat": -27.1501546,
+    "lng": -48.5871279
+  },
+  {
+    "name": "Lago di Como - Santana - jul 2030",
+    "lat": -27.152791,
+    "lng": -48.5735857
+  },
+  {
+    "name": "Strait Tower - Santana - jul 2027",
+    "lat": -27.1135078,
+    "lng": -48.6098293
+  },
+  {
+    "name": "Cartier - Maichuk - A ESTRENAR",
+    "lat": -27.1873613,
+    "lng": -48.5030387
+  },
+  {
+    "name": "Catalunya  - Locana - dic 2029",
+    "lat": -27.1528254,
+    "lng": -48.5789931
+  },
+  {
+    "name": "Monaco - Locana - dic 2028",
+    "lat": -27.1479876,
+    "lng": -48.5923974
+  },
+  {
+    "name": "Barbados - Paludo - Terminado",
+    "lat": -27.1473093,
+    "lng": -48.5028742
+  },
+  {
+    "name": "Gaia Residences",
+    "lat": 26.0146456,
+    "lng": -80.1428774
+  },
+  {
+    "name": "Atmos Japaratinga - 1Q 2029",
+    "lat": -9.116116,
+    "lng": -35.269969
+  },
+  {
+    "name": "Volo Ocean - terminado",
+    "lat": -27.3320721,
+    "lng": -48.5344203
+  },
+  {
+    "name": "Aika Villa - eternné",
+    "lat": -8.7524232,
+    "lng": -35.0925699
+  },
+  {
+    "name": "Tulum - Paludo oct 2027",
+    "lat": -27.1736832,
+    "lng": -48.5019494
+  },
+  {
+    "name": "SAN ANDRES - PALUDO - abr 2029",
+    "lat": -27.1521274,
+    "lng": -48.5009004
+  },
+  {
+    "name": "Villa Viek - JEVargas - 4q 2030",
+    "lat": -27.1985834,
+    "lng": -48.4988066
+  },
+  {
+    "name": "Villa dos Coqueiros - JEVargas 4q 2028",
+    "lat": -27.1897237,
+    "lng": -48.4999165
+  },
+  {
+    "name": "Villa das Corujas - JEVargas 2025",
+    "lat": -27.1857728,
+    "lng": -48.5014161
+  },
+  {
+    "name": "Villa Cerejeira - JEVargas abr 2026",
+    "lat": -27.1859116,
+    "lng": -48.5028008
+  },
+  {
+    "name": "High Tower - JA Russi",
+    "lat": -27.1036965,
+    "lng": -48.6144874
+  },
+  {
+    "name": "Jardins -",
+    "lat": -27.4440762,
+    "lng": -48.4876973
+  },
+  {
+    "name": "DUO Jurere - terminado",
+    "lat": -27.443829,
+    "lng": -48.5076961
+  },
+  {
+    "name": "Villa di Garda - JEVargas",
+    "lat": -27.1964678,
+    "lng": -48.4980593
+  },
+  {
+    "name": "Vila Coral - JEVargas - 4Q2028",
+    "lat": -27.1902482,
+    "lng": -48.4997516
+  },
+  {
+    "name": "Terreno 341.7 m2 en esq - JEVargas",
+    "lat": -27.1490407,
+    "lng": -48.5152773
+  },
+  {
+    "name": "Beach House - House inn Diego",
+    "lat": -8.4912868,
+    "lng": -35.0031201
+  },
+  {
+    "name": "SQUARE OFFICES",
+    "lat": 25.9859334,
+    "lng": -80.1527919
+  },
+  {
+    "name": "The Madison",
+    "lat": 25.7825013,
+    "lng": -80.1947646
+  },
+  {
+    "name": "Riviera Home Club - N1 - 2030",
+    "lat": -27.0877811,
+    "lng": -48.612204
+  },
+  {
+    "name": "Canto Jureré - Grupo Duo",
+    "lat": -27.4379097,
+    "lng": -48.4821852
+  },
+  {
+    "name": "La Mare Campeche - CFL Fellipe",
+    "lat": -27.6797738,
+    "lng": -48.4831984
+  },
+  {
+    "name": "Fox Tower Maragogi - Diego - 2028",
+    "lat": -8.9831914,
+    "lng": -35.1925178
+  },
+  {
+    "name": "NOMAR - Neymar",
+    "lat": -8.7168819,
+    "lng": -35.0868063
+  },
+  {
+    "name": "Costa do Mar - Neymar",
+    "lat": -8.7128621,
+    "lng": -35.0900211
+  },
+  {
+    "name": "Costa Azul - Neymar",
+    "lat": -8.7121833,
+    "lng": -35.089195
+  },
+  {
+    "name": "Boulevard - Neymar",
+    "lat": -8.7177572,
+    "lng": -35.0922419
+  },
+  {
+    "name": "Tahre Villa - Eterneé - 2027",
+    "lat": -8.7520124,
+    "lng": -35.0922269
+  },
+  {
+    "name": "Mahrak Villa - Etherneé",
+    "lat": -8.5265688,
+    "lng": -35.0091678
+  },
+  {
+    "name": "Reserva Pirambu - Soter - may 2027",
+    "lat": -8.7545444,
+    "lng": -35.0931037
+  },
+  {
+    "name": "ORAMA BEACH - FOX - DIEGO",
+    "lat": -8.9876399,
+    "lng": -35.1936445
+  },
+  {
+    "name": "Solina DUE - Neymar",
+    "lat": -8.7192955,
+    "lng": -35.088457
+  },
+  {
+    "name": "casa campeche",
+    "lat": -27.703248,
+    "lng": -48.4956723
+  },
+  {
+    "name": "Depto 1 dorm - Cintia",
+    "lat": -27.7007869,
+    "lng": -48.5006959
+  },
+  {
+    "name": "NoBe Park Miami Beach - Q3 2029",
+    "lat": 25.8569344,
+    "lng": -80.1227325
+  },
+  {
+    "name": "Nuñez",
+    "lat": -34.5456606,
+    "lng": -58.4663153
+  },
+  {
+    "name": "Belgrano",
+    "lat": -34.5615042,
+    "lng": -58.4537139
+  }
+]

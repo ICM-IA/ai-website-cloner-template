@@ -1,0 +1,5000 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>propiedades a nivel global</name>
+    <description>Desarrollos y propiedades</description>
+    <Style id="icon-1899-0288D1-labelson">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-097138-labelson">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-0F9D58-labelson-nodesc">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-labelson">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-labelson-nodesc">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-C2185B-labelson-nodesc">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-E65100-labelson">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-F57C00-labelson-nodesc">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-FFD600-labelson">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-FFEA00-labelson">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-FFEA00-labelson-nodesc">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>LION GSC INTERNACIONAL</name>
+      <Placemark>
+        <name>MARENA DUO - ene 2028</name>
+        <description>MARENA - Desde 84.000 dls x 38 m2, studios, 1 y 2 dorm - 2200 dls/m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4730642,-27.4291679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DALIA DUO - abr 2028</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3AL_Y2X6rhKhVP1m_2m8xMn4PC6MTsDvpKk9Gcv_hgm5kthF68aYmAXx_PD8h016NS45snJgYbq2rhmgOhuSRHej1YcQcqwTdr9dts6kRxJIxRaipVQ5PPsNITYyAhv-rVrU8pYFo-kS0t6Q-hzsvxIMrTblzTZbFzk3g0w-Q1DKd1N24g7vi5eaUdBto85ZYOw8Xv1pV4P3BL9B51t5LozkeSVkpiHJswxd8rZ7BG2XW_tYjArGRt4-N7fDyPnU?fife=s16383" height="200" width="auto" /><br><br>DALIA - Desde 168.000 dls x 76 m2, 2 y 3 dorm - 2200 dls/m2]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3AL_Y2X6rhKhVP1m_2m8xMn4PC6MTsDvpKk9Gcv_hgm5kthF68aYmAXx_PD8h016NS45snJgYbq2rhmgOhuSRHej1YcQcqwTdr9dts6kRxJIxRaipVQ5PPsNITYyAhv-rVrU8pYFo-kS0t6Q-hzsvxIMrTblzTZbFzk3g0w-Q1DKd1N24g7vi5eaUdBto85ZYOw8Xv1pV4P3BL9B51t5LozkeSVkpiHJswxd8rZ7BG2XW_tYjArGRt4-N7fDyPnU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -48.4708741,-27.4276991,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ACARY</name>
+        <description>ACARY - 146.000 dls x 104 m2, financiación 50% contado y 50% 12 meses, posesión dic 2024</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4680476,-27.4298469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VERBENA ATLANTIC</name>
+        <description>ATLANTIC - Desde 80.000 dls x 27 m2, financiación 10% inicio, 80% en 90 meses y 10% llave, posesión dic 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5631374,-27.1605858,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LA PROA</name>
+        <description>LA PROA - Desde 73.000 dls x 20 m2, financiación 20% seña, 10% 30 dias, 10% 60 dias, 30% llave, 30% hasta terminar la obra, posesión dic 2025</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0008454,-8.5070068,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PACHAMAMA</name>
+        <description>PACHAMAMA - lotes de 250 m2 x 25.000 dls. Japaratinga.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.2731509,-9.1112605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OCEAN BLUE RESIDENCE</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0006693,-8.4847724,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nixxus I Residence</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0040783,-8.5017081,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nixxus Beach Prime I</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0026144,-8.502652,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jumeirah Village Triangle</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.1900227,25.0472882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jumeirah Village Circle</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.2088007,25.0608609,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dubailand</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.3784977,25.090954,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jumeirah Beach</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.2316175,25.1939565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Palma Jumeirah</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.138978,25.1124317,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro Dubái</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            55.2784141,25.1949849,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MILLENIA PARK ORLANDO</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -81.4224853,28.4745557,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1177 M3 </name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.2149203,25.8051309,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Tides on Miami Hollywood</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1182998,25.9881134,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyde Beach House Hollywood</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1206413,25.9870383,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>HYDE BEACH</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1187361,25.9868892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Beachwalk</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1228015,25.9859425,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ONE WEST 12</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1968803,25.7854312,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flow Miami</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1923093,25.7807378,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VICEROY</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1911381,25.7685407,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Twenty Brickell Residences</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1962185,25.7661878,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>M. BENZ</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1962926,25.762987,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Domus Brickell Park FLATS</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1976947,25.7597726,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>HUB</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.196986,25.7791537,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DOMUS BRICKELL CENTER</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1974938,25.7636117,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Miami World Tower</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.192602,25.7814988,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paramount Miami Worldcenter</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1918372,25.7824272,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>965 M3 RIVIERA BEACH</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.0687115,26.7910086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OCALA</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -82.1410612,29.1776786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SEBRING</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -81.4540888,27.5295631,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LUMINA - DUO</name>
+        <description>2240 dls/m2 - 1 y 2 dorm desde 47 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.487171,-27.4445534,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DU CENTRE</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.394088,-27.4377696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>viel spaß - Praia dos Ingleses</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4040974,-27.4341256,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OCEANIC - DOMUM</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4075183,-27.4246592,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ATRIUM - DUO</name>
+        <description>2860 dls/m2 - studio desde 47 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4905078,-27.4417588,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Beach Club Hallandale | Sales and Rentals</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1187002,25.9850686,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SUMMER BEACH - Bombas</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5170019,-27.1351807,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BELLA VIE RESIDENCE</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5105303,-27.1424588,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DUE MARI - CANTO GRANDE</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5034758,-27.1880731,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Allure - Bombinhas</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4914928,-27.151722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ed.Marlin Branco</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5015118,-27.1739493,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CAMBLLIS RESIDENCE</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5018457,-27.1740602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BEWIKI - DUO - abr 2027</name>
+        <description>Casas en barrio privado - desde 165 mil dls x 165 m2 - 1000 dls/m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4318634,-27.4459568,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wanderlux Family</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0036053,-8.4995177,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nixxus Beach Prime II</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.002889,-8.5022023,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Condomínio Edifício Londrina Blocos B e C</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6345659,-26.9830423,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Alessio Residencial</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5816202,-27.162033,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Altos de Perequé</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5967923,-27.1756211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Austin 179 Residence</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.612286,-27.1163416,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oceanic Tower - PASQUALOTTO 2028</name>
+        <description>desde 2.76 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5944862,-27.062947,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Belize</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -45.0643185,-23.4621306,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aruba Residence</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -45.0681185,-23.4664066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Marbello</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -45.0616527,-23.4647802,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Siena Residencial</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -45.0682426,-23.4525015,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Celebration Clube</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -45.4318657,-23.669446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Campeche Living</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4838021,-27.672517,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SPOT Morro das Pedras</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5034287,-27.7131776,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ilha Graciosa</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.476969,-27.651577,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Azure ao Mar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4974571,-27.7046498,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Elias Lopes 611</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5013956,-27.7008571,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ipê DUO - </name>
+        <description>2050 dls/m2 - studios desde  28 m2 y 2 suites</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5132182,-27.5895697,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Firenze Tower - 2030</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5858309,-27.1531938,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gran Park - oct 28</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5931448,-27.1494077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Union Tower - oct 2028</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5896655,-27.1550031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Evidence Tower - dic 2029</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.59018,-27.1520824,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grand Ventura - oct 2029</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5892405,-27.1505754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fontainebleau - jul 2025</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6122151,-27.0898372,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Loyal Tower - jul 2030</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6078864,-27.1334857,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vision Tower - dic 2027</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6091301,-27.1255113,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Summer Beach - Tereza Lopes 35</name>
+        <description>terminado - 600 mil amobl 2 dorm</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5016105,-27.7060296,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>HUB240 - 2026</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5912514,-27.1500422,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tarumá - 2026</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5902394,-27.153012,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ilha do Galapagos - oct 2026</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5767432,-27.1565476,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Torre de Mare - 2031</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5707187,-27.1604751,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Venetia Gardens I y II</name>
+        <description>desde 230.000 condos - desde 320.000 townhouses</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.4590698,25.4440306,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Forest Barrio Privado</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.438008,-34.9112894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AQUA DEVELOPER</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.6365389,-37.9431822,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DEVELOPER SUNSET</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.542679,-37.968875,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lamadrid Connecter</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.543161,-38.0089284,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Altos de Libertad</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5504171,-37.9897745,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ripalda XXIV</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5290655,-38.0211411,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maral 59 Explanada</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5284352,-38.0206361,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Torre Unkanny</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5280396,-38.0174612,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Varese Único</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5335406,-38.0098048,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dimora Torreón</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5337284,-38.0087397,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Feel Belgrano - LMC 1363 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4419408,-34.5638827,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM PALERMO Newbery 3445 North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4488594,-34.5820981,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Distrito Colegiales Moldes 820 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4490074,-34.5720303,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Meet Palermo - Paraguay 3100 (esq. Gallo) G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.410939,-34.5951983,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Estudios 3 - B. Irigoyen 1122 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3799044,-34.6212367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Alma Palermo - Medrano G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4199237,-34.5947493,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Moca 2 - dr. Enrique Finochietto 990 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3781299,-34.6306049,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maré Alta</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0017747,-8.4864621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SPOT Ilha do Campeche II</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4823618,-27.6840438,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ilha da Madeira</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5053724,-27.7040853,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Seven - 2028 y 2029</name>
+        <description>2 edificios, gran categoria</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5773082,-27.1543527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>dto en Sunny Isles Beach</name>
+        <description>19201 Collins</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1193839,25.9544754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>WAVE BRAVA</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -54.9289248,-34.9482902,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PETRA - Asunción</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5793542,-25.2363143,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bella Piazza Condo Association</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -81.6727925,28.3125024,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Skylux by Tegra</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -43.1790576,-22.8996058,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7200 Collins</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.121153,25.8568793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shoma Bay</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1473369,25.8477602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Queen - Defensa 1657 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3709687,-34.6275056,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Estudios 2 - San Telmo G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3790572,-34.6252491,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Costa Hollywood - 777 N Ocean Drive</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1171208,26.0165531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Hollywood Residences</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.143673,26.014568,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OASIS Hallandale</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1369915,25.9844114,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ICON Beach Hollywood</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1193464,25.990464,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6080 Design Hotel by Eskape Collection</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1208403,25.84401,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mondrian South Beach Miami</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1428147,25.7817857,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Palma Miami Beach</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1243421,25.8557998,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ella Miami Beach</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1224742,25.8550489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>72 Park</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1236444,25.8567819,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM Recoleta - Callao 1033 North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3930278,-34.5968409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM Recoleta MT de Alvear 1753 North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3924854,-34.5971047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM Botánico Sta Fe y Araoz North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.414718,-34.5855304,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM Barrio Parque - SM de Tours 2869 North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4049385,-34.5791831,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OM Baez - Baez 364 North Baires</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.431953,-34.5716803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Viceroy Aventura</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1401366,25.9528309,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SMART Jureré - Fellipe - SPE</name>
+        <description>2300 dls/m2 - studios desde 65 mil dls y 1 y 2 dorm</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.487228,-27.4471044,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[26 & 2nd - Wynwood Project - PMG]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1994662,25.8018484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Circ Hollywood</name>
+        <description>Hotel terminado</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.142677,26.0129993,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gale Miami</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1913352,25.7802556,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atlantica at Dania Beach Condos</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1330012,26.0555641,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Midtown Park by Proper</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1947314,25.805344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jem Miami Worldcenter</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.190996,25.784577,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Faena Residences Miami</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1940942,25.7697437,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Rider</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1930503,25.8037882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ORA by Casa Tua</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1927906,25.7622499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Edgehouse</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1877121,25.7941733,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ELLE Residences Miami</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1875891,25.8108755,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aileron Residences Dania Beach</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1553113,26.0515648,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Regis</name>
+        <description>desde 5.5 millones 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1197905,25.9499424,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jade Signature</name>
+        <description>Terminado - desde 15 millones</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1210552,25.9330892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nexo Residences</name>
+        <description>Carlos Ott - desde 624 mil - 2025 entrega</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1583068,25.9038415,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cipriani Residences </name>
+        <description>desde 1.7 mill - entrega 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1930908,25.7613542,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Baccarat</name>
+        <description>desde 2.3 mill - entrega 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1904892,25.7693003,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ONE Park Tower</name>
+        <description>desde 839 mil - entrega 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.150373,25.9087002,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Casa Bella Residences</name>
+        <description>desde 950 mil - entrega 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1895385,25.7889759,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mandarin Oriental</name>
+        <description>desde 4.9 mill - 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1849456,25.7649313,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bay Harbor Towers</name>
+        <description>desde 1.9 mill - 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1307405,25.892269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OKAN Tower</name>
+        <description>desde 647 mil condo hotel - 920 mil residences - entrega 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1934021,25.7797625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pagani Residences</name>
+        <description>desde 2.4 mill - 2027</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1603679,25.8532817,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Alana Bay Harbor</name>
+        <description>Terminado - desde 1.3 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1331539,25.8898065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2000 Ocean</name>
+        <description>3.7 mill - terminado</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1186208,25.9788622,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UNA Residences</name>
+        <description>terminada - desde 3.8 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.2011384,25.7492884,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ONDA </name>
+        <description>terminado - desde 5 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1322781,25.894193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Missoni Baia</name>
+        <description>terminado - desde 4 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1856292,25.8022122,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Monaco Yacht Club & Residences]]></name>
+        <description>Terminado - 3.6 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1232398,25.8524524,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NoMad</name>
+        <description>desde 622 mil - entrega 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.2007783,25.8019364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ONE Metropica Sawgrass</name>
+        <description>Terminado - desde 550 mil</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.3282904,26.1493785,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reach Brickell City Centre</name>
+        <description>desde 4 mill - terminado</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.192921,25.7681651,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rise Brickell City Centre</name>
+        <description>desde 4 mill - terminado</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1947116,25.7673173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ritz Carlton Beach Pompano</name>
+        <description>desde 4.8 mill - 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.0913576,26.2180744,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ritz Carlton Marina Pompano</name>
+        <description>desde 1.8 mill - 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.0924519,26.2181081,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mandarin Oriental Barcelona</name>
+        <description>Terminado - desde 2.7 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            2.1666701,41.3912859,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Antares Barcelona</name>
+        <description>Terminado - desde 1 mill</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            2.219215,41.4120629,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ragusa, Sicilia - IT.</name>
+        <description>Propiedades renovadas desde 30 mil euros para renta</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            14.719215,36.9214511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Feel Palermo Sta Fe 5022 G&D]]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4307095,-34.5769698,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sea Breeze Flats - jun 2029</name>
+        <description>nov 2025: quedan 4 unidades desde 720 mil reales</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5621619,-27.1605661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parkway Palms Resort Maingate Condominium Association, Inc.</name>
+        <description>1b/1b 45 m2 120 mil dls</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -81.5360876,28.3410515,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lake Buena Vista Resort Village & Spa]]></name>
+        <description><![CDATA[2b/2b 95 m2 145 mil  https://portal.onehome.com/en-US/property/aotf~1109508553~STELLAR?token=eyJPU04iOiJTVEVMTEFSIiwibGlzdGluZ2lkIjogIjc1NDg0NzQ1NiIsInR5cGUiOiAiQ09OU1VNRVJfU0hBUkVfUFJPUEVSVFkiLCJlbWFpbCI6ICIiLCJhZ2VudGlkIjogIjUxNzMyMyIsIlZpZXdNb2RlIjogIjQiLCAic2F2ZWRTZWFyY2hJZCI6ICJjb25zdW1lci1zaGFyZSJ9&searchId=consumer-share]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -81.4874246,28.3519651,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B7 Sunset Home - Floripa Beach</name>
+        <description>6000 dls + 48 cuotas de 800</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5160461,-27.50377,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Koya Bay</name>
+        <description>desde 2.85 mill - 4b/4.5b - 450 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1315908,25.9335927,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TAL Aventura</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1448042,25.9457813,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bentley Residences Miami</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1197179,25.9470124,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DIESEL Residences</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1981074,25.8030675,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Continuum Residences</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1492243,25.8493019,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shell Bay Auberge RC</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1301404,25.9906891,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Classic Home Club - Pasqualotto 2028</name>
+        <description>desde 850 mil reales - entrega desde 2028 - 4 edificios - 120 meses</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6548158,-26.9974991,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sao Paulo - TEGRA</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -46.640856,-23.570288,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nixxus II</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0038262,-8.5020981,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lotes en Praia do Rosa</name>
+        <description>Con escritura pública - 2 lotes de 455 m2 (550 mil reales c/u) y 1 lote x 1740 m2 (1.650.000 R)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6420258,-28.1153221,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zenith Jureré - Floripa Beach - ene 2029 entrega - SPE</name>
+        <description>studios desde 30 m2 y 1 dorm desde 44 m2 - finan: 35% hasta ene 2026 - desde 88 mil dls - 2370 dls/m2 - comienza obra feb 2026</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4884785,-27.4417674,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Miami Tropic Residences</name>
+        <description>Jean Georges Residences - Miami Design District</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1916733,25.8101209,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[ONE Aventura - G&D Developers Arg]]></name>
+        <description>ver con celeste de gyd arg. edif de oficinas terminado.</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1422184,25.9695576,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Bay View Lofts - G&D Developers Arg]]></name>
+        <description>ver con Celeste de gyd arg. Bay View Lofts es un proyecto desarrollado en el año 2003. Consiste en 22 unidades tipo Loft de 120 a 145m2 cubiertos y cómodos balcones.</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1421817,25.8499715,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Regatta at Indian Creek - G&D Developers Arg]]></name>
+        <description>ver con celeste de gyd. terminado.</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1218983,25.8495176,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NATIIVO - Fort Lauderdale - 2028</name>
+        <description>desde 600 mil - 40 pisos - alq de corto plazo - studios hasta 4 amb - HOA 1.10/SQ - 5% CONTRATO 5% 30 DIAS 10% 120 DIAS 10% GROUNDBRAKING (fin 2025) 10% CONTRACTION LEVEL 60% CLOSING fin 2027/ppio 2028..</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1460804,26.1217742,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lennar - Dania Preserve</name>
+        <description>3 townhome 3/2.5 de 1700/1850 p2, desde 723 mil - 20% contrato y 80% closing</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1836213,26.059596,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lennar Sienna Reserve</name>
+        <description>desde 476 mil dls</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.3998718,25.5548614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ALAI Campeche - Placon - may 2028</name>
+        <description>15% de ingreso, en 1 año (jun 2026) será incorporado y aumenta de valor - 36 meses de cuotas. desde 579 mil reales (103 mil dls)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4911772,-27.6824593,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lennar - TERRASOL </name>
+        <description>desde 475 mil</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.4672775,25.4565952,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lennar at Altamira - golf</name>
+        <description>lennaraltamira.com - desde 443 mil dls - 20% contato y 80% closing - financiacion hasta 75% con credito hipotec p/extrangeros</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.4401974,25.4498061,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Viceroy Fort Lauderdale</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1382944,26.1244793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TRIO ISLE </name>
+        <description>3edificios, A-B-C - entrega 4Q 2027 - amoblado -  isla con el unico casino en todo medio oriente</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            55.7387655,25.6785338,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jureré II SPOT - jul 2029</name>
+        <description>arranca obra jul 2027 - desde 362 mil reales (65 mil dls)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4818721,-27.437753,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Horani - Fellipe</name>
+        <description>Incorporadora directo - desde 396 mil reales (70 mil dls)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4734044,-27.4295551,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ADORÉ SMART - Canasvieiras</name>
+        <description>studios desde 308 mil reales (55 mil dls) - 1 y 2 dorm - entra en contrato en dic 2025, se reserva x 1000 dls y completas 20% en contrato y desp 36 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4667745,-27.4326336,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Serene Beach</name>
+        <description>¿?</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4737077,-27.4293173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gran Mirat Japaratinga - jul 2028</name>
+        <description>desde 345.420 reales = 61 mil dls los 36.36 m2 (16% de desc x pago contado 51.280 dls)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.2877116,-9.1450266,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Connect View Jureré - MSM - feb 2029</name>
+        <description>desde 87.380 x studio de 33.30 m2 financiacion a 42 meses</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4908103,-27.4441158,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ALMARE SPE - feb 2030</name>
+        <description>desde 1 millon reales, desde 80 a 145 m2 en 36 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4921169,-27.4415328,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LYON - PASQUALOTTO 2030/31</name>
+        <description>desde 890 mil reales</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5894287,-27.1513364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Seven Park - Hallandale</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1454094,25.9778688,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PA 14 - Patagones 1296</name>
+        <description>1, 2 y 3 amb (32.5 - 73.4 m2) x 2200 x/m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5433995,-37.9672871,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PA 16 - Gascon 1874</name>
+        <description>1, 2 y 3 amb (36.5 a 90.40 m2) 2200 xm2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5449558,-38.0097499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PA 10 - Guemes 2224</name>
+        <description>2 y 3 amb (64 a 115 m2) x 2800 x/m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -57.5370844,-38.0102937,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Blue View - Pasqualotto 2026/27</name>
+        <description>desde 800 mil reales</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6110525,-27.1149012,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amalfi Coast - Pasqualotto</name>
+        <description>7 torres - opcion sin ref: 15 mil dls y cuotas de 1500 dls entrega en 2027 ultima torre y con 120 cuotas. con ref son cuotas de 400 dls</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6163822,-27.090289,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Green Ville HC - Pasqualotto 2028/29/30</name>
+        <description>3 torres - desde 1.3 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.60486,-27.1361075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Meridian - Pasqualotto 2027</name>
+        <description>1 torre . desde 1.96 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.616176,-27.1011701,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Adoré AMC - Cachoeira de Bom Jesus</name>
+        <description>terminado 2024 - reventas</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.427581,-27.4241152,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Riviera Residence - Karen</name>
+        <description>Vivamar Incorporadora - terminado - 3/3 c/2 cocheras desde 2.3 mill reales, 60 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5029425,-27.1912882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Gaia - Karen</name>
+        <description>Silva Guerreiro desarrollos - en obra avanzado - 2/2 c/2 cocheras desde 1.9 mill reales, 36 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5060987,-27.1437708,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mykonos </name>
+        <description>Francez Empreendimentos - pozo. deptos desde 138 m2 c/3 suites a 100 mts de playa, desde 2.4 mill en 60 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4990706,-27.1942488,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Brise - Karen - dic 2029</name>
+        <description><![CDATA[Grupo N1 Empreendimentos - pozo - 4 torres    La Brise Residence a 750 mts de la playa.<br>Und 303 Torre 3<br>83,47 m²<br>2 suítes <br>1 vaga <br><br>Entrada: 89.857,81 (10%)<br>Parcelas: 120x 4.000,00 <br>Reforço anual: 6x 39.810,41<br>Chaves: 89.857,81 (10%)<br><br>Valor de tabela: 998.420,14<br>Valor com 10% de desconto: 898.578,12<br><br>Menor valor de tabela<br><br>Entrega: 12/2030. https://app.vistahub.com/@paulaavila/share/0569d34c-f1ff-4b6c-8777-f18b963aaa65]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5133973,-27.1452626,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Continente Europeo - Karen</name>
+        <description>Continente Propiedades - pozo avanzado - 2/2 c/1 vaga desde 1.5 mill reales, 72 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5072328,-27.143714,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>W-ONE Tchesco</name>
+        <description>Rua Paraíso do Atlantico, 11 - studio 20 m2 - desde 50 mil dls en 24 meses</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0069125,-8.5020471,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Artis Residence - Pasqualotto 2029</name>
+        <description>desde 1 millon reales - entrega 2029 y 2030 - 2 torres - 120 meses - 500 mts de playa</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5846376,-27.1503472,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>L´Essence - Pasqualotto</name>
+        <description>Av. Nereu Ramos, 1979, Estreito, Itapema - fte mar - 2 torres - Terminado</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6109809,-27.1105614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AZZURE - PASQUALOTTO</name>
+        <description>TERMINADO, DESDE 2.4 MILL 148 M2 36 X</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5934799,-27.1410584,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PRISMA - Pasqualotto 2025</name>
+        <description>1 torre - desde 1.8 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6062458,-27.1275624,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GRAN DUCADO - Pasqualotto 2025</name>
+        <description>desde 1.7 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5968035,-27.1406711,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LUMEN - Pasqualotto 2028</name>
+        <description>desde 3.8 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6143112,-27.1053077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nautilus - Pasqualotto 2027</name>
+        <description>desde 3.15 mill reales</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5952248,-27.0649201,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monte Carlo - Pasqualotto 2026</name>
+        <description>desde 5.9 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5991038,-27.131732,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grand Provence - Pasqualotto 2025</name>
+        <description>desde 8 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5986961,-27.1317236,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ALGARVE - Pasqualotto 2028</name>
+        <description>desde 1.5 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5980183,-27.1414836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AL MARE - Pasqualotto 2027</name>
+        <description>desde 4.2 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6150746,-27.1007294,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TORINO - Pasqualotto 2030</name>
+        <description>desde 1.7 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6138918,-27.0925311,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NEW VILLAGE - Pasqualotto 2028</name>
+        <description>desde 1.87 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6149786,-27.092195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LIBERTY - Pasqualotto 2028</name>
+        <description>desde 2.1 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.598426,-27.1385316,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BELMARE - Pasqualotto 2026</name>
+        <description>desde 1.6 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6121658,-27.0906694,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LUMIERE - Pasqualotto 2025</name>
+        <description>desde 7.9 mill</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6092013,-27.1156241,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CARPE DIEM - Pasqualotto</name>
+        <description>terminado 2022 - 700 mts de la playa - desde 1.9 mill</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6001722,-27.1398063,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GRAND SOLEIL - Pasqualotto</name>
+        <description>TERMINADO - desde 2.2 mill</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6063291,-27.1273912,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>QUATRO ILHAS - Pasqualotto</name>
+        <description>TERMINADO - desde 2.5 mill</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6151916,-27.1001103,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FERRUGEM - Pasqualotto</name>
+        <description>desde 2.5 mill</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6149703,-27.1001092,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>EVIDENCE - Pasqualotto</name>
+        <description>TERMINADO</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6034432,-27.1260786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ARCOS DE LAPA </name>
+        <description>vende Pasqualotto de particular; 900 mil reales + 36 cuotas x 28 mil; 112 m2, 3 suites</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6033418,-27.1340369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LE GRAND PARC</name>
+        <description>2.5 mill; vende Pasqualotto de inversor, 1.75 mill + 12 cuotas, 3 suites 187 m2</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6160091,-27.0971985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BRISA DO MAR</name>
+        <description>3.9 MILL, vende pasqualotto de particular, 4 suites 1.5 millon + 36 cuotas</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.61495,-27.0974634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>KAIRóS - KAREN 2030</name>
+        <description>desde 136.727 dls 1 dorm 43.5 m2 100 cuotas. con 2800 dls ingresas.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5121768,-27.1449285,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AP TOWERS PORTO BELO 2031/32</name>
+        <description>torres 5 y 6, 1suite + 2 dorm 85 a 90 m2 desde 1M reales</description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5838414,-27.1508656,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Allurre Antunes HSM sep 2028</name>
+        <description>studios y 1 dorm desde 29 m2 x 60 mil dls aprox y 42 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1851582,-8.9798797,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Quinta das Mangueiras - HSM dic 2029</name>
+        <description>inicio obra julio 2026 - fin obra dic 2029 - 42 meses de ejecucion - pre lanzam para inversores desde 32 mil dls financiados 10 mil + 7x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1694124,-8.9398659,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ORY - Studios Milagres - HSM</name>
+        <description>26 a 59 m2 sobre la playa, desde 53 mil dls con 42x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.3471487,-9.2422157,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Amizade - 80 mts playa</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4378239,-27.422937,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gran Thai y Singular - Península - TEGRA</name>
+        <description>varias torres - desde 127 m2 desde 2 mill reales - financiam bancario x 65%</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -43.3536954,-22.9882959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Essenzia Nowa ene 2029 fellipe</name>
+        <description>36 meses cuotas, comienza obra ene 2027. - lojas con mezanino, y studios todos al norte, desde 300 mil reales (29 m2) tb hay deptos c/1 dorm (40 m2) tb hay cocheras. a la venta. 8 deptos x piso (4 pisos) y 2 unidades garden (70 m2 - 201 y 210 - arriba de las lojas).</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4713605,-27.4292216,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Basalto - 3Q 2027 - JE Vargas</name>
+        <description>2 suites, 200 y 220 mil dls 30% + 60 x + 5ref</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5023757,-27.1722407,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Carolina - HSM</name>
+        <description>53 m2 desde 1M reales - ultimas 2 unidades</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0023767,-8.4911018,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Green Park - Pasqualotto</name>
+        <description>Terminados entre 2019 y 2023 - 5 torres - varios depas terminados 64 m2 con 1 suite y 1 dorm y 1 vaga - desde 839 mil reales (158 mil dls) en 84 meses</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6105454,-27.1340484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Blue Bulding - MC 2030</name>
+        <description>2 y 3 suites - 10% y 100 x - desde 1.33 millon reales</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5658369,-27.1571117,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Vie - MC - dic 2029</name>
+        <description>66 u 86 m2 con 2 o 3 dorm - 10% y 100 x - 880 mil a 1.35 millon- Sestern 277</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.589492,-27.1516332,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Residencial Vivaz - MC - oct 2027</name>
+        <description>3 suites 130 m2 - 10% + 84 x - 1.6 a 1.9 millon</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.60263,-27.1372614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rising Sun Tower - MC - 2031</name>
+        <description>2 y 3 suites - 80 a 111 m2 - a 500 mts de la playa - 990 mil a 1.6 millon</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5784538,-27.1551433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Skyline Tower - MC - dic 2029</name>
+        <description>4 suites en 150 m2 - 10% y 100x - 2.3 a 2.9 millon</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5772583,-27.1518482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Turin Residenziale - MC - jun 2028</name>
+        <description>entrada y 72 meses - 81 a 116 m2 con 2 y 3 suites - 400 mts de la playa - 1.47 a 1.7 millon</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5869865,-27.1483289,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Amoeira - JE Vargas - 4Q 2029</name>
+        <description>10%+10% en 6 meses+10 inicio obra+100x desde 170 mil dls</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5017061,-27.181883,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Carneiros Park Flats - HSM - dic 2026</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0870852,-8.7175038,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Peroba Azzurre - HSM - marzo 2027</name>
+        <description>Todo vendido</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1631896,-8.9284703,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Bellagio - J.E Vargas</name>
+        <description>desde 145 mil dls 1 dorm 30% 60 x 5 ref</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5114198,-27.1407687,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paseo Chacabuco - EK - jul 2026</name>
+        <description>40% y 2 semestrales de 30% c/u - desde 81 mil dls de contado 39 m2 o 93.2 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3762509,-34.6098931,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paseo Bolivar - EK - nov 2025</name>
+        <description>desde 91 mil dls de contado 27 m2 </description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.37336,-34.6108184,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Casa Correa - EK - dic 2025</name>
+        <description>40% y 4 semestrales de 15% c/u - desde 114 mil dls de contado 35 m2 o 128 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.471084,-34.5433849,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Casa Moldes - EK - jun 2028</name>
+        <description>40% y 6 semestrales de 10% c/u - desde 112 mil dls de contado 38 m2 o 140 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4710081,-34.5502777,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Altos de Nuñez - EK - terminado</name>
+        <description>Cabildo 4667 y Deheza - desde 160 mil dls de contado 48 m2 </description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4733457,-34.5416661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paseo de la Cisterna - EK - terminado</name>
+        <description>Moreno 550 - desde 98 mil dls de contado 32 m2</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3740986,-34.6115274,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rio 4 - EK - sep 2025</name>
+        <description>Rio de Janeiro 577 - desde 110 mil dls de contado 39 m2 </description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4302867,-34.6092388,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rio de janeiro 760 - EK - sin disponibilidad</name>
+        <description>Edificio de la flor 1</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4307762,-34.6065689,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rio de Janeiro 850 - EK - sin disponibilidad</name>
+        <description>Edificio de la Flor 2</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.431281,-34.6053907,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ruiz Huidobro 3075 - EK - mar 2028</name>
+        <description>40% y 6 semestrales de 10% c/u - desde 108 mil dls de contado 35 m2 o 130 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4790542,-34.5469425,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Casa Besares 2334 - EK - nov 2028</name>
+        <description>40% y 6 semestrales de 10% c/u - desde 120 mil dls de contado 34 m2 o 150 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4701019,-34.5449355,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rivera Mystic - EK - mar 2026</name>
+        <description>40% y 2 semestrales de 30% c/u - desde 122 mil dls de contado 42 m2 o 137 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4864567,-34.5708692,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Petit Conesa - EK - terminado - no hay disponibles</name>
+        <styleUrl>#icon-1899-FFEA00-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4777572,-34.544794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Congreso 2714 - EK - oct 2027</name>
+        <description>40% y 5 semestrales de 12% c/u - desde 113 mil dls de contado 35 m2 o 135.6 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4654222,-34.5570623,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Godoy. 2633 - EK - dic 2027</name>
+        <description>40% y 6 semestrales de 10% c/u - desde 120 mil dls de contado 56 m2 o 144 mil financiado</description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4258441,-34.5794627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Terrazas de Núñez - EK - nov 2025</name>
+        <description>desde 182 mil dls de contado 44 m2 </description>
+        <styleUrl>#icon-1899-FFEA00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4730701,-34.5412629,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SPOT - PONTA DAS CANAS 2 - KAREN</name>
+        <description>18 A 53 M2. 52.000 - 20% (10.400) + 50x 500 + 9 semestral 1845</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4280211,-27.400565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tamana Beach Studios - HSM - SET 2028</name>
+        <description>studios x 230 mil reales en 36 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0910556,-8.7323333,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Street - Diego</name>
+        <description>18 a 48 m2 - de 380 a 650 mil reales en 18 cuotas (63% a la chave)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0049102,-8.5093443,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Edf. Caminho do mar - Diego 2027</name>
+        <description>1 dorm 34.2 m2 desde 450.000 reales en 21 cuotas </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1908857,-8.9847236,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The WILLIAM Residences - 2029</name>
+        <description>carlos ott - estudios desde 381 mil (40/60)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1590896,25.9257169,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tamana Breeze - </name>
+        <description>2do piso de remate: 6.000 dls (30.000 reales y 72 cuotas?) consultar a eduarda - resto del edif inicio+48x+7ref+chave</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0947108,-8.7227297,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lotes y construcción - FSR</name>
+        <description>lotes desde 40 a 100 mil (estos ultimos para hsata 6 unidades) en un barrio tipo privado argentino, con props que cuestan desde 400 a 700 mil dls y construirlos cuestan lo mismo que lehigh acres</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -82.0520678,26.7788956,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trump Royale</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1197693,25.9449669,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>14 BIS - Perequé - mar 2030</name>
+        <description>pago en 100x (60-40% desp de entrega) - a 700 mts de la playa - 10 deptos x piso, 30 pisos, de 45 a 79 m2 - 1 suite o 2 hab o 2 suites - karen</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5925807,-27.147678,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>RARO - karen</name>
+        <description>Praia Brava - SC - 19/11/2025 pre pre lanzamiento lista cero - entrada 3 x 35 mil reales y cuotas de 3700 reales</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6406522,-26.9412567,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VIBE - Fellipe - 2026</name>
+        <description>desde 400 mil reales - fin 2026 entrega - 12 cuotas (nov 2025)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4848928,-27.4414425,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Kai - Diego</name>
+        <description>5+5+5+.75*36+3*6+40%; desde 470.000 reales los 30 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.002786,-8.5023263,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Praca Cinco - Diego</name>
+        <description>550.000 reales - 2 amb - amoblado terminado - 50% + 24 cuotas sin interes</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0020574,-8.5095074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Beijupirá - Diego</name>
+        <description>HSM - terminado - amoblado - 520.000 reales - 50% + 24 x sin interes - 2 amb</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0041683,-8.5095153,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reserva de porto - Diego</name>
+        <description>terminado - hsm - 330.000 reales - 50% + 24 x sin interes</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0070219,-8.5068248,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ORA - Diego</name>
+        <description>constructora Hasa - 330.000 terminado - 50% + 24 cuotas sin interes</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0033666,-8.4925367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vitta Towers - dic 2027/dic 28</name>
+        <description>10% + 100 cuotas (50% pago hasta entrega) - Karen - desde 650 mil reales</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6198304,-27.0999037,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Lagoa - Q. Almeida - feb 2026</name>
+        <description>DIEGO - Studios y 1 hab. 21 y 33 m2 - 260 a 350 mil reales -financia (corta) hasta la entrega</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0114245,-8.5039469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MAU LOA - Q. ALMEIDA abr 2027</name>
+        <description>diego - desde 214 mil reales. ingreso +17x+3ref+chaves </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0070381,-8.4994477,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FSR Sergio Chanteiro Office</name>
+        <styleUrl>#icon-1899-0F9D58-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1442847,25.9517554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Shoppes at Lake Buena Vista</name>
+        <description>Sergio - 11.892.000 dls</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -81.5001264,28.3809203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fern Village - 9400 US Highway 17/92</name>
+        <description>Sergio - 3.400.000 dls. centro comercial</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -81.3549384,28.6431899,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Condomínio Praia Residence</name>
+        <description>Diego</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0043373,-8.5021152,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto Residence</name>
+        <description>Diego</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0042211,-8.5019978,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Caminho das Ondas - nov 2028</name>
+        <description>comienzo de obra nov 2026 - 36 studios de 22 o 24 m2 (9 x piso) - desde 234.260 reales con ingreso + 32x + ref + chaves)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1888254,-8.9814227,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Praia Residence Maragogi - marzo 2027</name>
+        <description>desde 90 mil dls en 16x - desde 32 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.188753,-8.9823427,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>WTA MARAGOGI - W Enghenaria</name>
+        <description>250.000 reales a cancelar en 3 meses para inversores</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1697556,-8.9360033,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Capri - Maca 2027</name>
+        <description>Desde 250.000 reales 20 m2 a pagar durante acab avance de la obra. Ingreso con 30% y en Chaves otro porcentual. Abiertos a escuchar propuestas.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.507027,-27.704025,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brisas de Maragogi 2029</name>
+        <description>desde 343.200 reales - 36 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1585801,-8.9239573,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The FLATS Orlando - may 2026</name>
+        <description>de Walter - 2 dorm 85 m2 522 mil dls</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -81.4765137,28.3334065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>EXELERO IMOVEIS - FELLIPE</name>
+        <styleUrl>#icon-1899-C2185B-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4927125,-27.4393038,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FLORIPA BEACH - CYNTHIA</name>
+        <styleUrl>#icon-1899-C2185B-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5023446,-27.7063769,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tours du Tamandaré - SNB</name>
+        <description>desde 200 mil reales x 20 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0943601,-8.755936,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto ALGARVE - SNB</name>
+        <description>500.000 REALES EN 36x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0034758,-8.4981264,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porto RIVIERA - SNB</name>
+        <description>desde 550.000 (50 m2) a 900.000 (100 m2) en 12x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0009967,-8.4814381,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tours du Carneiros - SNB</name>
+        <description>232.000 a 480.000 y 1 unidad grande a 680 mil en 36x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0904389,-8.71452,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Max Tulum - 2027</name>
+        <description>desde 341.000 reales - studios; 2 y 3 dormit.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.2331683,-9.0384043,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PRIVILEGE Maragogi - 2029</name>
+        <description>Apart Hotel - de 32.5 a 195 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.165685,-8.9313023,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Caminho dos Corais - SCP </name>
+        <description>Queiroz Almeida - 23 a 30 m2 - 10 cuota-partes de 160.000 reales c/u, con retorno p/investidor 1)financiero 100% en 30 meses; o 2) unidad terminada. cada cuota parte se paga en 10 cuotas consecutivas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1975479,-8.9892598,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Max Carneiros Exclusive - </name>
+        <description>desde 420.000 reales en 34 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0878564,-8.7155543,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Max carneiros Suites - </name>
+        <description>ultimas  unidades desde 380.000 reales</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0885672,-8.7149605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dolphin - HASA</name>
+        <description>desde 21.50 a 55 m2 - desde 53 mil dls en 25 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0016922,-8.487527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Horizon Smart Flats - Hasa sep 27</name>
+        <description>desde 23.70 a 58 m2 - desde 42.580 dls en 26x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1524922,-8.9094985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BS12 - BEACH SQUARE - ene 28</name>
+        <description>desde 17 a 33 m2 - desde 307.000 reales en 36x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0045605,-8.5056449,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Season Smart Flats - Terminado</name>
+        <description>520.000 reales, 50% y 50% en 24 meses</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0034727,-8.5039967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Standard Residences Brickell</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1959609,25.7668381,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cologny Residences - 2029</name>
+        <description>2 dorm desde 164.000 dls 100 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6162162,-27.1062369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Costa dos Coqueiros - DUE</name>
+        <description>desde 335 mil reales (65 mil dls)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0889542,-8.7115952,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maikai Beach centro - Tchesco</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.00766,-8.5024887,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wiki Beach Residence - JRocha - oct 2027</name>
+        <description>Wiki - También tenemos el Wiki Beach, en Porto de Galinhas. Solo hay 2 unidades disponibles, la 08 y la 09, que son las más grandes del emprendimiento, con 36 m² y 44,5 m² respectivamente. Cada una tiene un valor de 340 mil reales. Wiki Beach será entregado en octubre de 2027.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0076745,-8.5023433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wave Serrambi - JRocha</name>
+        <description>flats de 21 a 27 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0268745,-8.5627484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wave Beach Serrambi - JRocha - ene 2029</name>
+        <description><![CDATA[20 a 61 m2 todos con vista al mar - desde 60 mil con 36 x o 45 mil dls p/investidores con 15 mil+30x de 1500 dls. Wave Beach Serrambi será entregado en enero de 2029. Existe un valor con condiciones especiales que está descrito al final de la tabla<br>Normalmente, el flujo para inversores es de alrededor de 12 meses, pero en este caso estamos utilizando esta condición por tratarse de un momento de lanzamiento.]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0249599,-8.5621675,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Manati - JRocha dic 2026</name>
+        <description>Manati, en Porto de Galinhas. Dispongo de dos unidades: la 201, con 1 dormitorio, por 500 mil reales, y la 204, con 2 dormitorios, por 769 mil reales. Manati se entrega en diciembre de este año y las obras están bastante avanzadas..</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0019789,-8.5085679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wave Maragogi - JRocha - dic 2026</name>
+        <description>Wave Maragogi también será entregado a finales de este año, en diciembre. El flujo destinado a inversores consiste en pagar un 30 % de entrada y dividir el saldo hasta la entrega de las llaves. El precio es de 800 mil reales. Siguiendo el flujo de la tabla, los valores son exactamente los mismos que figuran en la tabla de precios.</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1952367,-8.9885284,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AURA Milagres - JRocha - jun 2029</name>
+        <description><![CDATA[desde 4 millones de reales en 48 x. Aura Milagres será entregado en el primer semestre de 2029. El flujo destinado a inversores funciona de la misma manera que en Maragogi: 30 % de entrada y el saldo hasta la entrega de las llaves.<br>Los valores son de 2.950.000,00 reales por cada casa, todas con 5 suites.]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.3667879,-9.2672802,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Terra Jurere - Fellipe</name>
+        <description>desde 635.500 reales en 57x (feb 2026) los 47.63 m2 con 1 dorm. (230.000 primeros en 8x como aporte inicial)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4843294,-27.4446707,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brezza Jureré - </name>
+        <description>studios, duplex desde 450 mil reales en 48x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4923742,-27.4415164,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Absoluto Jureré - Fellipe</name>
+        <description>1 o 2 suites desde 800 mil reales en 46x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4843359,-27.4402902,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OndA2 - Fellipe</name>
+        <description>20 unidades - para inversionistas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4895684,-27.4438211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OCEANA - Fellipe</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.493054,-27.4386423,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Coti Residencial</name>
+        <description>desde 800.000 reales, 2 dorm - 80 m2</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4713392,-27.4340501,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Adoré Smart Nova Cachoeira</name>
+        <description>de 25 a 100 m2, desde 380.000 reales en 36 x marzo 2026 inicia obra</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4264424,-27.4208335,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Adoré Level UP - dic 27</name>
+        <description>33 a 180 m2 - desde 437.000 reales en 23x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4264695,-27.4247766,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Adoré Cacupé - 7/28</name>
+        <description>desde 57 m2 x 816.000 reales en 30x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5116555,-27.5365053,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Visions Resort - Orlando</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -81.5674602,28.2626487,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Visions Meliá Brickell</name>
+        <description>junior suites desde 500 mil dls x 42 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1991388,25.7628845,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Beach Campas - Diego </name>
+        <description>House In incorporadora - studios, 1 y 2 dorm - a 80 pasos de la playa - desde 232.000 reales en 40x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0905631,-8.7330065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Orla - DUE Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.084217,-8.7136967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Elser</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1891081,25.7788074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Waldorf Astoria</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1886575,25.7774694,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Delano Miami</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1889392,25.7783679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>House of Wellness</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1967394,25.7653051,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Beriyth Residence - Ceni & Southier]]></name>
+        <description>desde 67.596 dls pagables hasta el 8/29</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.429775,-27.4172599,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Le Martine - karen</name>
+        <description><![CDATA[Le Martine 104<br>Área privativa: 121.8 m²<br>Área total: 155.58 m²<br>2 dormitórios, 2 banheiros, 1 suíte, 1 vaga de garagem<br><br><br>Valor: R$ 1.350.000,00<br><br>Entrada: R$ 472.500,00<br>Reforço: 4 x R$ 84.375,00<br>Parcelamento direto com proprietário: 24 x R$ 22.500,00<br><br>Descrição unidade: <br>- Living<br>- Cozinha<br>- Área de Serviço<br>- Infraestrutura para água quente<br>- Acabamento em gesso<br>- Fechadura com senha na porta de entrada<br>- Churrasqueira<br>- Porcelanato<br>- Ar Condicionado<br>- Armário Embutido<br>- Hidrômetro Individual<br>- Sala de Estar<br>- Interfone<br>- Circuito Tv<br>- Varanda<br>- Sala de jantar<br>- Varanda Gourmet<br>- Gás Individual<br>- Móveis Planejados<br>- Armário Cozinha<br>- Aquecimento a Gás<br><br>Descrição do empreendimento: <br>- Salão de festas<br>- Bicicletário<br>- Entrada p/ banhistas e box de praia<br>- Hall de entrada decorado e mobiliado<br>- Medidores de água, luz e gás individuais<br>- Elevador<br>- Interfone<br>- Alarme<br>- Circuito Tv<br><br><br>Rua 990 283, Bal. Camboriú/SC]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6426785,-26.9968288,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Edif. Albany - depto 1 dorm/1baño</name>
+        <description><![CDATA[feb 2026 - Unidade: Albany Apartamento 25<br>Área privativa: 43.23 m²<br>Área total: 43.23 m²<br>1 dormitório, 1 banheiro<br><br><br>Valor: R$ 790.000,00<br><br>Entrada: R$ 158.000,00<br>Financiamento: R$ 632.000,00<br><br>Descrição unidade: <br>- Living<br>- Cozinha<br>- Infraestrutura para água quente<br>- Acabamento em gesso<br>- Ar Condicionado<br>- Armário Embutido<br>- Hidrômetro Individual<br>- Vista Panorâmica<br>- Armário Cozinha<br><br>Descrição do empreendimento: <br>- Academia<br>- Salão de festas<br>- Medidores de água, luz e gás individuais<br>- Elevador<br>- Portaria 24h<br><br><br>Avenida Atlântica 740, Bal. Camboriú/SC]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6355775,-26.9763375,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ilha dos Acores - karen</name>
+        <description>6 hab 3 baños 2 coch 2.45 Mill</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6232031,-27.0030369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Exuberance - karen</name>
+        <description>2.8 mill en 60x - 290 m2</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6334147,-26.993881,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Portal da Brava - Karen</name>
+        <description>desde 1.3 millon - 2 dorm 2 coch 70 m2 en 48x</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6390254,-26.9573655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Napoli Residence - karen</name>
+        <description><![CDATA[Unidade: Napoli Residence<br>Área privativa: 140 m²<br>Área total: 165 m²<br>3 dormitórios, 2 banheiros, 1 suíte, 1 vaga de garagem<br><br><br>Valor: R$ 1.300.000,00<br><br><br><br>Descrição unidade: <br>- Cozinha<br>- Área de Serviço<br>- Ar Condicionado<br>- Sacada<br>- Sala de Estar<br>- Interfone<br>- Sala de jantar<br>- 3 Dormitórios (sendo 1 suíte)<br>- Sacada fechada<br>- 2 Ar condicionados<br>- 1 Vaga de garagem privativa<br><br>Descrição do empreendimento: <br>- Hall de entrada decorado e mobiliado<br>- Elevador<br>- Interfone<br>- 500 metros da Praia Central<br><br><br>Rua 1500 551, Bal. Camboriú/SC]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6346609,-26.9922611,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Costa dos Corais - karen</name>
+        <description><![CDATA[Unidade: Costa dos Corais<br>Área privativa: 95.64 m²<br>Área total: 110.43 m²<br>1 dormitório, 2 banheiros, 1 suíte, 2 vagas de garagem<br><br><br>Valor: R$ 1.470.000,00<br><br>Entrada: R$ 441.000,00<br>Parcelamento: 40 x R$ 25.725,00<br><br>Descrição unidade: <br>- Living<br>- Cozinha<br>- Área de Serviço<br>- Infraestrutura para água quente<br>- Churrasqueira<br>- Ar Condicionado<br>- Hidrômetro Individual<br>- Sacada<br>- Sala de Estar<br>- Interfone<br>- Varanda<br>- Sala de jantar<br>- Cozinha Americana<br>- Varanda Gourmet<br>- Gás Individual<br>- Armário Cozinha<br><br>Descrição do empreendimento: <br>- Hall de entrada decorado e mobiliado<br>- Medidores de água, luz e gás individuais<br>- Elevador<br>- Interfone<br><br><br>Rua 3110 160, Bal. Camboriú/SC]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.626711,-27.0001949,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>apartamento centro - karen </name>
+        <description><![CDATA[Apartamento Centro<br>Área privativa: 72 m²<br>Área total: 126 m²<br>2 dormitórios, 1 banheiro, 1 vaga de garagem<br><br><br>Valor: R$ 650.000,00<br><br><br><br>Descrição unidade: <br>- Área de Serviço<br>- Interfone<br>- Varanda<br><br>Descrição do empreendimento: <br>- Salão de festas<br>- Interfone<br>- Bem localizado<br><br><br>Rua 3100 855, Bal. Camboriú/SC]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6300076,-27.0025978,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brickell Busines - Mattos - dic 2027</name>
+        <description>emprendimiento para uso comercial (oficinas y eventos) desde 1.2 millon x 70/80 m2 en 30% + 60x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5805315,-27.1591898,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Concept - Francez - sep 2028</name>
+        <description>Fragata 376 - desde 1.2 millon 25% y 84x + ref</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5085387,-27.145179,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Summer Dreams - Frances - abr 2030</name>
+        <description>desde 900 mil reales con 10% y 84x + ref</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5008935,-27.1847579,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zion - Francez - marzo 2027</name>
+        <description>1.5 mill x 90m2 con 15% y 60x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5008398,-27.1473293,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Enseada Residence - Santana - 6/2030</name>
+        <description>30% y 60x desde 11 mill x 250 m2 fte mar</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6053314,-27.1226595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ilha de Sardenha - Santana - 06/2030</name>
+        <description>15% y 100x desde 1.6 millon desde 100 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5871279,-27.1501546,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lago di Como - Santana - jul 2030</name>
+        <description>desde 2.7 mill en 72x con 154 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5735857,-27.152791,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strait Tower - Santana - jul 2027</name>
+        <description>5.2 millon fte mar - 150 m2 en 60 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6098293,-27.1135078,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cartier - Maichuk - A ESTRENAR</name>
+        <description>1.4 mill en 35% + 36x 77m2</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5030387,-27.1873613,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Catalunya  - Locana - dic 2029</name>
+        <description>1.25 mill en 84x con 80 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5789931,-27.1528254,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monaco - Locana - dic 2028</name>
+        <description>desde 1 millon 15% y 72x + ref</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5923974,-27.1479876,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barbados - Paludo - Terminado</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5028742,-27.1473093,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gaia Residences</name>
+        <description>2 torres - renta diaria</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1428774,26.0146456,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atmos Japaratinga - 1Q 2029</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.269969,-9.116116,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Volo Ocean - terminado</name>
+        <description>desde 2.8 millon en 60x 3 suites en 103 m2 fte mar</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5344203,-27.3320721,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aika Villa - eternné</name>
+        <description>desde 59 mil dls - 40x y 60% chave</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0925699,-8.7524232,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tulum - Paludo oct 2027</name>
+        <description>desde 1.3 millones en 60x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5019494,-27.1736832,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SAN ANDRES - PALUDO - abr 2029</name>
+        <description>desde 800 mil reales en 72 x - 2 dorm 80 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5009004,-27.1521274,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Viek - JEVargas - 4q 2030 </name>
+        <description>unid 314 46 m2 1 dorm 1 coch - 1.25 millon en 100x</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4988066,-27.1985834,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa dos Coqueiros - JEVargas 4q 2028</name>
+        <description>2 suites 140 m2 25% + 60x - 2.75 mill</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4999165,-27.1897237,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa das Corujas - JEVargas 2025</name>
+        <description>terminado 4  suites x 5.5 mill 195 m2 en 48x</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5014161,-27.1857728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Cerejeira - JEVargas abr 2026</name>
+        <description>3 suites en 100 m2 x 1.65 mill en 48x</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5028008,-27.1859116,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>High Tower - JA Russi</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.6144874,-27.1036965,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jardins - </name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4876973,-27.4440762,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DUO Jurere - terminado</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5076961,-27.443829,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa di Garda - JEVargas</name>
+        <description>terminado</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4980593,-27.1964678,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vila Coral - JEVargas - 4Q2028</name>
+        <description>2 suites desde 2.31 mill</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4997516,-27.1902482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Terreno 341.7 m2 en esq - JEVargas</name>
+        <description>adelanto 40% y 12 cuotas 750 mil reales</description>
+        <styleUrl>#icon-1899-097138-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5152773,-27.1490407,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Beach House - House inn Diego</name>
+        <description>367.500 reales (70 mil dls) con piscina 23 m2 - 21mil dls y 24 cuotas de 2000</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0031201,-8.4912868,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SQUARE OFFICES</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1527919,25.9859334,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Madison</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1947646,25.7825013,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Riviera Home Club - N1 - 2030</name>
+        <description>2 dorm 60 m2 160 mil dls en 100 x</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.612204,-27.0877811,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Canto Jureré - Grupo Duo</name>
+        <description>50 mts de playa</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4821852,-27.4379097,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Mare Campeche - CFL Fellipe</name>
+        <description>desde 108 m2 x 2.5 mill reales - ingreso 15% + 25% en 50 cuotas + 25% 3 ref anual + 35% llaves</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4831984,-27.6797738,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fox Tower Maragogi - Diego - 2028</name>
+        <description>studios desde 47 mil dls en 30 cuotas</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1925178,-8.9831914,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NOMAR - Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0868063,-8.7168819,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Costa do Mar - Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0900211,-8.7128621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Costa Azul - Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.089195,-8.7121833,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Boulevard - Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0922419,-8.7177572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tahre Villa - Eterneé - 2027</name>
+        <description>studios desde 20.23 m2</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0922269,-8.7520124,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahrak Villa - Etherneé</name>
+        <styleUrl>#icon-1899-9C27B0-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0091678,-8.5265688,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reserva Pirambu - Soter - may 2027</name>
+        <description>ultimas unidades desde 76530 dls señal + 30 dias + 12 cuotas + 1ref + chaves</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.0931037,-8.7545444,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ORAMA BEACH - FOX - DIEGO</name>
+        <description>frente a caminho do mar</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -35.1936445,-8.9876399,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Solina DUE - Neymar</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -35.088457,-8.7192955,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>casa campeche</name>
+        <styleUrl>#icon-1899-F57C00-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4956723,-27.703248,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Depto 1 dorm - Cintia</name>
+        <description>300.000 reales. tereza lopez 637</description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -48.5006959,-27.7007869,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NoBe Park Miami Beach - Q3 2029</name>
+        <description>Prelanzamiento abr 2026 - desde 560 mil dls - 20% contrato (may 2026) - 10% inicio de obra (Q2 2027) - 10% top off (Q3 2028) - 60% al cierre (Q3 2029)</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -80.1227325,25.8569344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Precio m2 abril 2025</name>
+      <Placemark>
+        <name>Wynwood</name>
+        <address>Wynwood Estados Unidos 7760</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 7760]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>7760</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bal Harbour</name>
+        <address>Bal Harbour Estados Unidos 9680</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 9680]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>9680</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Aventura</name>
+        <address>Aventura Estados Unidos 4300</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 4300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4300</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dania Beach</name>
+        <address>Dania Beach Estados Unidos 3300</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 3300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3300</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Orlando</name>
+        <address>Orlando Estados Unidos 2400</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2400]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2400</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ocala</name>
+        <address>Ocala Estados Unidos 1970</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 1970]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1970</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sebring</name>
+        <address>Sebring Estados Unidos 1600</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 1600]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1600</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tampa</name>
+        <address>Tampa Estados Unidos 2800</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2800]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2800</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Porto de Galinhas</name>
+        <address>Porto de Galinhas Brasil 3200</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Maragogi</name>
+        <address>Maragogi Brasil 3500</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Japaratinga</name>
+        <address>Japaratinga Brasil 3000</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3000]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3000</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Copacabana</name>
+        <address>Copacabana Brasil 5400</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 5400]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>5400</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Barra da Tijuca</name>
+        <address>Barra da Tijuca Brasil 4000</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 4000]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4000</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Balneario Camboriu</name>
+        <address>Balneario Camboriu Brasil 2800</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2800]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2800</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Portobelo</name>
+        <address>Portobelo Brasil 2500</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bombinhas</name>
+        <address>Bombinhas Brasil 4000</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 4000]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4000</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Canasvieiras</name>
+        <address>Canasvieiras Brasil 2800</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2800]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2800</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ingleses</name>
+        <address>Ingleses Brasil 2700</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2700]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2700</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Morro das Pedras</name>
+        <address>Morro das Pedras Brasil 2500</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Nuñez</name>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2300</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -58.4663153,-34.5456606,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Belgrano</name>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2600]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2600</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -58.4537139,-34.5615042,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Palermo</name>
+        <address>Palermo Argentina 2800</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2800]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2800</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Recoleta</name>
+        <address>Recoleta Argentina 2700</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2700]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2700</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Obelisco</name>
+        <address>Obelisco Argentina 2500</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Telmo</name>
+        <address>San Telmo Argentina 2200</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Puerto Madero</name>
+        <address>Puerto Madero Argentina 3500</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 3500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Santiago</name>
+        <address>Santiago Chile 2493</address>
+        <description><![CDATA[Pai­s: Chile<br>Precio_prom_m2_USD: 2493]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Chile</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2493</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Buenos Aires</name>
+        <address>Buenos Aires Argentina 2367</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 2367]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2367</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sao Paulo</name>
+        <address>Sao Paulo Brasil 2177</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2177]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2177</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Rosario</name>
+        <address>Rosario Argentina 1455</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 1455]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1455</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Cordoba</name>
+        <address>Cordoba Argentina 1311</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 1311]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1311</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Nueva York</name>
+        <address>Nueva York Estados Unidos 18000</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 18000]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>18000</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Asuncion</name>
+        <address>Asuncion Paraguay 1200</address>
+        <description><![CDATA[Pai­s: Paraguay<br>Precio_prom_m2_USD: 1200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Paraguay</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Hallandale</name>
+        <address>Hallandale Estados Unidos 3050</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 3050]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3050</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kissimmee</name>
+        <address>Kissimmee Estados Unidos 2240</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2240]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2240</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Naples</name>
+        <address>Naples Estados Unidos 4000</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 4000]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4000</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Itapema</name>
+        <address>Itapema Brasil 3200</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sunny Isles</name>
+        <address>Sunny Isles Estados Unidos 6750</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 6750]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>6750</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Miami Beach </name>
+        <address>Miami Beach  Estados Unidos 5200</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 5200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>5200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Downtown Miami </name>
+        <address>Downtown Miami  Estados Unidos  7180</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 7180]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>7180</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Brickell </name>
+        <address>Brickell  Estados Unidos  8300</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 8300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>8300</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Coral Gables</name>
+        <address>Coral Gables Estados Unidos  9190</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 9190]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>9190</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ipanema </name>
+        <address>Ipanema  Brasil 8300</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 8300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>8300</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Río de Janeiro Centro</name>
+        <address>Río de Janeiro Centro Brasil 3300</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3300]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3300</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Buzios</name>
+        <address>Buzios Brasil 1970</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 1970]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1970</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jureré Internacional</name>
+        <address>Jureré Internacional Brasil 4500</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 4500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jureré Tradicional </name>
+        <address>Jureré Tradicional  Brasil 3500</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 3500]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3500</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Campeche</name>
+        <address>Campeche Brasil 2600</address>
+        <description><![CDATA[Pai­s: Brasil<br>Precio_prom_m2_USD: 2600]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Brasil</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2600</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Coconut Grove </name>
+        <address>Coconut Grove  Estados Unidos 9030</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 9030]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>9030</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Golden Beach </name>
+        <address>Golden Beach  Estados Unidos 17160</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 17160]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>17160</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Hollywood Beach </name>
+        <address>Hollywood Beach  Estados Unidos 5780</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 5780]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>5780</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Homestead</name>
+        <address>Homestead Estados Unidos 2930</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2930]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2930</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jacksonville </name>
+        <address>Jacksonville  Estados Unidos 2010</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2010]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2010</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Montevideo</name>
+        <address>Montevideo Uruguay 2200</address>
+        <description><![CDATA[Pai­s: Uruguay<br>Precio_prom_m2_USD: 2200]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Uruguay</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2200</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Punta del Este </name>
+        <address>Punta del Este  Uruguay 3080</address>
+        <description><![CDATA[Pai­s: Uruguay<br>Precio_prom_m2_USD: 3080]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Uruguay</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3080</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mar del Plata- zona Güemes</name>
+        <address>Mar del Plata- zona Güemes Argentina 1800</address>
+        <description><![CDATA[Pai­s: Argentina<br>Precio_prom_m2_USD: 1800]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Argentina</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1800</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Barcelona</name>
+        <address>Barcelona España 2020</address>
+        <description><![CDATA[Pai­s: España<br>Precio_prom_m2_USD: 2020]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>España</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2020</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Alicante</name>
+        <address>Alicante España 2520</address>
+        <description><![CDATA[Pai­s: España<br>Precio_prom_m2_USD: 2520]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>España</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2520</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Palermo</name>
+        <address>Palermo Italia 2050</address>
+        <description><![CDATA[Pai­s: Italia<br>Precio_prom_m2_USD: 2050]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Italia</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2050</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ragusa</name>
+        <address>Ragusa Italia 1180</address>
+        <description><![CDATA[Pai­s: Italia<br>Precio_prom_m2_USD: 1180]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Italia</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>1180</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dubai</name>
+        <address>Dubai EAU 3540</address>
+        <description><![CDATA[Pai­s: EAU<br>Precio_prom_m2_USD: 3540]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>EAU</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3540</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Overtown </name>
+        <address>Overtown  Estados Unidos  4280</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 4280]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4280</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Edgewater</name>
+        <address>Edgewater Estados Unidos  2320</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 2320]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2320</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>North Bay Village</name>
+        <address>North Bay Village Estados Unidos  4580</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 4580]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>4580</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Atlantic Heights</name>
+        <address>Atlantic Heights Estados Unidos  8640</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 8640]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>8640</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Surfside</name>
+        <address>Surfside Estados Unidos  8900</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 8900]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>8900</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Pompano Beach</name>
+        <address>Pompano Beach Estados Unidos  3440</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 3440]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3440</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>West Palm Beach </name>
+        <address>West Palm Beach  Estados Unidos 2970</address>
+        <description><![CDATA[Pai­s: Estados Unidos<br>Precio_prom_m2_USD: 2970]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos</value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>2970</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sawgrass Mills</name>
+        <address>Sawgrass Mills Estados Unidos  3440</address>
+        <description><![CDATA[Pai­s: Estados Unidos <br>Precio_prom_m2_USD: 3440]]></description>
+        <styleUrl>#icon-1899-FFD600-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Pai­s">
+            <value>Estados Unidos </value>
+          </Data>
+          <Data name="Precio_prom_m2_USD">
+            <value>3440</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
