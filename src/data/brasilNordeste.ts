@@ -2410,7 +2410,7 @@ export const brasilNordesteProjects: Project[] = [
     airbnb: true,
     lat: -8.5038675,
     lng: -35.0140961,
-    photos: ['/images/proximamente.svg'],
+    photos: ['/images/projects/brasil/br-porto-lagoa/photo1.jpg', '/images/projects/brasil/br-porto-lagoa/photo2.jpg', '/images/projects/brasil/br-porto-lagoa/photo3.jpg', '/images/projects/brasil/br-porto-lagoa/photo4.jpg', '/images/projects/brasil/br-porto-lagoa/photo5.jpg'],
     desc: 'Porto Lagoa Residence (Almeida Queiroz) en Porto de Galinhas, en obra con entrega prevista para 2026.',
     whyInvest: 'Ticket accesible en obra con entrega cercana y respaldo de una constructora tradicional.',
     features: ['En obra', 'Ticket accesible', 'Entrega 2026'],
