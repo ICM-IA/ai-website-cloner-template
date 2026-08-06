@@ -41,7 +41,7 @@ async function walk(id, path, depth) {
 
 // Heurística de curación
 const GOOD = /(render|fachada|facade|perspectiva|proyecto|projeto|aerea|aérea|aero|piscina|pool|rooftop|roof|lazer|amenit|lobby|hall|deck|vista|externa|exterior|noturna|noite|sunset|day|diurna|beach|praia|apto|apartamento|studio|suite|living|quarto|decorado|area comum|área comum|implanta)/i;
-const BAD = /(obra|avance|andamento|planta|tabela|tabla|preco|preço|price|valores|contrato|documento|memorial|planilla|planilha|book|manual|mapa|localiz|ubicac|logo|marca|qr|ficha|caderno|folder\.pdf|whats)/i;
+const BAD = /(obra|avance|andamento|planta|tabela|tabla|preco|preço|price|valores|contrato|documento|memorial|planilla|planilha|book|manual|mapa|localiz|ubicac|logo|marca|qr|ficha|caderno|folder\.pdf)/i;
 function score(im) {
   const s = (im.path + ' ' + im.name).toLowerCase();
   let v = 0;
