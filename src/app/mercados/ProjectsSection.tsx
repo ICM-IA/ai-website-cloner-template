@@ -705,8 +705,15 @@ export default function ProjectsSection({ selectedMarket = 'Todos' }: ProjectsSe
     return true;
   });
 
-  // Sort: vendidas al final
-  const sorted = [...filtered].sort((a, b) => Number(a.vendida ?? false) - Number(b.vendida ?? false));
+  // Sort: proyectos con imágenes primero, placeholders (Próximamente) al fondo, vendidas al final
+  const isPlaceholder = (p: Project) =>
+    !p.photos?.length || p.photos.every(ph => ph.includes('proximamente'));
+  const sorted = [...filtered].sort((a, b) => {
+    const pa = isPlaceholder(a) ? 1 : 0;
+    const pb = isPlaceholder(b) ? 1 : 0;
+    if (pa !== pb) return pa - pb;                       // sin foto → al fondo
+    return Number(a.vendida ?? false) - Number(b.vendida ?? false); // vendidas al final
+  });
 
   // Map center
   const mapCenter = mercado !== 'all' ? MAP_CENTER_BY_MERCADO[mercado]
