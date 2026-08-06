@@ -166,7 +166,7 @@ export const brasilNordesteProjects: Project[] = [
     airbnb: true,
     lat: -9.1451547,
     lng: -35.2872602,
-    photos: ['/images/proximamente.svg'],
+    photos: ['/images/projects/brasil/br-gran-mirat/photo1.jpg', '/images/projects/brasil/br-gran-mirat/photo2.jpg', '/images/projects/brasil/br-gran-mirat/photo3.jpg', '/images/projects/brasil/br-gran-mirat/photo4.jpg', '/images/projects/brasil/br-gran-mirat/photo5.jpg', '/images/projects/brasil/br-gran-mirat/photo6.jpg'],
     desc: 'Residencial de la desarrolladora ECM en primera línea de la playa de Boqueirão, Japaratinga.',
     whyInvest: 'Ubicación en primera línea de mar en Boqueirão, una de las zonas más valorizadas de Japaratinga.',
     features: [
@@ -2169,7 +2169,7 @@ export const brasilNordesteProjects: Project[] = [
     airbnb: true,
     lat: -8.5266336,
     lng: -35.0118207,
-    photos: ['/images/proximamente.svg'],
+    photos: ['/images/projects/brasil/br-mahrak-villa/photo1.jpg', '/images/projects/brasil/br-mahrak-villa/photo2.jpg', '/images/projects/brasil/br-mahrak-villa/photo3.jpg', '/images/projects/brasil/br-mahrak-villa/photo4.jpg', '/images/projects/brasil/br-mahrak-villa/photo5.jpg', '/images/projects/brasil/br-mahrak-villa/photo6.jpg'],
     desc: 'Mahrak Villa (Eternne) en Maracaípe, playa preferida por surfistas junto a Porto de Galinhas.',
     whyInvest: 'Maracaípe combina naturaleza preservada y ticket accesible, con fuerte demanda de alquiler.',
     features: ['Maracaípe', 'Terminado', 'Ticket accesible'],
