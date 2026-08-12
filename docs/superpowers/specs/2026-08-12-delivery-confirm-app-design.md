@@ -18,8 +18,9 @@ actualiza tags en GHL y debe funcionar aun sin conexión.
   **proxy serverless en Vercel** (no llama a GHL directo desde el navegador).
 - **Sin n8n.** La confirmación actúa directamente sobre GHL.
 - **Acción en GHL al confirmar:** agregar/quitar tags en el contacto.
-- **Modelo de envíos en GHL:** el contacto tiene el tag `en_camino`, un tag del
-  delivery/slot (ej. `dely_1`) **y** un tag del local (ej. `local_edison`).
+- **Modelo de envíos en GHL:** el contacto tiene el tag `en camino`, un tag del
+  delivery/slot (`dely 1` / `dely 2`) **y** un tag del local (`local edison` /
+  `local entre rios`).
 - **Locales y slots:**
   - **Entre Ríos:** 1 solo delivery (slot único, tag fijo).
   - **Edison:** 2 deliveries. Las etiquetas **Dely 1** / **Dely 2** se asignan
@@ -269,16 +270,18 @@ Al presionar **Entregado** o **No entregado**:
 - `APP_TIMEZONE` — zona horaria para el corte diario (ej.
   `America/Argentina/Buenos_Aires`).
 - Mapeo de campos GHL → `address`, `amount`, `orderId` (nombres de custom fields).
-- Nombres de tags de estado: `en_camino`, `entregado`, `no_entregado`.
-- Tags de local: `local_entre_rios`, `local_edison`.
+- Tags de estado: `en camino` (existente), `entregado`, `no entregado`.
+- Tags de local: `local entre rios`, `local edison` (existentes).
 
-## Locales y slots (config inicial)
+## Locales y slots (tags reales de GHL)
 
-| Local       | Slots (tags GHL)      | Tag local (GHL)    | Login              |
-|-------------|-----------------------|--------------------|--------------------|
-| Entre Ríos  | `dely_er` (1 slot)    | `local_entre_rios` | código de acceso   |
-| Edison      | `dely_1`, `dely_2`    | `local_edison`     | código de acceso   |
+| Local       | Slots (tags GHL)      | Tag local (GHL)     | Login              |
+|-------------|-----------------------|---------------------|--------------------|
+| Entre Ríos  | `dely 1` (1 slot)     | `local entre rios`  | código de acceso   |
+| Edison      | `dely 1`, `dely 2`    | `local edison`      | código de acceso   |
 
-En Edison, `dely_1` / `dely_2` se asignan por orden de llegada del día. Los
-nombres visibles de slot ("Dely 1", "Dely 2"), los tags exactos y los códigos de
-acceso se completan en `config/locales.ts` cuando los tengas.
+En Edison, `dely 1` / `dely 2` se asignan por orden de llegada del día. Entre
+Ríos, al ser un solo delivery, usa siempre `dely 1` + `local entre rios`; no
+colisiona con Edison porque la búsqueda siempre incluye el tag de local. Solo
+faltan definir los tags de confirmación (`entregado` / `no entregado`, si en GHL
+se llaman distinto) y los códigos de acceso por local.

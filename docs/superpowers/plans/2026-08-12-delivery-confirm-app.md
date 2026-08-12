@@ -242,11 +242,14 @@ describe('locales config', () => {
 
   it('edison tiene 2 slots en orden', () => {
     const edison = getLocal('edison');
-    expect(edison.slots.map((s) => s.tag)).toEqual(['dely_1', 'dely_2']);
+    expect(edison.slots.map((s) => s.tag)).toEqual(['dely 1', 'dely 2']);
   });
 
-  it('entre_rios tiene 1 slot', () => {
-    expect(getLocal('entre_rios').slots).toHaveLength(1);
+  it('entre_rios tiene 1 slot con tag "dely 1"', () => {
+    const er = getLocal('entre_rios');
+    expect(er.slots).toHaveLength(1);
+    expect(er.slots[0].tag).toBe('dely 1');
+    expect(er.localTag).toBe('local entre rios');
   });
 
   it('getLocal lanza si no existe', () => {
@@ -272,16 +275,16 @@ export const LOCALES: LocalConfig[] = [
   {
     key: 'entre_rios',
     name: 'Entre Ríos',
-    localTag: 'local_entre_rios',
-    slots: [{ tag: 'dely_er', label: 'Delivery' }],
+    localTag: 'local entre rios',
+    slots: [{ tag: 'dely 1', label: 'Dely 1' }],
   },
   {
     key: 'edison',
     name: 'Edison',
-    localTag: 'local_edison',
+    localTag: 'local edison',
     slots: [
-      { tag: 'dely_1', label: 'Dely 1' },
-      { tag: 'dely_2', label: 'Dely 2' },
+      { tag: 'dely 1', label: 'Dely 1' },
+      { tag: 'dely 2', label: 'Dely 2' },
     ],
   },
 ];
@@ -630,9 +633,9 @@ export const GHL_BASE = 'https://services.leadconnectorhq.com';
 export const GHL_VERSION = '2021-07-28';
 
 export const TAGS = {
-  enCamino: process.env.TAG_EN_CAMINO ?? 'en_camino',
+  enCamino: process.env.TAG_EN_CAMINO ?? 'en camino',
   entregado: process.env.TAG_ENTREGADO ?? 'entregado',
-  noEntregado: process.env.TAG_NO_ENTREGADO ?? 'no_entregado',
+  noEntregado: process.env.TAG_NO_ENTREGADO ?? 'no entregado',
 };
 
 // Nombres de custom fields en GHL para mapear el envío.
@@ -873,15 +876,15 @@ const edison = getLocal('edison');
 beforeEach(() => mem.clear());
 
 describe('assignSlot Edison', () => {
-  it('asigna dely_1 al primer dispositivo', async () => {
+  it('asigna "dely 1" al primer dispositivo', async () => {
     const r = await assignSlot(edison, 'devA', '2026-08-12');
-    expect(r.deliveryTag).toBe('dely_1');
+    expect(r.deliveryTag).toBe('dely 1');
   });
 
-  it('asigna dely_2 al segundo dispositivo', async () => {
+  it('asigna "dely 2" al segundo dispositivo', async () => {
     await assignSlot(edison, 'devA', '2026-08-12');
     const r = await assignSlot(edison, 'devB', '2026-08-12');
-    expect(r.deliveryTag).toBe('dely_2');
+    expect(r.deliveryTag).toBe('dely 2');
   });
 
   it('es idempotente: el mismo device recupera su slot', async () => {
@@ -896,11 +899,11 @@ describe('assignSlot Edison', () => {
     await expect(assignSlot(edison, 'devC', '2026-08-12')).rejects.toThrow(/sin slots/i);
   });
 
-  it('otro día vuelve a asignar dely_1', async () => {
+  it('otro día vuelve a asignar "dely 1"', async () => {
     await assignSlot(edison, 'devA', '2026-08-12');
     await assignSlot(edison, 'devB', '2026-08-12');
     const r = await assignSlot(edison, 'devC', '2026-08-13');
-    expect(r.deliveryTag).toBe('dely_1');
+    expect(r.deliveryTag).toBe('dely 1');
   });
 });
 
@@ -909,7 +912,7 @@ describe('releaseSlot', () => {
     await assignSlot(edison, 'devA', '2026-08-12');
     await releaseSlot(edison, 'devA', '2026-08-12');
     const r = await assignSlot(edison, 'devB', '2026-08-12');
-    expect(r.deliveryTag).toBe('dely_1');
+    expect(r.deliveryTag).toBe('dely 1');
   });
 });
 ```
@@ -1985,9 +1988,9 @@ CODE_ENTRE_RIOS=
 CODE_EDISON=
 
 # Nombres de tags en GHL (opcional; defaults en el código)
-TAG_EN_CAMINO=en_camino
+TAG_EN_CAMINO=en camino
 TAG_ENTREGADO=entregado
-TAG_NO_ENTREGADO=no_entregado
+TAG_NO_ENTREGADO=no entregado
 
 # Mapeo de custom fields de GHL (opcional)
 GHL_FIELD_ADDRESS=address1
@@ -2068,7 +2071,8 @@ git commit -m "chore(delivery-app): config de deploy (Vercel + KV) y README"
 - Los endpoints de GHL (`/contacts/search`, `/contacts/{id}/tags`) están
   centralizados en `api/_lib/ghl.ts`; si la cuenta usa otro esquema de búsqueda o
   de tags, es el único archivo a tocar.
-- Confirmar con el usuario los **tags reales** de GHL (`dely_1`, `dely_2`,
-  `dely_er`, `local_*`, `en_camino`, `entregado`, `no_entregado`) y los **códigos
-  de acceso** por local antes del deploy a producción.
+- Tags reales confirmados: `dely 1`, `dely 2`, `local edison`,
+  `local entre rios`, `en camino`. Entre Ríos usa `dely 1` + `local entre rios`.
+- Falta confirmar solo los tags de confirmación (`entregado` / `no entregado`) y
+  los **códigos de acceso** por local antes del deploy a producción.
 ```
