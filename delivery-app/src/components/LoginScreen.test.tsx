@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { LoginScreen } from './LoginScreen';
 
-const login = vi.fn();
+const login = vi.fn().mockResolvedValue(undefined);
 vi.mock('../context/AppContext', () => ({
   useApp: () => ({ login, error: null, loading: false }),
 }));
