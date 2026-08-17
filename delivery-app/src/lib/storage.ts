@@ -1,9 +1,10 @@
 import { nanoid } from 'nanoid';
-import type { Session, Shipment } from '../types';
+import type { ConfirmStatus, Session, Shipment } from '../types';
 
 const K_DEVICE = 'dc.deviceId';
 const K_SESSION = 'dc.session';
 const K_SHIPMENTS = 'dc.shipments';
+const K_CONFIRMED = 'dc.confirmed';
 
 export function getDeviceId(): string {
   let id = localStorage.getItem(K_DEVICE);
@@ -31,6 +32,21 @@ export function loadSession(): Session | null {
 export function clearSession(): void {
   localStorage.removeItem(K_SESSION);
   localStorage.removeItem(K_SHIPMENTS);
+  localStorage.removeItem(K_CONFIRMED);
+}
+
+export function saveConfirmed(map: Record<string, ConfirmStatus>): void {
+  localStorage.setItem(K_CONFIRMED, JSON.stringify(map));
+}
+
+export function loadConfirmed(): Record<string, ConfirmStatus> {
+  const raw = localStorage.getItem(K_CONFIRMED);
+  if (!raw) return {};
+  try {
+    return JSON.parse(raw) as Record<string, ConfirmStatus>;
+  } catch {
+    return {};
+  }
 }
 
 export function cacheShipments(list: Shipment[]): void {

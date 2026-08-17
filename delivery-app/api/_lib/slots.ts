@@ -54,8 +54,8 @@ export async function releaseSlot(
   const dKey = deviceKey(local, date, deviceId);
   const tag = await kv.get<string>(dKey);
   if (!tag) return;
-  const h = (await kv.get<Record<string, string>>(slotsKey(local, date))) ?? {};
-  delete h[tag];
-  await kv.set(slotsKey(local, date), h, { ex: DAY_TTL });
+  // El mapa de slots es un hash de Redis: hay que borrar el campo con HDEL,
+  // no reescribir toda la clave (un GET sobre un hash da WRONGTYPE).
+  await kv.hdel(slotsKey(local, date), tag);
   await kv.del(dKey);
 }
