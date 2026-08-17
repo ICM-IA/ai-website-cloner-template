@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# Delivery Confirm
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+App mobile-first para que los deliveries confirmen entregas contra GoHighLevel.
 
-Currently, two official plugins are available:
+## Desarrollo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+cp .env.example .env   # completar valores
+npm run dev            # front en :5173
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Para probar las funciones `/api/*` localmente, usar `vercel dev`.
+
+## Tests
+
+```bash
+npm run test
+npm run typecheck
+```
+
+## Deploy (Vercel)
+
+1. Importar `delivery-app/` como proyecto en Vercel.
+2. Crear un store de Vercel KV y vincularlo (crea `KV_REST_API_*`).
+3. Cargar las variables de entorno de `.env.example`.
+4. Deploy.
+
+## Configuración de negocio
+
+- Locales y slots: `src/config/locales.ts` (ajustar tags a los de GHL).
+- Códigos de acceso: env `CODE_ENTRE_RIOS`, `CODE_EDISON`.
+- Edison asigna `dely 1` / `dely 2` por orden de llegada del día (reinicia a
+  medianoche según `APP_TIMEZONE`). Entre Ríos usa siempre `dely 1`.
+- El tag de local (`local edison` / `local entre rios`) se combina con el de
+  slot y con `en camino` para filtrar los envíos de cada delivery.
