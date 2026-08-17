@@ -34,7 +34,9 @@ export function mapContactToShipment(contact: GhlContact): Shipment {
     contactName: name || 'Sin nombre',
     address,
     phone: contact.phone ?? '',
-    ...(amountRaw != null && amountRaw !== '' ? { amount: Number(amountRaw) } : {}),
+    ...(amountRaw != null && amountRaw !== '' && Number.isFinite(Number(amountRaw))
+      ? { amount: Number(amountRaw) }
+      : {}),
     ...(orderId ? { orderId } : {}),
   };
 }
@@ -68,15 +70,16 @@ export async function applyConfirmationTags(
   status: 'entregado' | 'no_entregado',
 ): Promise<void> {
   const addTag = status === 'entregado' ? TAGS.entregado : TAGS.noEntregado;
+  const id = encodeURIComponent(contactId);
 
-  const add = await fetch(`${GHL_BASE}/contacts/${contactId}/tags`, {
+  const add = await fetch(`${GHL_BASE}/contacts/${id}/tags`, {
     method: 'POST',
     headers: headers(token),
     body: JSON.stringify({ tags: [addTag] }),
   });
   if (!add.ok) throw new Error(`GHL add tag ${add.status}: ${await add.text()}`);
 
-  const remove = await fetch(`${GHL_BASE}/contacts/${contactId}/tags`, {
+  const remove = await fetch(`${GHL_BASE}/contacts/${id}/tags`, {
     method: 'DELETE',
     headers: headers(token),
     body: JSON.stringify({ tags: [TAGS.enCamino] }),

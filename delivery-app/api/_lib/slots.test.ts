@@ -18,6 +18,12 @@ vi.mock('@vercel/kv', () => ({
     hset: async (k: string, obj: Record<string, unknown>) => {
       mem.set(k, { ...(mem.get(k) as object), ...obj });
     },
+    hdel: async (k: string, f: string) => {
+      const h = mem.get(k) as Record<string, unknown> | undefined;
+      if (!h || !(f in h)) return 0;
+      delete h[f];
+      return 1;
+    },
     expire: async () => 1,
   },
 }));

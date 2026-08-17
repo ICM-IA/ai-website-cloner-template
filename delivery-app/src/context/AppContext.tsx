@@ -4,7 +4,7 @@ import type { Confirmation, ConfirmStatus, LocalKey, Session, Shipment } from '.
 import { claimSession, fetchShipments, sendConfirmation, releaseSession } from '../lib/api';
 import {
   getDeviceId, saveSession, loadSession, clearSession,
-  cacheShipments, loadCachedShipments,
+  cacheShipments, loadCachedShipments, saveConfirmed, loadConfirmed,
 } from '../lib/storage';
 import { enqueue, listOutbox, markSynced, markError, pendingCount } from '../lib/outbox';
 import { getLocal } from '../config/locales';
@@ -29,7 +29,7 @@ const Ctx = createContext<AppState | null>(null);
 export function AppProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(() => loadSession());
   const [shipments, setShipments] = useState<Shipment[]>(() => loadCachedShipments());
-  const [confirmed, setConfirmed] = useState<Record<string, ConfirmStatus>>({});
+  const [confirmed, setConfirmed] = useState<Record<string, ConfirmStatus>>(() => loadConfirmed());
   const [pending, setPending] = useState(0);
   const [offline, setOffline] = useState(!navigator.onLine);
   const [error, setError] = useState<string | null>(null);
@@ -117,10 +117,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
         timestamp: new Date().toISOString(),
       };
       setConfirmed((c) => ({ ...c, [s.contactId]: status })); // optimista
-      await enqueue(conf);
+      const item = await enqueue(conf);
       await refreshPending();
       try {
         await sendConfirmation(conf);
+        await markSynced(item.localId); // evita reenvíos al reconectar
         await refreshPending();
       } catch {
         /* queda en cola; se reintenta al reconectar */
@@ -128,6 +129,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
     },
     [session, refreshPending],
   );
+
+  // Persistir confirmaciones para que sobrevivan a un reload offline.
+  useEffect(() => {
+    saveConfirmed(confirmed);
+  }, [confirmed]);
 
   // Cargar envíos al iniciar sesión.
   useEffect(() => {
