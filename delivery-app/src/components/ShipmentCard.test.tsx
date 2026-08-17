@@ -18,12 +18,13 @@ describe('ShipmentCard', () => {
   it('llama onConfirm con entregado', () => {
     const onConfirm = vi.fn();
     render(<ShipmentCard shipment={s} status={undefined} onConfirm={onConfirm} />);
-    fireEvent.click(screen.getByRole('button', { name: /entregado/i }));
+    fireEvent.click(screen.getByRole('button', { name: 'Entregado' }));
     expect(onConfirm).toHaveBeenCalledWith('entregado');
   });
 
-  it('deshabilita los botones cuando ya está confirmado', () => {
+  it('oculta los botones y muestra el estado cuando ya está confirmado', () => {
     render(<ShipmentCard shipment={s} status="entregado" onConfirm={() => {}} />);
-    expect(screen.getByRole('button', { name: /entregado/i })).toBeDisabled();
+    expect(screen.queryByRole('button')).not.toBeInTheDocument();
+    expect(screen.getByText('✓ Entregado')).toBeInTheDocument();
   });
 });
