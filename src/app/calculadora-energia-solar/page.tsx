@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { Navbar } from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -73,7 +74,13 @@ function CalculadoraHero() {
   );
 }
 
+// Calculadora oculta: los números no son confiables todavía.
+// Para volver a mostrarla, poner en true y reactivar el link en Navbar.tsx.
+const CALCULADORA_VISIBLE = false;
+
 export default function CalculadoraEnergiaSolarPage() {
+  if (!CALCULADORA_VISIBLE) notFound();
+
   return (
     <>
       <Navbar />
