@@ -27,15 +27,32 @@ const styles = `
     0%, 100% { transform: translateY(0px); }
     50%       { transform: translateY(-10px); }
   }
-  @keyframes iconSpin {
-    0%   { transform: translateY(-10px) rotate(0deg); }
-    100% { transform: translateY(-10px) rotate(360deg); }
+  @keyframes iconJump {
+    0%   { transform: translateY(0) scale(1, 1); }
+    15%  { transform: translateY(6px) scale(1.08, 0.9); }
+    40%  { transform: translateY(-46px) scale(0.95, 1.06); }
+    60%  { transform: translateY(-46px) scale(0.96, 1.05); }
+    85%  { transform: translateY(0) scale(1.08, 0.92); }
+    100% { transform: translateY(0) scale(1, 1); }
+  }
+  @keyframes iconWave {
+    0%, 100% { transform: rotate(-6deg); }
+    50%      { transform: rotate(10deg); }
   }
   .icm-icon-float {
     animation: iconFloat 3s ease-in-out infinite;
   }
   .icm-icon-spin {
-    animation: iconSpin 0.6s cubic-bezier(0.4,0,0.2,1) forwards;
+    animation: iconJump 1s cubic-bezier(0.3,0,0.3,1) forwards;
+  }
+  .icm-avatar-arm {
+    position: absolute;
+    inset: 0;
+    transform-origin: 70% 41%;
+    animation: iconWave 0.9s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .icm-avatar-arm, .icm-icon-float, .icm-icon-spin { animation: none; }
   }
 
   .hero-blob-1 {
@@ -173,8 +190,8 @@ export default function HeroFunnel() {
   useEffect(() => {
     const interval = setInterval(() => {
       setSpinning(true);
-      setTimeout(() => setSpinning(false), 650);
-    }, 7000);
+      setTimeout(() => setSpinning(false), 1050);
+    }, 4500);
     return () => clearInterval(interval);
   }, []);
 
@@ -324,20 +341,32 @@ export default function HeroFunnel() {
             <div
               className={spinning ? "icm-icon-spin" : "icm-icon-float"}
               style={{
-                borderRadius: "50%",
-                boxShadow: "0 0 40px 16px rgba(255,20,20,0.35), 0 0 80px 32px rgba(255,20,20,0.18), 0 0 120px 48px rgba(255,20,20,0.08)",
                 display: "inline-block",
                 lineHeight: 0,
+                filter: "drop-shadow(0 0 28px rgba(255,20,20,0.45)) drop-shadow(0 0 60px rgba(255,20,20,0.2))",
               }}
             >
-              <Image
-                src="/images/icm-icon.svg"
-                alt="ICM-IA"
-                width={200}
-                height={200}
-                style={{ borderRadius: "50%", display: "block" }}
-                priority
-              />
+              <div style={{ position: "relative", width: 190, height: 234 }}>
+                <Image
+                  src="/images/icm-avatar-base.png"
+                  alt="ICM-IA"
+                  fill
+                  sizes="190px"
+                  style={{ objectFit: "contain" }}
+                  priority
+                />
+                <div className="icm-avatar-arm">
+                  <Image
+                    src="/images/icm-avatar-arm.png"
+                    alt=""
+                    aria-hidden="true"
+                    fill
+                    sizes="190px"
+                    style={{ objectFit: "contain" }}
+                    priority
+                  />
+                </div>
+              </div>
             </div>
 
             {/* Stats card — smaller */}
