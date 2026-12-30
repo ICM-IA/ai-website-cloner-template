@@ -6,8 +6,6 @@ const H = 234;
 const css = `
   .av-root { position: relative; width: ${W}px; height: ${H}px; }
   .av-layer { position: absolute; inset: 0; }
-  .av-left  { transform-origin: 24.6% 58.6%; animation: avLeft 3s ease-in-out infinite; }
-  @keyframes avLeft  { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(3deg); } }
   .av-arm {
     position: absolute;
     left: 66.9014%; top: 4.2857%; width: 42.2535%; height: 41.4286%;
@@ -24,7 +22,7 @@ const css = `
   .av-mouth { opacity: 0; transition: opacity 0.18s ease; }
   .icm-icon-spin .av-mouth { opacity: 1; }
   @media (prefers-reduced-motion: reduce) {
-    .av-arm, .av-left, .av-lid { animation: none; }
+    .av-arm, .av-lid { animation: none; }
   }
 `;
 
@@ -41,7 +39,6 @@ export default function AvatarMascot() {
     <div className="av-root" role="img" aria-label="ICM-IA">
       <style>{css}</style>
       <Layer src="/images/avatar-base.png" priority />
-      <Layer src="/images/avatar-arm-l.png" className="av-left" priority />
       <div className="av-arm" aria-hidden="true" />
       <svg className="av-svg" viewBox="0 0 568 700" aria-hidden="true">
         <defs>
