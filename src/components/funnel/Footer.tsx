@@ -41,7 +41,7 @@ function LinkedinIcon() {
 
 const SERVICES_LINKS = [
   { label: "CRM Automatizado", href: "#" },
-  { label: "Asistente IA", href: "#" },
+  { label: "Sistema de Calificación", href: "#" },
   { label: "Adquisición de Clientes", href: "#" },
   { label: "Adquisición de Propiedades", href: "#" },
 ];
@@ -101,7 +101,7 @@ export default function Footer() {
                 marginBottom: "24px",
               }}
             >
-              Soluciones de inteligencia artificial para el sector inmobiliario.
+              Sistemas de inteligencia artificial que convierten interesados en visitas de forma automática y 100% humana.
             </p>
             {/* Social links */}
             <div style={{ display: "flex", gap: "16px" }}>

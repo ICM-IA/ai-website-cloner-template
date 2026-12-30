@@ -74,7 +74,7 @@ interface Message {
 
 const INITIAL_MESSAGE: Message = {
   from: "ai",
-  text: "¡Hola! 👋 Soy el asistente de ICM-IA. Estoy acá para mostrarte cómo automatizamos la atención de tu inmobiliaria. ¿Qué querés saber?",
+  text: "¡Hola! 👋 Soy el sistema de ICM-IA. Estoy acá para mostrarte cómo automatizamos la atención de tu inmobiliaria. ¿Qué querés saber?",
 };
 
 const FALLBACKS = [
@@ -93,7 +93,7 @@ function getResponse(input: string, lastAiText: string): string {
     return "¡Perfecto! Hacé click en 'Agendar Llamada' en el menú superior y reservás tu turno en segundos. En 20 minutos te mostramos todo en vivo 👆";
 
   if (/hola|buenas|buen[ao]s|ey|hey/.test(t))
-    return "¡Hola! Me alegra que estés por acá 😊 ¿Querés ver cómo funciona el asistente de IA para inmobiliarias? Preguntame lo que quieras.";
+    return "¡Hola! Me alegra que estés por acá 😊 ¿Querés ver cómo funciona nuestro sistema de inteligencia artificial? Preguntame lo que quieras.";
 
   if (/precio|costo|cuánto|cuanto|valor|tarifa|plan/.test(t))
     return "Los planes se definen en una reunión de diagnóstico, ya que cada inmobiliaria tiene necesidades distintas. Lo que sí te puedo decir es que el retorno suele superar la inversión desde el primer mes. ¿Agendamos una llamada?";
@@ -105,13 +105,13 @@ function getResponse(input: string, lastAiText: string): string {
     return "Sí, integramos todos tus canales en un solo sistema: WhatsApp, Zonaprop, Argenprop, Instagram y más. Cada consulta entra, es respondida y calificada automáticamente. Nada se pierde.";
 
   if (/tiempo|hora|minuto|demor|responde|rápido|velocidad/.test(t))
-    return "El asistente responde en segundos, a cualquier hora. El tiempo promedio es menor a 30 segundos, incluso a las 3 de la mañana 🌙";
+    return "El sistema responde en segundos, a cualquier hora. El tiempo promedio es menor a 30 segundos, incluso a las 3 de la mañana 🌙";
 
   if (/lead|prospecto|cliente|contacto|calif/.test(t))
     return "El sistema califica cada prospecto según su nivel de interés, presupuesto y urgencia. Tu equipo solo recibe los leads que ya están listos para avanzar.";
 
   if (/visita|recorrer|agendar|turno/.test(t))
-    return "¡Exacto! El asistente agenda visitas automáticamente según la disponibilidad de tu equipo. El prospecto elige horario y recibe confirmación al instante.";
+    return "¡Exacto! El sistema agenda visitas automáticamente según la disponibilidad de tu equipo. El prospecto elige horario y recibe confirmación al instante.";
 
   if (/crm|integra|herramienta|software|sistema/.test(t))
     return "Nos integramos con los principales CRMs del mercado. Y si no tenés uno, también lo implementamos. Todo centralizado en un solo lugar.";
@@ -226,7 +226,7 @@ export default function ChatSimulator() {
             }}>IA</div>
             <div style={{ flex: 1 }}>
               <p style={{ margin: 0, fontSize: "13px", fontWeight: 700, color: "#ECECEC" }}>
-                Asistente ICM-IA
+                Sistema ICM-IA
               </p>
               <p style={{ margin: 0, fontSize: "11px", color: "#22C55E", display: "flex", alignItems: "center", gap: 4 }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#22C55E", display: "inline-block" }} />

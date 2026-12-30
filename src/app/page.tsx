@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import HeroFunnel from "@/components/funnel/HeroFunnel";
 import ClientLogoBar from "@/components/funnel/ClientLogoBar";
+import RubrosSection from "@/components/funnel/RubrosSection";
 import ProblemSection from "@/components/funnel/ProblemSection";
 import BeforeAfterSection from "@/components/funnel/BeforeAfterSection";
 import ServicesSection from "@/components/funnel/ServicesSection";
@@ -19,6 +20,7 @@ export default function Home() {
       <Navbar />
       <HeroFunnel />
       <ClientLogoBar />
+      <RubrosSection />
       <AIAssistantShowcase />
       <ROICalculator />
       <ProblemSection />

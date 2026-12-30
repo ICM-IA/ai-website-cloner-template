@@ -264,7 +264,7 @@ export default function HeroFunnel() {
                 fontFamily: "Poppins, sans-serif",
               }}
             >
-              Tu inmobiliaria en piloto automático con Inteligencia Artificial
+              Un Sistema que Convierte Interesados en Visitas
             </h1>
 
             {/* Subheadline */}
@@ -278,7 +278,7 @@ export default function HeroFunnel() {
                 marginTop: 0,
               }}
             >
-              Centralizá todos tus canales, filtrá y calificá prospectos automáticamente, y escalá sin contratar más personal.
+              Automatiza el 100% de tu gestión de leads. Responde 24/7 de forma completamente humana. Centraliza todos tus canales en uno solo.
             </p>
 
             {/* CTA row */}

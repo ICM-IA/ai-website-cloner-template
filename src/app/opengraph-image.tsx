@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "ICM-IA — Tu inmobiliaria en piloto automático con IA";
+export const alt = "ICM-IA — Un Sistema que Convierte Interesados en Visitas";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -62,9 +62,8 @@ export default function OGImage() {
             marginBottom: "28px",
           }}
         >
-          Tu inmobiliaria en{" "}
-          <span style={{ color: "#FF1414" }}>piloto automático</span>
-          {" "}con IA
+          Un Sistema que Convierte{" "}
+          <span style={{ color: "#FF1414" }}>Interesados en Visitas</span>
         </div>
 
         {/* Subtitle */}

@@ -50,9 +50,9 @@ const SERVICES: ServiceData[] = [
   {
     number: "02",
     icon: "🤖",
-    title: "Asistente IA de Calificación de Prospectos",
+    title: "Sistema de Pre-calificación y Calificación Inteligente",
     description:
-      "Un agente de inteligencia artificial disponible 24/7 que responde, filtra y califica cada consulta entrante. Tu equipo solo atiende clientes listos para avanzar.",
+      "Un sistema inteligente disponible 24/7 que responde de forma 100% humana, filtra y califica cada consulta entrante. Tu equipo solo atiende clientes listos para avanzar.",
     featuresLeft: [
       "Respuesta inmediata 24/7",
       "Preguntas de calificación automáticas",

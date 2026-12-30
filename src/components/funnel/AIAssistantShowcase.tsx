@@ -187,7 +187,7 @@ export default function AIAssistantShowcase() {
                 border: "1px solid rgba(255,20,20,0.3)",
                 borderRadius: "20px", padding: "4px 14px", marginBottom: "24px",
               }}>
-                ASISTENTE IA
+                SISTEMA DE INTELIGENCIA ARTIFICIAL
               </p>
 
               <h2
@@ -198,23 +198,23 @@ export default function AIAssistantShowcase() {
                   fontFamily: "Poppins, sans-serif",
                 }}
               >
-                Tu mejor vendedor{" "}
-                <span style={{ color: "#FF1414" }}>trabaja 24/7</span>
-                {" "}y nunca descansa.
+                Tu Sistema Convierte{" "}
+                <span style={{ color: "#FF1414" }}>Interesados en Visitas</span>
+                {" "}24/7
               </h2>
 
               <p style={{ fontSize: "17px", color: "#6B7280", lineHeight: 1.7, marginBottom: "32px" }}>
-                Cada consulta que llega — por WhatsApp, Instagram o tu web —
-                es respondida en segundos, calificada automáticamente y derivada
-                a tu equipo solo cuando el prospecto ya está listo para avanzar.
+                Un sistema inteligente que automatiza el 100% de tu gestión de leads.
+                Responde en tu tono exacto, califica prospectos y agenda visitas sin
+                intervención humana. Totalmente automático. 100% humano.
               </p>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginBottom: "40px" }}>
                 {[
-                  "Responde consultas al instante, a cualquier hora",
-                  "Califica prospectos y detecta el nivel de interés",
+                  "Responde consultas al instante, en tu tono exacto, cualquier hora del día",
+                  "Pre-califica cada prospecto automáticamente",
                   "Agenda visitas y llamadas sin intervención humana",
-                  "Funciona en WhatsApp, web e Instagram simultáneamente",
+                  "Funciona en WhatsApp, Instagram, Email y Web simultáneamente",
                 ].map((item) => (
                   <div key={item} className="ai-check-item">
                     <svg width="18" height="18" viewBox="0 0 18 18" fill="none" style={{ flexShrink: 0, marginTop: 2 }}>
@@ -262,7 +262,7 @@ export default function AIAssistantShowcase() {
                 </div>
                 <div>
                   <p style={{ margin: 0, fontSize: "13px", fontWeight: 700, color: "#ECECEC" }}>
-                    Asistente ICM-IA
+                    Sistema ICM-IA
                   </p>
                   <p style={{ margin: 0, fontSize: "11px", color: "#22C55E", display: "flex", alignItems: "center", gap: 4 }}>
                     <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#22C55E", display: "inline-block" }} />
@@ -317,7 +317,7 @@ export default function AIAssistantShowcase() {
                 borderTop: "1px solid rgba(255,255,255,0.06)",
                 fontSize: "11px", color: "#374151", textAlign: "center",
               }}>
-                ↑ Simulación real — así responde el asistente a tus prospectos
+                ↑ Simulación real — así responde el sistema a tus prospectos
               </div>
             </div>
           </div>

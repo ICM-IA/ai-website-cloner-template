@@ -23,7 +23,7 @@ const siteUrl = "https://icm-ia.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ICM-IA · Tu inmobiliaria en piloto automático con IA",
+    default: "ICM-IA · Un Sistema que Convierte Interesados en Visitas",
     template: "%s · ICM-IA",
   },
   description:
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     locale: "es_AR",
     url: siteUrl,
     siteName: "ICM-IA",
-    title: "ICM-IA · Tu inmobiliaria en piloto automático con IA",
+    title: "ICM-IA · Un Sistema que Convierte Interesados en Visitas",
     description:
       "Centralizá todos tus canales, filtrá y calificá prospectos automáticamente, y escalá sin contratar más personal.",
     images: [
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ICM-IA · Tu inmobiliaria en piloto automático con IA",
+    title: "ICM-IA · Un Sistema que Convierte Interesados en Visitas",
     description:
       "Automatizá tu inmobiliaria con IA. +890 automatizaciones implementadas.",
     images: ["/seo/og-image.png"],

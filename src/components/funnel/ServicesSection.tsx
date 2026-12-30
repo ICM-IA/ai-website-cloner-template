@@ -32,9 +32,9 @@ const services: Service[] = [
   {
     number: "02",
     icon: <Bot size={28} color="#FF1414" />,
-    title: "Asistente IA de Calificación de Prospectos",
+    title: "Sistema de Pre-calificación y Calificación Inteligente",
     description:
-      "Un agente de inteligencia artificial que filtra, nutre y califica cada consulta entrante. Tu equipo solo habla con clientes listos para avanzar.",
+      "Un sistema inteligente que filtra, nutre y califica cada consulta entrante automáticamente, con respuestas 100% humanas. Tu equipo solo habla con clientes listos para avanzar.",
     features: [
       { text: "Calificación automática 24/7" },
       { text: "Nutrición con mensajes personalizados" },
@@ -203,8 +203,8 @@ export default function ServicesSection() {
               margin: "0 0 16px",
             }}
           >
-            El sistema completo para{" "}
-            <span style={{ color: "#FF1414" }}>escalar tu inmobiliaria</span>
+            Módulos de nuestro{" "}
+            <span style={{ color: "#FF1414" }}>SISTEMA de Inteligencia Artificial</span>
           </h2>
           <p
             style={{
