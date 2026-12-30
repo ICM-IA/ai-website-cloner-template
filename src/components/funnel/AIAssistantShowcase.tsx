@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import RotatingWord from "./RotatingWord";
 import CalButton from "@/components/CalButton";
 
 const styles = `
@@ -198,8 +199,8 @@ export default function AIAssistantShowcase() {
                   fontFamily: "Poppins, sans-serif",
                 }}
               >
-                Tu Sistema Convierte{" "}
-                <span style={{ color: "#FF1414" }}>Interesados en Visitas</span>
+                Tu Sistema Convierte Interesados en{" "}
+                <RotatingWord />
                 {" "}24/7
               </h2>
 

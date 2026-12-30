@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import RotatingWord from "./RotatingWord";
 import { TrendingUp, Building2, Clock } from "lucide-react";
 import Image from "next/image";
 import CalButton from "@/components/CalButton";
@@ -264,7 +265,7 @@ export default function HeroFunnel() {
                 fontFamily: "Poppins, sans-serif",
               }}
             >
-              Un Sistema que Convierte Interesados en Visitas
+              Un Sistema que Convierte Interesados en <RotatingWord />
             </h1>
 
             {/* Subheadline */}
