@@ -8,7 +8,7 @@ const css = `
   .av-layer { position: absolute; inset: 0; }
   .av-arml {
     position: absolute;
-    left: 0%; top: 54.2857%; width: 29.9296%; height: 31.4286%;
+    left: -3.5211%; top: 54.2857%; width: 33.4507%; height: 32.1429%;
     background: url(/images/avatar-arm-l-strip.png) 0% 0% / 1600% 100% no-repeat;
     animation: avWaveL 2.6s steps(15) infinite alternate;
   }
