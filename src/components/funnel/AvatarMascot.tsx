@@ -6,12 +6,15 @@ const H = 234;
 const css = `
   .av-root { position: relative; width: ${W}px; height: ${H}px; }
   .av-layer { position: absolute; inset: 0; }
-  .av-upper { transform-origin: 70.4% 41.7%; animation: avUpper 0.9s ease-in-out infinite; }
-  .av-fore  { transform-origin: 87.5% 32.3%; animation: avFore 0.9s ease-in-out infinite; }
   .av-left  { transform-origin: 24.6% 58.6%; animation: avLeft 3s ease-in-out infinite; }
-  @keyframes avUpper { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(3deg); } }
-  @keyframes avFore  { 0%,100% { transform: rotate(-17deg); } 50% { transform: rotate(15deg); } }
   @keyframes avLeft  { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(3deg); } }
+  .av-arm {
+    position: absolute;
+    left: 66.9014%; top: 4.2857%; width: 42.2535%; height: 41.4286%;
+    background: url(/images/avatar-arm-strip.png) 0% 0% / 2400% 100% no-repeat;
+    animation: avWave 0.8s steps(23) infinite alternate;
+  }
+  @keyframes avWave { from { background-position: 0% 0%; } to { background-position: 100% 0%; } }
   .av-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   .av-lid { transform-box: fill-box; transform-origin: 50% 0%; transform: scaleY(0); animation: avBlink 3.6s infinite; }
   @keyframes avBlink {
@@ -21,7 +24,7 @@ const css = `
   .av-mouth { opacity: 0; transition: opacity 0.18s ease; }
   .icm-icon-spin .av-mouth { opacity: 1; }
   @media (prefers-reduced-motion: reduce) {
-    .av-upper, .av-fore, .av-left, .av-lid { animation: none; }
+    .av-arm, .av-left, .av-lid { animation: none; }
   }
 `;
 
@@ -39,12 +42,7 @@ export default function AvatarMascot() {
       <style>{css}</style>
       <Layer src="/images/avatar-base.png" priority />
       <Layer src="/images/avatar-arm-l.png" className="av-left" priority />
-      <div className="av-layer av-upper">
-        <Image src="/images/avatar-arm-r-upper.png" alt="" aria-hidden="true" fill sizes={`${W}px`} style={{ objectFit: "contain" }} priority />
-        <div className="av-layer av-fore">
-          <Image src="/images/avatar-arm-r-fore.png" alt="" aria-hidden="true" fill sizes={`${W}px`} style={{ objectFit: "contain" }} priority />
-        </div>
-      </div>
+      <div className="av-arm" aria-hidden="true" />
       <svg className="av-svg" viewBox="0 0 568 700" aria-hidden="true">
         <defs>
           <linearGradient id="avLidL" x1="0" y1="0" x2="0" y2="1">
