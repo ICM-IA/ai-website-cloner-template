@@ -42,6 +42,7 @@ const styles = `
     animation: blink 1.2s ease-in-out infinite;
   }
   .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+  .ai-tabs::-webkit-scrollbar { display: none; }
   .typing-dot:nth-child(3) { animation-delay: 0.4s; }
 
   @media (max-width: 767px) {
@@ -64,13 +65,89 @@ interface Message {
   delay: number;
 }
 
-const MESSAGES: Message[] = [
-  { from: "lead", text: "Hola! Vi una propiedad en Palermo, ¿tiene más información?", delay: 0 },
-  { from: "ai",   text: "¡Hola! Claro que sí 😊 ¿Estás buscando para comprar o alquilar? Y, ¿cuál sería tu presupuesto aproximado?", delay: 1200 },
-  { from: "lead", text: "Para comprar. Tengo hasta USD 180.000.", delay: 2600 },
-  { from: "ai",   text: "Perfecto. Tenemos 3 opciones que se ajustan a ese presupuesto. ¿Querés que te agendemos una visita esta semana?", delay: 4000 },
-  { from: "lead", text: "Sí, el jueves a la tarde me viene bien.", delay: 5600 },
-  { from: "ai",   text: "¡Listo! 📅 Reservé el jueves 18hs. Te llega la confirmación por WhatsApp. ¡Hasta entonces!", delay: 7000 },
+interface Rubro {
+  id: string;
+  label: string;
+  messages: Message[];
+}
+
+const T = [0, 1200, 2600, 4000, 5600, 7000];
+const conv = (lines: string[]): Message[] =>
+  lines.map((text, i) => ({ from: i % 2 === 0 ? "lead" : "ai", text, delay: T[i] }));
+
+const RUBROS: Rubro[] = [
+  {
+    id: "real-estate",
+    label: "Real Estate",
+    messages: conv([
+      "Hola! Vi una propiedad en Palermo, ¿tiene más información?",
+      "¡Hola! Claro que sí 😊 ¿Estás buscando para comprar o alquilar? Y, ¿cuál sería tu presupuesto aproximado?",
+      "Para comprar. Tengo hasta USD 180.000.",
+      "Perfecto. Tenemos 3 opciones que se ajustan a ese presupuesto. ¿Querés que te agendemos una visita esta semana?",
+      "Sí, el jueves a la tarde me viene bien.",
+      "¡Listo! 📅 Reservé el jueves 18hs. Te llega la confirmación por WhatsApp. ¡Hasta entonces!",
+    ]),
+  },
+  {
+    id: "ecommerce",
+    label: "E-commerce",
+    messages: conv([
+      "Buenas! Las zapatillas negras del anuncio, ¿las tienen en 42?",
+      "¡Hola! 👋 Sí, quedan 3 pares en talle 42. ¿Querés que te cuente precio y formas de pago?",
+      "Sí, y si llegan rápido a Córdoba.",
+      "Están $89.900, en 3 cuotas sin interés. A Córdoba llegan en 48 hs y el envío es gratis arriba de $80.000. ¿Te armo el pedido?",
+      "Dale, armalo.",
+      "¡Listo! 🛒 Te mandé el link de pago por acá. Apenas se acredite te llega el número de seguimiento.",
+    ]),
+  },
+  {
+    id: "reservas",
+    label: "Reservas",
+    messages: conv([
+      "Hola, quiero reservar una cancha de pádel para mañana",
+      "¡Hola! 🎾 Claro. ¿Para cuántas personas y en qué horario te queda cómodo?",
+      "Somos 4, a eso de las 20.",
+      "Tengo libre la cancha 2 a las 20:00 y la 1 a las 21:30. ¿Cuál preferís?",
+      "La de las 20.",
+      "¡Reservada! ✅ Cancha 2, mañana 20:00. Te dejo el link por si necesitan cancelar o cambiar el horario.",
+    ]),
+  },
+  {
+    id: "dental",
+    label: "Clínica Dental",
+    messages: conv([
+      "Hola, me duele una muela hace dos días. ¿Tienen turno?",
+      "Hola, lamento que estés con dolor 🙏 ¿El dolor es constante o aparece al comer algo frío o caliente? ¿Tenés obra social?",
+      "Es constante. Tengo OSDE.",
+      "Gracias. Con dolor constante te damos prioridad: tengo turno de urgencia mañana a las 9:30 con la Dra. Pérez y trabajamos con OSDE. ¿Te lo reservo?",
+      "Sí por favor.",
+      "¡Listo! 🦷 Mañana 9:30. Te mando la dirección y un recordatorio por WhatsApp un rato antes.",
+    ]),
+  },
+  {
+    id: "hamburgueseria",
+    label: "Hamburguesería",
+    messages: conv([
+      "Buenas, ¿están abiertos? Quiero pedir para llevar",
+      "¡Buenas! 🍔 Sí, estamos abiertos hasta las 00:30. ¿Qué te preparamos?",
+      "Dos dobles con cheddar y una papas grandes.",
+      "Anotado: 2 Doble Cheddar + 1 papas grandes = $24.500. Estará lista en 20 minutos. ¿Pagás con transferencia o en el local?",
+      "Transferencia.",
+      "Perfecto 🙌 Te paso el alias. Cuando llegue el comprobante empezamos a cocinar y te avisamos cuando esté lista.",
+    ]),
+  },
+  {
+    id: "solar",
+    label: "Energía Solar",
+    messages: conv([
+      "Hola, quiero saber cuánto me cuesta poner paneles solares en mi casa",
+      "¡Hola! ☀️ Con gusto. Para estimarlo bien: ¿cuánto pagás aproximadamente de luz por bimestre?",
+      "Más o menos $180.000.",
+      "Con ese consumo un sistema de 4 kW podría cubrir gran parte de tu factura y se amortiza en unos 4 años. ¿Querés que un asesor te haga la visita técnica sin cargo?",
+      "Sí, me interesa.",
+      "¡Genial! 📅 Te agendé la visita técnica para el viernes 10:00. Te llega la confirmación por WhatsApp.",
+    ]),
+  },
 ];
 
 function ChatBubble({ msg, visible }: { msg: Message; visible: boolean }) {
@@ -125,6 +202,9 @@ export default function AIAssistantShowcase() {
   const [sectionVisible, setSectionVisible] = useState(false);
   const [visibleCount, setVisibleCount] = useState(0);
   const [showTyping, setShowTyping] = useState(false);
+  const [rubroIdx, setRubroIdx] = useState(0);
+  const [auto, setAuto] = useState(true);
+  const MESSAGES = RUBROS[rubroIdx].messages;
 
   useEffect(() => {
     const el = sectionRef.current;
@@ -141,6 +221,8 @@ export default function AIAssistantShowcase() {
     if (!sectionVisible) return;
 
     let cancelled = false;
+    setVisibleCount(0);
+    setShowTyping(false);
 
     const run = async () => {
       for (let i = 0; i < MESSAGES.length; i++) {
@@ -158,11 +240,16 @@ export default function AIAssistantShowcase() {
 
         setVisibleCount(i + 1);
       }
+      if (auto) {
+        await new Promise(r => setTimeout(r, 4500));
+        if (cancelled) return;
+        setRubroIdx((n) => (n + 1) % RUBROS.length);
+      }
     };
 
     run();
     return () => { cancelled = true; };
-  }, [sectionVisible]);
+  }, [sectionVisible, rubroIdx, auto]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <>
@@ -278,11 +365,34 @@ export default function AIAssistantShowcase() {
                 </div>
               </div>
 
+              {/* Rubro tabs */}
+              <div className="ai-tabs" style={{
+                display: "flex", gap: "6px", padding: "10px 16px",
+                overflowX: "auto", borderBottom: "1px solid rgba(255,255,255,0.06)",
+              }}>
+                {RUBROS.map((r, i) => (
+                  <button
+                    key={r.id}
+                    type="button"
+                    onClick={() => { setAuto(false); setRubroIdx(i); }}
+                    style={{
+                      flexShrink: 0, cursor: "pointer", whiteSpace: "nowrap",
+                      fontSize: "11px", fontWeight: 600, padding: "5px 10px", borderRadius: "999px",
+                      border: i === rubroIdx ? "1px solid rgba(255,20,20,0.6)" : "1px solid rgba(255,255,255,0.1)",
+                      background: i === rubroIdx ? "rgba(255,20,20,0.15)" : "transparent",
+                      color: i === rubroIdx ? "#fff" : "#9CA3AF",
+                    }}
+                  >
+                    {r.label}
+                  </button>
+                ))}
+              </div>
+
               {/* Messages */}
               <div style={{
                 padding: "20px",
                 display: "flex", flexDirection: "column", gap: "12px",
-                minHeight: "320px",
+                minHeight: "400px",
               }}>
                 {MESSAGES.map((msg, i) => (
                   <ChatBubble key={i} msg={msg} visible={i < visibleCount} />
