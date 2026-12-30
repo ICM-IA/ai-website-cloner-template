@@ -256,7 +256,7 @@ export default function AIAssistantShowcase() {
               }}>
                 <div style={{
                   width: 36, height: 36, borderRadius: "50%",
-              background: "#1a0505 url(/images/avatar-face.png) center/cover no-repeat",
+              background: "#fff url(/images/avatar-chat.jpg) center/cover no-repeat",
               flexShrink: 0,
             }} role="img" aria-label="ICM-IA" />
                 <div>
