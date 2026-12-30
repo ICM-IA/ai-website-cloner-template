@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import AvatarMascot from "./AvatarMascot";
 import RotatingWord from "./RotatingWord";
 import { TrendingUp, Building2, Clock } from "lucide-react";
-import Image from "next/image";
 import CalButton from "@/components/CalButton";
 
 const styles = `
@@ -45,14 +45,8 @@ const styles = `
   .icm-icon-spin {
     animation: iconJump 1s cubic-bezier(0.3,0,0.3,1) forwards;
   }
-  .icm-avatar-arm {
-    position: absolute;
-    inset: 0;
-    transform-origin: 70% 41%;
-    animation: iconWave 0.9s ease-in-out infinite;
-  }
   @media (prefers-reduced-motion: reduce) {
-    .icm-avatar-arm, .icm-icon-float, .icm-icon-spin { animation: none; }
+    .icm-icon-float, .icm-icon-spin { animation: none; }
   }
 
   .hero-blob-1 {
@@ -346,27 +340,7 @@ export default function HeroFunnel() {
                 filter: "drop-shadow(0 0 28px rgba(255,20,20,0.45)) drop-shadow(0 0 60px rgba(255,20,20,0.2))",
               }}
             >
-              <div style={{ position: "relative", width: 190, height: 234 }}>
-                <Image
-                  src="/images/icm-avatar-base.png"
-                  alt="ICM-IA"
-                  fill
-                  sizes="190px"
-                  style={{ objectFit: "contain" }}
-                  priority
-                />
-                <div className="icm-avatar-arm">
-                  <Image
-                    src="/images/icm-avatar-arm.png"
-                    alt=""
-                    aria-hidden="true"
-                    fill
-                    sizes="190px"
-                    style={{ objectFit: "contain" }}
-                    priority
-                  />
-                </div>
-              </div>
+              <AvatarMascot />
             </div>
 
             {/* Stats card — smaller */}
