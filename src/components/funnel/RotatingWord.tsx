@@ -2,15 +2,16 @@
 
 import { useEffect, useState } from "react";
 
-const WORDS = ["Visitas", "Ventas"];
+const DEFAULT_WORDS = ["Visitas", "Ventas"];
 
-export default function RotatingWord() {
+export default function RotatingWord({ words = DEFAULT_WORDS, white = false }: { words?: string[]; white?: boolean }) {
+  const WORDS = words;
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
     const id = setInterval(() => setIndex((i) => (i + 1) % WORDS.length), 2600);
     return () => clearInterval(id);
-  }, []);
+  }, [WORDS.length]);
 
   return (
     <>
@@ -24,13 +25,14 @@ export default function RotatingWord() {
           transform-origin: 50% 50%;
           backface-visibility: hidden;
         }
+        .rot-word.rot-white > span { color: #fff; font-weight: 700; text-shadow: 0 0 10px rgba(255,255,255,0.55), 0 0 26px rgba(255,255,255,0.25); }
         .rot-word > span.rot-out { opacity: 0; transform: rotateX(90deg); }
         .rot-word > span.rot-in { opacity: 1; transform: rotateX(0deg); }
         @media (prefers-reduced-motion: reduce) {
           .rot-word > span { transition: none; }
         }
       `}</style>
-      <span className="rot-word" aria-label={WORDS.join(" / ")}>
+      <span className={white ? "rot-word rot-white" : "rot-word"} aria-label={WORDS.join(" / ")}>
         {WORDS.map((w, i) => (
           <span key={w} aria-hidden={i !== index} className={i === index ? "rot-in" : "rot-out"}>
             {w}

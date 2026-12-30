@@ -147,10 +147,10 @@ function ResultCard({ value, unit, label, sub, highlight }: ResultCardProps) {
 
 export default function ROICalculator() {
   const [consultas, setConsultas] = useState(40);
-  const [minutos, setMinutos] = useState(12);
+  const [minutos, setMinutos] = useState(5);
 
-  const consultasMes = consultas * 30;
-  const automatedPct = 0.88;
+  const consultasMes = consultas * 22; // días hábiles
+  const automatedPct = 0.7;
   const horasManualesMes = Math.round((consultasMes * minutos) / 60);
   const horasAhorradas = Math.round(horasManualesMes * automatedPct);
   const consultasAuto = Math.round(consultasMes * automatedPct);
@@ -231,17 +231,17 @@ export default function ROICalculator() {
               onChange={setConsultas}
             />
             <Slider
-              label="Minutos por consulta"
-              sublabel="tiempo de respuesta manual"
+              label="Minutos de gestión por lead"
+              sublabel="responder + calificar + agendar"
               value={minutos}
-              min={3}
-              max={45}
+              min={1}
+              max={20}
               step={1}
               onChange={setMinutos}
             />
             {/* Context note */}
             <p style={{ fontSize: "12px", color: "#374151", margin: 0, lineHeight: 1.6 }}>
-              * Calculado con un 88% de automatización — porcentaje promedio real de nuestros clientes activos.
+              * Estimación conservadora: 22 días hábiles por mes y hasta un 70% de la gestión automatizada.
             </p>
           </div>
 
@@ -265,7 +265,7 @@ export default function ROICalculator() {
                 <span style={{ fontSize: "28px", marginLeft: "4px" }}>hs</span>
               </p>
               <p style={{ margin: 0, fontSize: "13px", color: "#9CA3AF" }}>
-                equivalen a <strong style={{ color: "#ECECEC" }}>{diasLiberados} días</strong> de trabajo liberados
+                equivalen a <strong style={{ color: "#ECECEC" }}>{diasLiberados} {diasLiberados === 1 ? "jornada" : "jornadas"}</strong> de 8 hs liberadas
               </p>
             </div>
 
