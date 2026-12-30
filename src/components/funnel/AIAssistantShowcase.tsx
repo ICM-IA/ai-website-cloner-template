@@ -256,11 +256,9 @@ export default function AIAssistantShowcase() {
               }}>
                 <div style={{
                   width: 36, height: 36, borderRadius: "50%",
-                  background: "#FF1414", display: "flex", alignItems: "center",
-                  justifyContent: "center", fontSize: "12px", fontWeight: 800, color: "#fff",
-                }}>
-                  IA
-                </div>
+              background: "#1a0505 url(/images/avatar-face.png) center/cover no-repeat",
+              flexShrink: 0,
+            }} role="img" aria-label="ICM-IA" />
                 <div>
                   <p style={{ margin: 0, fontSize: "13px", fontWeight: 700, color: "#ECECEC" }}>
                     Sistema ICM-IA
