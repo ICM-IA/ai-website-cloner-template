@@ -32,11 +32,11 @@ const SERVICES: ServiceData[] = [
     icon: "📊",
     title: "CRM Automatizado + Centralización de RRSS",
     description:
-      "Centraliza todos tus canales de comunicación en un único CRM inteligente. Cada mensaje, consulta y lead de WhatsApp, Instagram, portales y email llega al mismo lugar y se gestiona automáticamente.",
+      "Centraliza todos tus canales de comunicación en un único CRM inteligente. Cada mensaje, consulta y lead de WhatsApp, Instagram, web y email llega al mismo lugar y se gestiona automáticamente.",
     featuresLeft: [
       "WhatsApp Business API",
       "Instagram DM automatizado",
-      "Portales inmobiliarios (Zonaprop, Argenprop)",
+      "Portales y tiendas online",
       "Email marketing integrado",
     ],
     featuresRight: [
@@ -72,15 +72,15 @@ const SERVICES: ServiceData[] = [
     icon: "🎯",
     title: "Servicio de Adquisición de Clientes",
     description:
-      "Sistema activo de captación de compradores e inversores. Generamos demanda calificada para tus propiedades con estrategias de IA y publicidad de alto rendimiento.",
+      "Sistema activo de captación de clientes. Generamos demanda calificada para tu negocio con estrategias de IA y publicidad de alto rendimiento.",
     featuresLeft: [
       "Campañas de captación con IA",
-      "Segmentación por perfil inversor",
+      "Segmentación por perfil de cliente",
       "Audiencias lookalike automatizadas",
       "Landing pages de alta conversión",
     ],
     featuresRight: [
-      "Pipeline de compradores activo",
+      "Pipeline de clientes activo",
       "Seguimiento post-consulta",
       "Reportes de costo por lead",
       "Optimización continua de campañas",
@@ -90,7 +90,7 @@ const SERVICES: ServiceData[] = [
   {
     number: "04",
     icon: "🏢",
-    title: "Servicio de Adquisición de Propiedades",
+    title: "Adquisición de Propiedades (Real Estate)",
     description:
       "Estrategia de captación de carteras inteligente. Identificamos y contactamos propietarios con intención de venta antes que la competencia, sin depender de tu red personal.",
     featuresLeft: [
@@ -112,11 +112,11 @@ const SERVICES: ServiceData[] = [
     icon: "🌐",
     title: "Diseño y Optimización de Sitio Web con IA",
     description:
-      "Creamos o rediseñamos tu sitio web inmobiliario con IA integrada: interactivo, profesional y pensado para convertir visitantes en prospectos calificados desde el primer clic.",
+      "Creamos o rediseñamos tu sitio web con IA integrada: interactivo, profesional y pensado para convertir visitantes en prospectos calificados desde el primer clic.",
     featuresLeft: [
       "Diseño moderno y pixel-perfect",
       "Chat con IA integrado al sitio",
-      "Calculadora interactiva de propiedades",
+      "Calculadora interactiva a medida",
       "Formularios de contacto automatizados",
     ],
     featuresRight: [
@@ -131,9 +131,9 @@ const SERVICES: ServiceData[] = [
 
 const WHY_REASONS: WhyReasonData[] = [
   {
-    title: "Especialización inmobiliaria",
+    title: "Soluciones por rubro",
     description:
-      "No adaptamos tecnología genérica. Cada flujo fue diseñado para el ciclo de venta inmobiliario.",
+      "No adaptamos tecnología genérica. Cada flujo fue diseñado para el ciclo de venta de cada rubro.",
   },
   {
     title: "Implementación rápida",
@@ -452,7 +452,7 @@ export default function ServicioPage() {
         >
           Empezamos con una reunión de diagnóstico para entender tu operación.
           A partir de ahí, definimos juntos qué áreas activar — no vendemos paquetes fijos,
-          construimos la solución que tu inmobiliaria realmente necesita.
+          construimos la solución que tu negocio realmente necesita.
         </p>
 
         {/* Decorative divider */}
@@ -487,7 +487,7 @@ export default function ServicioPage() {
               Primero, una reunión de diagnóstico gratuita
             </p>
             <p style={{ margin: 0, fontSize: "13px", color: "#6B7280", lineHeight: 1.6 }}>
-              Analizamos tu situación actual y definimos qué áreas activar. No todas las inmobiliarias necesitan lo mismo — armamos la solución exacta para vos.
+              Analizamos tu situación actual y definimos qué áreas activar. No todos los negocios necesitan lo mismo — armamos la solución exacta para vos.
             </p>
           </div>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", flexShrink: 0 }}>
@@ -583,7 +583,7 @@ export default function ServicioPage() {
               {
                 icon: "🎨",
                 role: "Diseñador",
-                desc: "Identidad visual, piezas para redes, materiales de propiedades y branding coherente en todos los canales.",
+                desc: "Identidad visual, piezas para redes, materiales de productos y servicios y branding coherente en todos los canales.",
                 tags: ["Branding", "Social Ads", "Flyers"],
               },
               {

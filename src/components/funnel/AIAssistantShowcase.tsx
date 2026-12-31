@@ -294,7 +294,7 @@ export default function AIAssistantShowcase() {
               <p style={{ fontSize: "17px", color: "#6B7280", lineHeight: 1.7, marginBottom: "32px" }}>
                 Un sistema inteligente que automatiza el 100% de tu gestión de leads.
                 Responde en tu tono exacto, califica prospectos y{" "}
-                <RotatingWord white words={["agenda visitas", "cierra ventas"]} />{" "}
+                <RotatingWord white words={["agenda citas", "cierra ventas"]} />{" "}
                 sin intervención humana, como si fuera un humano. Totalmente automático. 100% humano.
               </p>
 
@@ -302,7 +302,7 @@ export default function AIAssistantShowcase() {
                 {[
                   "Responde consultas al instante, en tu tono exacto, cualquier hora del día",
                   "Pre-califica cada prospecto automáticamente",
-                  "Agenda visitas y llamadas sin intervención humana",
+                  "Agenda turnos, visitas y llamadas sin intervención humana",
                   "Funciona en WhatsApp, Instagram, Email y Web simultáneamente",
                 ].map((item) => (
                   <div key={item} className="ai-check-item">

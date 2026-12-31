@@ -66,7 +66,7 @@ const steps: Step[] = [
     paso: "PASO 02",
     icon: <Lightbulb color="#FF1414" size={32} />,
     title: "Presentación de Soluciones",
-    body: "Te mostramos exactamente qué vamos a implementar, cómo va a funcionar en tu inmobiliaria y qué resultados podés esperar.",
+    body: "Te mostramos exactamente qué vamos a implementar, cómo va a funcionar en tu negocio y qué resultados podés esperar.",
     delay: 150,
   },
   {
@@ -290,7 +290,7 @@ export default function HowItWorksSection() {
                 marginBottom: "24px",
               }}
             >
-              ¿Querés ver cómo funciona para tu inmobiliaria?
+              ¿Querés ver cómo funciona para tu negocio?
             </p>
             <CalButton
               className="how-cta-link"

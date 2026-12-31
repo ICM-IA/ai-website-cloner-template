@@ -219,7 +219,7 @@ export default function CTASection() {
             >
               transformar
             </span>{" "}
-            tu inmobiliaria?
+            tu negocio?
           </h2>
 
           {/* Subtitle */}

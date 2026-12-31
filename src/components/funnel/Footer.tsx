@@ -43,7 +43,7 @@ const SERVICES_LINKS = [
   { label: "CRM Automatizado", href: "#" },
   { label: "Sistema de Calificación", href: "#" },
   { label: "Adquisición de Clientes", href: "#" },
-  { label: "Adquisición de Propiedades", href: "#" },
+  { label: "Adquisición de Propiedades (Real Estate)", href: "#" },
 ];
 
 const COMPANY_LINKS = [
@@ -101,7 +101,7 @@ export default function Footer() {
                 marginBottom: "24px",
               }}
             >
-              Sistemas de inteligencia artificial que convierten interesados en visitas de forma automática y 100% humana.
+              Sistemas de inteligencia artificial que convierten interesados en clientes de forma automática y 100% humana.
             </p>
             {/* Social links */}
             <div style={{ display: "flex", gap: "16px" }}>

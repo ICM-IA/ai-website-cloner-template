@@ -74,12 +74,12 @@ interface Message {
 
 const INITIAL_MESSAGE: Message = {
   from: "ai",
-  text: "¡Hola! 👋 Soy el sistema de ICM-IA. Estoy acá para mostrarte cómo automatizamos la atención de tu inmobiliaria. ¿Qué querés saber?",
+  text: "¡Hola! 👋 Soy el sistema de ICM-IA. Estoy acá para mostrarte cómo automatizamos la atención de tu negocio. ¿Qué querés saber?",
 };
 
 const FALLBACKS = [
   "Eso es algo que te puedo explicar mejor en una llamada. Son solo 20 minutos y te mostramos exactamente cómo aplica a tu negocio. ¿Te interesa?",
-  "Buena pregunta. Cada inmobiliaria es distinta, así que lo ideal es charlar 20 minutos con nuestro equipo para darte una respuesta personalizada. ¿Agendamos?",
+  "Buena pregunta. Cada negocio es distinto, así que lo ideal es charlar 20 minutos con nuestro equipo para darte una respuesta personalizada. ¿Agendamos?",
   "Para eso lo mejor es una reunión de diagnóstico — sin costo, sin compromiso. En 20 minutos te mostramos el sistema funcionando en vivo. ¿Querés agendar?",
   "Entendido. ¿Hay algo más puntual que quieras saber? Preguntas sobre precios, integraciones, cómo funciona el sistema... estoy acá 😊",
 ];
@@ -96,10 +96,10 @@ function getResponse(input: string, lastAiText: string): string {
     return "¡Hola! Me alegra que estés por acá 😊 ¿Querés ver cómo funciona nuestro sistema de inteligencia artificial? Preguntame lo que quieras.";
 
   if (/precio|costo|cuánto|cuanto|valor|tarifa|plan/.test(t))
-    return "Los planes se definen en una reunión de diagnóstico, ya que cada inmobiliaria tiene necesidades distintas. Lo que sí te puedo decir es que el retorno suele superar la inversión desde el primer mes. ¿Agendamos una llamada?";
+    return "Los planes se definen en una reunión de diagnóstico, ya que cada negocio tiene necesidades distintas. Lo que sí te puedo decir es que el retorno suele superar la inversión desde el primer mes. ¿Agendamos una llamada?";
 
   if (/cómo funciona|como funciona|qué hace|que hace|qué es|que es/.test(t))
-    return "ICM-IA implementa un sistema que responde consultas 24/7, califica prospectos automáticamente, centraliza todos tus canales y agenda visitas sin intervención humana. ¿Querés verlo en acción?";
+    return "ICM-IA implementa un sistema que responde consultas 24/7, califica prospectos automáticamente, centraliza todos tus canales y agenda turnos, citas y visitas sin intervención humana. ¿Querés verlo en acción?";
 
   if (/whatsapp|mensaje|canal|portal|instagram|zonaprop|argenprop/.test(t))
     return "Sí, integramos todos tus canales en un solo sistema: WhatsApp, Zonaprop, Argenprop, Instagram y más. Cada consulta entra, es respondida y calificada automáticamente. Nada se pierde.";
@@ -111,13 +111,13 @@ function getResponse(input: string, lastAiText: string): string {
     return "El sistema califica cada prospecto según su nivel de interés, presupuesto y urgencia. Tu equipo solo recibe los leads que ya están listos para avanzar.";
 
   if (/visita|recorrer|agendar|turno/.test(t))
-    return "¡Exacto! El sistema agenda visitas automáticamente según la disponibilidad de tu equipo. El prospecto elige horario y recibe confirmación al instante.";
+    return "¡Exacto! El sistema agenda turnos y citas automáticamente según la disponibilidad de tu equipo. El prospecto elige horario y recibe confirmación al instante.";
 
   if (/crm|integra|herramienta|software|sistema/.test(t))
     return "Nos integramos con los principales CRMs del mercado. Y si no tenés uno, también lo implementamos. Todo centralizado en un solo lugar.";
 
   if (/gracias|genial|buenísimo|buenisimo|excelente|perfecto|copado/.test(t))
-    return "¡Me alegra que te haya servido! 😊 Si querés ver esto en tu inmobiliaria, podemos arrancar con una llamada de diagnóstico de 20 minutos. ¿Te interesa?";
+    return "¡Me alegra que te haya servido! 😊 Si querés ver esto en tu negocio, podemos arrancar con una llamada de diagnóstico de 20 minutos. ¿Te interesa?";
 
   if (/llamada|contacto|hablar|reunión|reunion|diagnóstico|diagnostico/.test(t))
     return "Perfecto. Podés agendar tu llamada directo desde el sitio — es gratuita, dura 20 minutos y sin compromiso. Hacé click en 'Agendar Llamada' en el menú 👆";

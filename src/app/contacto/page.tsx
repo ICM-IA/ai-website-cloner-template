@@ -13,13 +13,13 @@ declare global {
 
 const RED = "#FF1414";
 const WA_NUMBER = "5492223507821";
-const WA_URL = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hola! Quiero saber más sobre ICM-IA para mi inmobiliaria.")}`;
+const WA_URL = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hola! Quiero saber más sobre ICM-IA para mi negocio.")}`;
 const TEL = "+5492223507821";
 
 const callSteps = [
   { n: "01", title: "Analizamos tu operación", body: "Te hacemos las preguntas correctas para entender tus canales, volumen de leads y cuellos de botella actuales." },
   { n: "02", title: "Te mostramos el sistema", body: "Ves en vivo cómo ICM-IA respondería, calificaría y nutriría tus prospectos automáticamente." },
-  { n: "03", title: "Definimos el plan", body: "Si es para vos, salís con un plan concreto de implementación adaptado a tu inmobiliaria." },
+  { n: "03", title: "Definimos el plan", body: "Si es para vos, salís con un plan concreto de implementación adaptado a tu negocio." },
 ];
 
 function CalEmbed() {
@@ -101,7 +101,7 @@ export default function ContactoPage() {
         </p>
         <h1 style={{ fontSize: "clamp(32px, 5vw, 58px)", fontWeight: 800, color: "#ECECEC", lineHeight: 1.1, marginBottom: "20px", fontFamily: "Poppins, sans-serif" }}>
           30 minutos que pueden{" "}
-          <span style={{ color: RED }}>cambiar tu inmobiliaria</span>
+          <span style={{ color: RED }}>cambiar tu negocio</span>
         </h1>
         <p style={{ fontSize: "18px", color: "#6B7280", maxWidth: "520px", margin: "0 auto", lineHeight: 1.7 }}>
           Sin costo, sin compromiso. Analizamos tu operación y te mostramos exactamente qué automatizar primero.
@@ -119,7 +119,7 @@ export default function ContactoPage() {
             <span style={{ fontSize: "18px" }}>🔴</span>
             <div>
               <p style={{ margin: 0, fontSize: "13px", fontWeight: 700, color: "#ECECEC" }}>Cupos limitados por mes</p>
-              <p style={{ margin: 0, fontSize: "12px", color: "#6B7280", marginTop: "2px" }}>Solo trabajamos con un número selecto de inmobiliarias para garantizar resultados.</p>
+              <p style={{ margin: 0, fontSize: "12px", color: "#6B7280", marginTop: "2px" }}>Solo trabajamos con un número selecto de empresas para garantizar resultados.</p>
             </div>
           </div>
 

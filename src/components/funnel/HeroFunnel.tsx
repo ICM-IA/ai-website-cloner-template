@@ -260,7 +260,7 @@ export default function HeroFunnel() {
                   textTransform: "uppercase",
                 }}
               >
-                SECTOR REAL ESTATE
+                PARA EMPRESAS Y NEGOCIOS
               </span>
             </div>
 

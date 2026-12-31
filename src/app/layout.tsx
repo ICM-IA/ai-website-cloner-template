@@ -27,12 +27,12 @@ export const metadata: Metadata = {
     template: "%s · ICM-IA",
   },
   description:
-    "Automatizá tu inmobiliaria con Inteligencia Artificial. Centralizá canales, calificá prospectos automáticamente y escalá sin contratar más personal. +890 automatizaciones. 31 clientes.",
+    "Automatizá tu negocio con Inteligencia Artificial. Centralizá canales, calificá prospectos automáticamente y escalá sin contratar más personal. +890 automatizaciones. 31 clientes.",
   keywords: [
-    "IA inmobiliaria",
-    "automatización inmobiliaria",
-    "inteligencia artificial real estate",
-    "CRM automatizado inmobiliaria",
+    "IA para empresas",
+    "automatización de negocios",
+    "inteligencia artificial para empresas",
+    "CRM automatizado",
     "calificación de prospectos IA",
     "ICM-IA",
   ],
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         url: "/seo/og-image.png",
         width: 1200,
         height: 630,
-        alt: "ICM-IA — IA para inmobiliarias",
+        alt: "ICM-IA — IA para empresas y negocios",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ICM-IA · Un Sistema que Convierte Interesados en Visitas",
     description:
-      "Automatizá tu inmobiliaria con IA. +890 automatizaciones implementadas.",
+      "Automatizá tu negocio con IA. +890 automatizaciones implementadas.",
     images: ["/seo/og-image.png"],
   },
   robots: {

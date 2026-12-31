@@ -184,7 +184,7 @@ export default function TestimonialsSection() {
             lineHeight: 1.6,
           }}
         >
-          Resultados reales de inmobiliarias que ya operan con ICM-IA
+          Resultados reales de empresas que ya operan con ICM-IA
         </p>
 
         {/* Cards grid */}

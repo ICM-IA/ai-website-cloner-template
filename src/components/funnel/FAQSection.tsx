@@ -12,7 +12,7 @@ const FAQ_ITEMS: FAQItem[] = [
   {
     question: "¿Necesito conocimientos técnicos para implementar el sistema?",
     answer:
-      "No. Nosotros nos encargamos de toda la implementación técnica. Vos solo necesitás tener tus cuentas de WhatsApp Business, redes sociales y los portales donde publicás. Configuramos todo y capacitamos a tu equipo en menos de una semana.",
+      "No. Nosotros nos encargamos de toda la implementación técnica. Vos solo necesitás tener tus cuentas de WhatsApp Business, redes sociales y las plataformas que ya usás. Configuramos todo y capacitamos a tu equipo en menos de una semana.",
   },
   {
     question: "¿Cuánto tiempo tarda la implementación?",
@@ -20,14 +20,14 @@ const FAQ_ITEMS: FAQItem[] = [
       "Empezamos con una llamada de reconocimiento donde entendemos tu operación actual, y de ahí arrancamos la configuración. El sistema queda activo recibiendo y calificando consultas en el menor tiempo posible.",
   },
   {
-    question: "¿Se integra con los portales inmobiliarios que ya uso?",
+    question: "¿Se integra con las plataformas que ya uso?",
     answer:
-      "Sí. Nos integramos con los principales portales del mercado (Zonaprop, Argenprop, MercadoLibre Inmuebles, Properati y otros) además de WhatsApp Business, Instagram, Facebook y email. Si usás algún portal específico que no esté en la lista, lo analizamos en la llamada.",
+      "Sí. Nos integramos con WhatsApp Business, Instagram, Facebook y email, y con plataformas de cada rubro (tiendas online, sistemas de turnos, portales como Zonaprop o MercadoLibre, entre otras). Si usás alguna que no esté en la lista, lo analizamos en la llamada.",
   },
   {
-    question: "¿Funciona para una inmobiliaria pequeña también?",
+    question: "¿Funciona para un negocio pequeño también?",
     answer:
-      "Absolutamente. De hecho, las inmobiliarias más pequeñas son las que más se benefician porque no tienen un equipo grande para responder manualmente. El sistema funciona igual de bien para 1 asesor que para 50. El precio y la configuración se adaptan al tamaño de tu operación.",
+      "Absolutamente. De hecho, los negocios más pequeños son los que más se benefician porque no tienen un equipo grande para responder manualmente. El sistema funciona igual de bien para 1 persona que para 50. El precio y la configuración se adaptan al tamaño de tu operación.",
   },
   {
     question: "¿Qué pasa si el sistema no da los resultados que esperaba?",

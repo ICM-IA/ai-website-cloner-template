@@ -13,7 +13,7 @@ const painCards: PainCard[] = [
   {
     icon: <MessageSquare size={24} color="#FF1414" />,
     title: "Leads dispersos sin seguimiento",
-    body: "WhatsApp, Instagram, portales y email generan consultas que se pierden sin un sistema que las centralice y responda automáticamente.",
+    body: "WhatsApp, Instagram, web y email generan consultas que se pierden sin un sistema que las centralice y responda automáticamente.",
   },
   {
     icon: <Clock size={24} color="#FF1414" />,
@@ -22,8 +22,8 @@ const painCards: PainCard[] = [
   },
   {
     icon: <TrendingDown size={24} color="#FF1414" />,
-    title: "Carteras que no crecen solas",
-    body: "Captar nuevas propiedades depende 100% de tu red personal. Sin un sistema de adquisición activa, el crecimiento tiene techo.",
+    title: "Negocios que no crecen solos",
+    body: "Captar nuevos clientes depende 100% de tu red personal. Sin un sistema de adquisición activa, el crecimiento tiene techo.",
   },
 ];
 
@@ -171,7 +171,7 @@ export default function ProblemSection() {
               margin: "0 0 16px",
             }}
           >
-            Las inmobiliarias pierden oportunidades{" "}
+            Los negocios pierden oportunidades{" "}
             <span style={{ color: "#FF1414" }}>todos los días</span>
           </h2>
           <p

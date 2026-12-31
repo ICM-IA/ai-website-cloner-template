@@ -21,7 +21,7 @@ const services: Service[] = [
     icon: <Layers size={28} color="#FF1414" />,
     title: "CRM Automatizado + Centralización de RRSS",
     description:
-      "Todos tus canales unificados: WhatsApp, Instagram, portales inmobiliarios y email en un solo sistema que responde, registra y hace seguimiento automáticamente.",
+      "Todos tus canales unificados: WhatsApp, Instagram, plataformas de venta y email en un solo sistema que responde, registra y hace seguimiento automáticamente.",
     features: [
       { text: "Integración con WhatsApp Business" },
       { text: "Bandeja unificada de todos los canales" },
@@ -47,18 +47,18 @@ const services: Service[] = [
     icon: <Users size={28} color="#FF1414" />,
     title: "Servicio de Adquisición de Clientes",
     description:
-      "Sistema activo de captación de compradores e inversores. Generamos demanda calificada para tus propiedades con estrategias de IA.",
+      "Sistema activo de captación de clientes. Generamos demanda calificada para tu negocio con estrategias de IA.",
     features: [
       { text: "Campañas de captación con IA" },
-      { text: "Segmentación por perfil inversor" },
-      { text: "Pipeline de compradores activo" },
+      { text: "Segmentación por perfil de cliente" },
+      { text: "Pipeline de clientes activo" },
       { text: "Reportes de conversión detallados" },
     ],
   },
   {
     number: "04",
     icon: <Building2 size={28} color="#FF1414" />,
-    title: "Servicio de Adquisición de Propiedades",
+    title: "Adquisición de Propiedades (Real Estate)",
     description:
       "Estrategia de captación de carteras inteligente. Identificamos y contactamos propietarios con intención de venta antes que la competencia.",
     features: [

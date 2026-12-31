@@ -201,7 +201,7 @@ export default function ROICalculator() {
             ¿Cuánto tiempo perdés por mes?
           </h2>
           <p style={{ fontSize: "17px", color: "#6B7280", margin: 0 }}>
-            Mové los sliders con los datos de tu inmobiliaria y descubrí lo que ICM-IA puede liberar.
+            Mové los sliders con los datos de tu negocio y descubrí lo que ICM-IA puede liberar.
           </p>
         </div>
 

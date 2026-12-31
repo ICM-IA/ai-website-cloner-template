@@ -187,7 +187,7 @@ function OriginSection() {
                 marginBottom: "0",
               }}
             >
-              ICM-IA nació de una pregunta simple: ¿por qué las inmobiliarias
+              ICM-IA nació de una pregunta simple: ¿por qué las empresas
               siguen perdiendo leads en 2024? Vimos que el problema no era
               conseguir más consultas — era no tener un sistema que las procese.
               Creamos ICM-IA para cambiar eso.
@@ -328,11 +328,11 @@ function FounderSection() {
               marginTop: 0,
             }}
           >
-            Especialista en automatización de procesos comerciales para el
-            sector inmobiliario. Lideró más de 890 implementaciones de IA en
-            agencias de Argentina y Latinoamérica. Su enfoque combina
+            Especialista en automatización de procesos comerciales para
+            empresas y negocios. Lideró más de 890 implementaciones de IA en
+            empresas de Argentina y Latinoamérica. Su enfoque combina
             tecnología de punta con un entendimiento profundo del ciclo de
-            venta inmobiliario.
+            venta de cada rubro.
           </p>
 
           {/* Highlights */}
@@ -451,12 +451,12 @@ const departments: Department[] = [
   {
     emoji: "📣",
     title: "Departamento de Marketing y Publicidad",
-    body: "Estrategias de captación, campañas de adquisición de clientes y propiedades, y gestión de contenido para posicionamiento de marca.",
+    body: "Estrategias de captación, campañas de adquisición de clientes, y gestión de contenido para posicionamiento de marca.",
   },
   {
     emoji: "⚙️",
     title: "Tecnología & Sistemas",
-    body: "Integración de CRMs, plataformas de mensajería, portales inmobiliarios y herramientas de análisis en tiempo real.",
+    body: "Integración de CRMs, plataformas de mensajería, plataformas de venta y herramientas de análisis en tiempo real.",
   },
 ];
 
@@ -669,8 +669,8 @@ const values: Value[] = [
     body: "Sin letra chica. Sabés exactamente qué hacemos y por qué.",
   },
   {
-    title: "Especialización real estate",
-    body: "No somos una agencia genérica. Conocemos el negocio inmobiliario.",
+    title: "Especialización por rubro",
+    body: "No somos una agencia genérica. Adaptamos cada sistema a tu negocio.",
   },
 ];
 
@@ -857,7 +857,7 @@ function CTASection() {
           }}
         >
           Conversemos. Te contamos cómo trabajamos y qué podemos hacer por tu
-          inmobiliaria.
+          negocio.
         </p>
 
         <CalButton className="sn-cta-btn">
@@ -943,7 +943,7 @@ export default function SobreNosotrosPage() {
             }}
           >
             Somos el equipo que automatiza el{" "}
-            <span style={{ color: RED }}>futuro</span> del real estate
+            <span style={{ color: RED }}>futuro</span> de los negocios
           </h1>
 
           {/* Subtitle */}
@@ -959,7 +959,7 @@ export default function SobreNosotrosPage() {
             }}
           >
             Combinamos inteligencia artificial, marketing y tecnología para que
-            las inmobiliarias crezcan sin fricción.
+            las empresas crezcan sin fricción.
           </p>
         </section>
 

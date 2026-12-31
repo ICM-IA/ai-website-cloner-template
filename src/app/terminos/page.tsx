@@ -46,8 +46,8 @@ export default function TerminosPage() {
 
         <Section title="2. Objeto">
           <p>
-            ICM-IA ofrece soluciones de automatización e inteligencia artificial orientadas al sector
-            inmobiliario. El uso de este sitio web implica la aceptación plena de los presentes términos.
+            ICM-IA ofrece soluciones de automatización e inteligencia artificial orientadas a empresas
+            y negocios. El uso de este sitio web implica la aceptación plena de los presentes términos.
           </p>
         </Section>
 

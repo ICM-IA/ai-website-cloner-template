@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 
 const WA_NUMBER = "5492223507821";
-const WA_MESSAGE = encodeURIComponent("Hola! Quiero saber más sobre ICM-IA para mi inmobiliaria.");
+const WA_MESSAGE = encodeURIComponent("Hola! Quiero saber más sobre ICM-IA para mi negocio.");
 const WA_URL = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`;
 
 export default function WhatsAppButton() {
