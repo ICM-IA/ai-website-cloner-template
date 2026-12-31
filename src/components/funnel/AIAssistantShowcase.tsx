@@ -130,14 +130,18 @@ const RUBROS: Rubro[] = [
   {
     id: "hamburgueseria",
     label: "Hamburguesería",
-    messages: conv([
-      "Buenas, ¿están abiertos? Quiero pedir para llevar",
-      "¡Buenas! 🍔 Sí, estamos abiertos hasta las 00:30. ¿Qué te preparamos?",
-      "Dos dobles con cheddar y una papas grandes.",
-      "Anotado: 2 Doble Cheddar + 1 papas grandes = $24.500. Estará lista en 20 minutos. ¿Pagás con transferencia o en el local?",
-      "Transferencia.",
-      "Perfecto 🙌 Te paso el alias. Cuando llegue el comprobante empezamos a cocinar y te avisamos cuando esté lista.",
-    ]),
+    messages: ([
+      ["lead", "Buenas, ¿están abiertos? Quiero hacer un pedido"],
+      ["ai", "¡Buenas! 🍔 Sí, estamos abiertos hasta las 00:30. ¿Qué te preparamos?"],
+      ["lead", "Dos dobles con cheddar y unas papas grandes."],
+      ["ai", "Anotado: 2 Doble Cheddar + 1 papas grandes = $24.500. ¿Pagás con transferencia o en efectivo?"],
+      ["lead", "Transferencia."],
+      ["ai", "Perfecto 🙌 ¿Es para takeaway o para delivery?"],
+      ["lead", "Para delivery."],
+      ["ai", "Genial, pasame tu ubicación 📍"],
+      ["lead", "📍 maps.google.com · Mi ubicación"],
+      ["ai", "¡Excelente! En 15 minutos más o menos sale 🛵 Te mando un mensaje por acá."],
+    ] as const).map(([from, text], i) => ({ from, text, delay: i * 1400 })),
   },
   {
     id: "solar",
