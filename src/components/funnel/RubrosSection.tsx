@@ -1,9 +1,9 @@
 const rubros = [
-  { icon: "🏠", name: "Real Estate", count: "33+ empresas" },
-  { icon: "🛒", name: "E-commerce", count: "5 empresas" },
-  { icon: "📅", name: "Sistema de Reservas", count: "7 empresas" },
-  { icon: "🦷", name: "Clínica Dental", count: "3 empresas" },
-  { icon: "🍔", name: "Hamburguesería", count: "3 empresas" },
+  { icon: "🏠", name: "Real Estate", count: "33+ inmobiliarias" },
+  { icon: "🛒", name: "E-commerce", count: "5 negocios" },
+  { icon: "📅", name: "Sistema de Reservas", count: "3 negocios y 4 empresas" },
+  { icon: "🦷", name: "Clínica Dental", count: "3 consultorios" },
+  { icon: "🍔", name: "Hamburguesería", count: "3 negocios" },
   { icon: "☀️", name: "Energía Solar", count: "1 empresa" },
 ];
 
