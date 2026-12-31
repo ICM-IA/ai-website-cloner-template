@@ -79,14 +79,17 @@ const RUBROS: Rubro[] = [
   {
     id: "real-estate",
     label: "Real Estate",
-    messages: conv([
-      "Hola! Vi una propiedad en Palermo, ¿tiene más información?",
-      "¡Hola! Claro que sí 😊 ¿Estás buscando para comprar o alquilar? Y, ¿cuál sería tu presupuesto aproximado?",
-      "Para comprar. Tengo hasta USD 180.000.",
-      "Perfecto. Tenemos 3 opciones que se ajustan a ese presupuesto. ¿Querés que te agendemos una visita esta semana?",
-      "Sí, el jueves a la tarde me viene bien.",
-      "¡Listo! 📅 Reservé el jueves 18hs. Te llega la confirmación por WhatsApp. ¡Hasta entonces!",
-    ]),
+    messages: ([
+      ["lead", "Hola! Vi una propiedad en Palermo, ¿tiene más información?"],
+      ["ai", "¡Hola! Claro que sí 😊 ¿Estás buscando para comprar o alquilar? Y, ¿cuál sería tu presupuesto aproximado?"],
+      ["lead", "Para comprar. Tengo hasta USD 180.000."],
+      ["ai", "Mirá, tenemos estas 3 opciones:\n\n🏠 1. Palermo · 2 amb · 48 m² · USD 165.000\n🏠 2. Palermo Soho · 2 amb con balcón · 55 m² · USD 178.000\n🏠 3. Villa Crespo · 3 amb · 68 m² · USD 172.000"],
+      ["ai", "¿Te interesa alguna de ellas? Si no, también te comparto nuestro catálogo."],
+      ["lead", "Sí, me gustó la opción 2."],
+      ["ai", "¡Buenísima elección! Podemos agendar una visita. ¿Te queda bien mañana a las 15 hs?"],
+      ["lead", "Sí, perfecto."],
+      ["ai", "¡Listo! 📅 Quedó agendada para mañana a las 15 hs. Te voy a mandar un recordatorio por acá. Cualquier cosa me avisás."],
+    ] as const).map(([from, text], i) => ({ from, text, delay: i * 1400 })),
   },
   {
     id: "ecommerce",
@@ -179,6 +182,7 @@ function ChatBubble({ msg, visible }: { msg: Message; visible: boolean }) {
         color: isAI ? "#fff" : "#D1D5DB",
         fontSize: "13px",
         lineHeight: 1.55,
+        whiteSpace: "pre-line",
         border: isAI ? "none" : "1px solid rgba(255,255,255,0.07)",
       }}>
         {msg.text}
@@ -199,12 +203,18 @@ function ChatBubble({ msg, visible }: { msg: Message; visible: boolean }) {
 
 export default function AIAssistantShowcase() {
   const sectionRef = useRef<HTMLElement>(null);
+  const chatRef = useRef<HTMLDivElement>(null);
   const [sectionVisible, setSectionVisible] = useState(false);
   const [visibleCount, setVisibleCount] = useState(0);
   const [showTyping, setShowTyping] = useState(false);
   const [rubroIdx, setRubroIdx] = useState(0);
   const [auto, setAuto] = useState(true);
   const MESSAGES = RUBROS[rubroIdx].messages;
+
+  useEffect(() => {
+    const box = chatRef.current;
+    box?.scrollTo({ top: visibleCount === 0 ? 0 : box.scrollHeight, behavior: "smooth" });
+  }, [visibleCount, showTyping]);
 
   useEffect(() => {
     const el = sectionRef.current;
@@ -389,13 +399,13 @@ export default function AIAssistantShowcase() {
               </div>
 
               {/* Messages */}
-              <div style={{
+              <div ref={chatRef} className="ai-tabs" style={{
                 padding: "20px",
                 display: "flex", flexDirection: "column", gap: "12px",
-                minHeight: "400px",
+                height: "440px", overflowY: "auto",
               }}>
-                {MESSAGES.map((msg, i) => (
-                  <ChatBubble key={i} msg={msg} visible={i < visibleCount} />
+                {MESSAGES.slice(0, visibleCount).map((msg, i) => (
+                  <ChatBubble key={`${rubroIdx}-${i}`} msg={msg} visible />
                 ))}
 
                 {/* Typing indicator */}
